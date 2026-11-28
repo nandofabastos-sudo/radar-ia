@@ -680,8 +680,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3181989",
-      "https://techcrunch.com/?p=3181218",
       "https://techcrunch.com/?p=3181625",
       "https://techcrunch.com/?p=3181881",
       "https://techcrunch.com/?p=3181922",
@@ -979,10 +977,11 @@
       "https://techcrunch.com/?p=3192614",
       "https://techcrunch.com/?p=3190829",
       "https://techcrunch.com/?p=3192803",
-      "https://techcrunch.com/?p=3192694"
+      "https://techcrunch.com/?p=3192694",
+      "https://techcrunch.com/?p=3192854",
+      "https://techcrunch.com/?p=3192857"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1009309",
       "https://www.theverge.com/?p=1009337",
       "https://www.theverge.com/?p=1008484",
       "https://www.theverge.com/?p=1009406",
@@ -1281,10 +1280,10 @@
       "https://www.theverge.com/?p=1042278",
       "https://www.theverge.com/?p=1042221",
       "https://www.theverge.com/?p=1042620",
-      "https://www.theverge.com/?p=1041801"
+      "https://www.theverge.com/?p=1041801",
+      "https://www.theverge.com/?p=1045337"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=41691",
       "https://the-decoder.com/?p=41694",
       "https://the-decoder.com/?p=41701",
       "https://the-decoder.com/?p=41707",
@@ -1583,7 +1582,8 @@
       "https://the-decoder.com/?p=43391",
       "https://the-decoder.com/?p=43384",
       "https://the-decoder.com/?p=43399",
-      "https://the-decoder.com/?p=43403"
+      "https://the-decoder.com/?p=43403",
+      "https://the-decoder.com/?p=43406"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -3169,7 +3169,8 @@
       "https://techcrunch.com/?p=3191989",
       "https://techcrunch.com/?post_type=tc_podcast&p=3192333",
       "https://techcrunch.com/?p=3192361",
-      "https://techcrunch.com/?p=3192694"
+      "https://techcrunch.com/?p=3192694",
+      "https://techcrunch.com/?p=3192857"
     ],
     "crunchbase_news": [
       "https://news.crunchbase.com/?p=93880",
@@ -4018,8 +4019,6 @@
       "https://tecnoblog.net/?post_type=responde&p=951148"
     ],
     "canaltech": [
-      "https://canaltech.com.br/inteligencia-artificial/gemini-ganha-botao-de-mapa-para-voce-circular-onde-quer-pesquisar-veja-como-funciona/",
-      "https://canaltech.com.br/inteligencia-artificial/chatgpt-vai-ganhar-carteira-digital-para-fazer-compras-por-voce/",
       "https://canaltech.com.br/inteligencia-artificial/chatgpt-copia-o-claude-e-tambem-comeca-a-carimbar-textos-feitos-por-sua-ia/",
       "https://canaltech.com.br/inteligencia-artificial/nova-ia-da-meta-esta-mapeando-e-fichando-todos-os-seus-amigos-e-familiares/",
       "https://canaltech.com.br/eletro/gree-apresenta-novo-ar-condicionado-com-ia-wi-fi-e-condensadora-horizontal/",
@@ -4317,7 +4316,9 @@
       "https://canaltech.com.br/hardware/nao-atualize-ainda-novo-driver-da-nvidia-corrige-desgaste-de-ssd-mas-causa-tela-preta/",
       "https://canaltech.com.br/internet-e-redes-sociais/google-prepara-novidades-para-o-modo-ia-ficar-mais-parecido-com-o-gemini/",
       "https://canaltech.com.br/inteligencia-artificial/o-que-sao-modelos-de-ia-de-codigo-aberto/",
-      "https://canaltech.com.br/inteligencia-artificial/como-funciona-o-treinamento-de-uma-ia/"
+      "https://canaltech.com.br/inteligencia-artificial/como-funciona-o-treinamento-de-uma-ia/",
+      "https://canaltech.com.br/games/como-a-inteligencia-artificial-esta-acelerando-ports-nao-oficiais-de-jogos/",
+      "https://canaltech.com.br/inteligencia-artificial/como-funciona-claude-docs-slides-prompts-para-aprender/"
     ],
     "tilt_uol": [
       "https://www.uol.com.br/tilt/noticias/afp/2026/10/19/juiz-nos-eua-mantem-prisao-de-engenheiro-saudita-que-trabalhava-na-openai.htm",
@@ -5166,56 +5167,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "ajuda",
-      "doencas",
-      "essa",
-      "exames",
-      "geneticos",
-      "prevenir",
-      "quer",
-      "startup"
-    ],
-    [
-      "aposta",
-      "capta",
-      "criancas",
-      "internet",
-      "proteger",
-      "seed",
-      "zippy"
-    ],
-    [
-      "acoes",
-      "capta",
-      "carteira",
-      "previsoes",
-      "startup",
-      "transformar"
-    ],
-    [
-      "chatgpt",
-      "clay",
-      "codex",
-      "helps",
-      "sales",
-      "teams"
-    ],
-    [
-      "dots",
-      "growth",
-      "intentful",
-      "make",
-      "more",
-      "time",
-      "uses"
-    ],
-    [
-      "astra",
-      "distant",
-      "planets",
-      "searching"
-    ],
     [
       "capabilities",
       "demonstrate",
@@ -7052,6 +7003,65 @@
       "perde",
       "recorde",
       "valor"
+    ],
+    [
+      "accuses",
+      "apple",
+      "countersuit",
+      "openai",
+      "pressuring",
+      "unlawfully",
+      "vendors"
+    ],
+    [
+      "anthropic",
+      "claude",
+      "denies",
+      "sabotage",
+      "trained",
+      "work"
+    ],
+    [
+      "already",
+      "angle",
+      "changes",
+      "feature",
+      "photos",
+      "samsung",
+      "taken",
+      "testing"
+    ],
+    [
+      "agents",
+      "casts",
+      "check",
+      "companies",
+      "doubt",
+      "keep",
+      "meant",
+      "safety",
+      "study",
+      "systems",
+      "test",
+      "their"
+    ],
+    [
+      "acelerando",
+      "artificial",
+      "esta",
+      "inteligencia",
+      "jogos",
+      "oficiais",
+      "ports"
+    ],
+    [
+      "aprender",
+      "claude",
+      "docs",
+      "funciona",
+      "prompts",
+      "slides",
+      "usar"
     ]
   ]
 }
