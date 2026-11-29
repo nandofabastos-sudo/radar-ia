@@ -1284,8 +1284,6 @@
       "https://www.theverge.com/?p=1045337"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=41694",
-      "https://the-decoder.com/?p=41701",
       "https://the-decoder.com/?p=41707",
       "https://the-decoder.com/?p=41713",
       "https://the-decoder.com/?p=41715",
@@ -1583,7 +1581,9 @@
       "https://the-decoder.com/?p=43384",
       "https://the-decoder.com/?p=43399",
       "https://the-decoder.com/?p=43403",
-      "https://the-decoder.com/?p=43406"
+      "https://the-decoder.com/?p=43406",
+      "https://the-decoder.com/?p=43414",
+      "https://the-decoder.com/?p=43350"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -2696,7 +2696,6 @@
   },
   "mercado": {
     "cnbc_tech": [
-      "108415475",
       "108419549",
       "108408493",
       "108419907",
@@ -2995,7 +2994,8 @@
       "108560024",
       "108559361",
       "108559382",
-      "108556726"
+      "108556726",
+      "108560112"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3459,7 +3459,6 @@
       "https://mittechreview.com.br/?p=292115"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1377219",
       "https://olhardigital.com.br/?p=1378717",
       "https://olhardigital.com.br/?p=1378731",
       "https://olhardigital.com.br/?p=1378749",
@@ -3758,7 +3757,8 @@
       "https://olhardigital.com.br/?p=1393838",
       "https://olhardigital.com.br/?p=1393940",
       "https://olhardigital.com.br/?p=1393944",
-      "https://olhardigital.com.br/?p=1393947"
+      "https://olhardigital.com.br/?p=1393947",
+      "https://olhardigital.com.br/?p=1393463"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=916808",
@@ -4019,7 +4019,6 @@
       "https://tecnoblog.net/?post_type=responde&p=951148"
     ],
     "canaltech": [
-      "https://canaltech.com.br/inteligencia-artificial/chatgpt-copia-o-claude-e-tambem-comeca-a-carimbar-textos-feitos-por-sua-ia/",
       "https://canaltech.com.br/inteligencia-artificial/nova-ia-da-meta-esta-mapeando-e-fichando-todos-os-seus-amigos-e-familiares/",
       "https://canaltech.com.br/eletro/gree-apresenta-novo-ar-condicionado-com-ia-wi-fi-e-condensadora-horizontal/",
       "https://canaltech.com.br/apps/chatgpt-no-trabalho-e-estudos-como-usar-para-resumos-e-mails-pesquisas-e-textos/",
@@ -4318,10 +4317,10 @@
       "https://canaltech.com.br/inteligencia-artificial/o-que-sao-modelos-de-ia-de-codigo-aberto/",
       "https://canaltech.com.br/inteligencia-artificial/como-funciona-o-treinamento-de-uma-ia/",
       "https://canaltech.com.br/games/como-a-inteligencia-artificial-esta-acelerando-ports-nao-oficiais-de-jogos/",
-      "https://canaltech.com.br/inteligencia-artificial/como-funciona-claude-docs-slides-prompts-para-aprender/"
+      "https://canaltech.com.br/inteligencia-artificial/como-funciona-claude-docs-slides-prompts-para-aprender/",
+      "https://canaltech.com.br/inteligencia-artificial/na-era-da-ia-a-lideranca-humana-se-torna-vantagem-competitiva/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/afp/2026/10/19/juiz-nos-eua-mantem-prisao-de-engenheiro-saudita-que-trabalhava-na-openai.htm",
       "https://tilt.uol.com.br/colunas/iagora/2026/10/19/bolha-ipo-da-anthropic-e-derrubado-e-wall-street-comeca-a-torcer-nariz-para-ia.htm",
       "https://www.uol.com.br/tilt/colunas/iagora/2026/10/20/por-que-musk-e-anthropic-planejam-doar-acoes-ao-povo---e-quanto-isso-vale.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/10/20/por-que-musk-e-anthropic-prometem-bilhoes-para-o-bem-comum.htm",
@@ -4620,7 +4619,8 @@
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/27/china-tem-chips-avancados-da-nvidia-em-data-center-ligado-a-megaspeed.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/27/belgica-determina-paralisacao-de-obra-de-datacenter-do-google.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/11/27/openai-processaapple-por-roubo-de-segredos-comerciais.htm",
-      "https://www.uol.com.br/flash/?c=6b088c69ce0738c50d0b5b9f"
+      "https://www.uol.com.br/flash/?c=6b088c69ce0738c50d0b5b9f",
+      "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/11/29/musk-ganha-sinal-verde-para-data-center-de-ia-com-constelacao-de-satelites.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5167,63 +5167,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "capabilities",
-      "demonstrate",
-      "design",
-      "intrinsic",
-      "models",
-      "protein"
-    ],
-    [
-      "build",
-      "data",
-      "even",
-      "itself",
-      "maple",
-      "products",
-      "protect",
-      "raises",
-      "your"
-    ],
-    [
-      "agents",
-      "best",
-      "even",
-      "everyday",
-      "life",
-      "struggle"
-    ],
-    [
-      "hands",
-      "house",
-      "huang",
-      "jensen",
-      "meeting",
-      "thanks",
-      "therapy",
-      "white"
-    ],
-    [
-      "creates",
-      "hierarchy",
-      "huang",
-      "jensen",
-      "plan",
-      "still",
-      "succession",
-      "thinks",
-      "unnecessary"
-    ],
-    [
-      "champion",
-      "detriment",
-      "industrial",
-      "might",
-      "nvidia",
-      "sonnenfeld",
-      "yale"
-    ],
     [
       "8217",
       "huang",
@@ -7062,6 +7005,61 @@
       "prompts",
       "slides",
       "usar"
+    ],
+    [
+      "amateur",
+      "astronomers",
+      "codex",
+      "data",
+      "exoplanets",
+      "nasa",
+      "openai",
+      "possible",
+      "spot"
+    ],
+    [
+      "archive",
+      "arrived",
+      "find",
+      "historians",
+      "math",
+      "minute",
+      "moment",
+      "their",
+      "whether",
+      "wondering"
+    ],
+    [
+      "glamorous",
+      "healthcare",
+      "least",
+      "problems",
+      "rota",
+      "staff",
+      "tackling"
+    ],
+    [
+      "causado",
+      "desmistificando",
+      "humanidade",
+      "pela"
+    ],
+    [
+      "competitiva",
+      "humana",
+      "lideranca",
+      "torna",
+      "vantagem"
+    ],
+    [
+      "center",
+      "constelacao",
+      "data",
+      "ganha",
+      "musk",
+      "satelites",
+      "sinal",
+      "verde"
     ]
   ]
 }
