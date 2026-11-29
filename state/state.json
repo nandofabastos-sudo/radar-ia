@@ -680,7 +680,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3181625",
       "https://techcrunch.com/?p=3181881",
       "https://techcrunch.com/?p=3181922",
       "https://techcrunch.com/?p=3182015",
@@ -979,7 +978,8 @@
       "https://techcrunch.com/?p=3192803",
       "https://techcrunch.com/?p=3192694",
       "https://techcrunch.com/?p=3192854",
-      "https://techcrunch.com/?p=3192857"
+      "https://techcrunch.com/?p=3192857",
+      "https://techcrunch.com/?p=3192870"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1009337",
@@ -1284,9 +1284,6 @@
       "https://www.theverge.com/?p=1045337"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=41707",
-      "https://the-decoder.com/?p=41713",
-      "https://the-decoder.com/?p=41715",
       "https://the-decoder.com/?p=41714",
       "https://the-decoder.com/?p=41727",
       "https://the-decoder.com/?p=41732",
@@ -1583,7 +1580,10 @@
       "https://the-decoder.com/?p=43403",
       "https://the-decoder.com/?p=43406",
       "https://the-decoder.com/?p=43414",
-      "https://the-decoder.com/?p=43350"
+      "https://the-decoder.com/?p=43350",
+      "https://the-decoder.com/?p=43428",
+      "https://the-decoder.com/?p=43435",
+      "https://the-decoder.com/?p=43441"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -3459,9 +3459,6 @@
       "https://mittechreview.com.br/?p=292115"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1378717",
-      "https://olhardigital.com.br/?p=1378731",
-      "https://olhardigital.com.br/?p=1378749",
       "https://olhardigital.com.br/?p=1378755",
       "https://olhardigital.com.br/?p=1378866",
       "https://olhardigital.com.br/?p=1378889",
@@ -3758,7 +3755,10 @@
       "https://olhardigital.com.br/?p=1393940",
       "https://olhardigital.com.br/?p=1393944",
       "https://olhardigital.com.br/?p=1393947",
-      "https://olhardigital.com.br/?p=1393463"
+      "https://olhardigital.com.br/?p=1393463",
+      "https://olhardigital.com.br/?p=1394023",
+      "https://olhardigital.com.br/?p=1394058",
+      "https://olhardigital.com.br/?p=1394062"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=916808",
@@ -4735,7 +4735,8 @@
       "https://neofeed.com.br/?p=246599",
       "https://neofeed.com.br/?p=246910",
       "https://neofeed.com.br/?p=247119",
-      "https://neofeed.com.br/?p=247325"
+      "https://neofeed.com.br/?p=247325",
+      "https://neofeed.com.br/?p=247296"
     ],
     "brazil_journal": [
       "https://braziljournal.com/?p=101004",
@@ -5167,90 +5168,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "8217",
-      "huang",
-      "jensen",
-      "nvidia",
-      "rehired",
-      "reportedly",
-      "staff",
-      "tells",
-      "true",
-      "trump"
-    ],
-    [
-      "agents",
-      "anthropic",
-      "autonomous",
-      "downloads",
-      "expands",
-      "million",
-      "monthly",
-      "more",
-      "protocol",
-      "tops"
-    ],
-    [
-      "anthropic",
-      "apps",
-      "artifacts",
-      "claude",
-      "desktop",
-      "into",
-      "macos",
-      "standalone",
-      "turns",
-      "windows"
-    ],
-    [
-      "after",
-      "amazon",
-      "crashes",
-      "delivering",
-      "draws",
-      "drone",
-      "garage",
-      "probe",
-      "shampoo"
-    ],
-    [
-      "going",
-      "hypothesis",
-      "riemann",
-      "what"
-    ],
-    [
-      "alone",
-      "back",
-      "huang",
-      "jensen",
-      "president",
-      "trump",
-      "wanted",
-      "washington"
-    ],
-    [
-      "doesn",
-      "huang",
-      "jensen",
-      "need",
-      "nvidia",
-      "plan",
-      "staff",
-      "succession",
-      "tells"
-    ],
-    [
-      "authorizes",
-      "beat",
-      "billion",
-      "buyback",
-      "company",
-      "dell",
-      "earnings",
-      "strength"
-    ],
     [
       "banker",
       "debt",
@@ -7060,6 +6977,87 @@
       "satelites",
       "sinal",
       "verde"
+    ],
+    [
+      "down",
+      "indian",
+      "lovable",
+      "replit",
+      "rival",
+      "rocket",
+      "shutting"
+    ],
+    [
+      "anthropic",
+      "claims",
+      "claude",
+      "coding",
+      "development",
+      "rejects",
+      "sabotages",
+      "tied",
+      "work"
+    ],
+    [
+      "calls",
+      "consciousness",
+      "idea",
+      "just",
+      "nagel",
+      "philosopher",
+      "ridiculous",
+      "thomas"
+    ],
+    [
+      "barrier",
+      "cracked",
+      "cryptography",
+      "expert",
+      "labs",
+      "mount",
+      "panel",
+      "preparing",
+      "signs",
+      "statement",
+      "theoretical"
+    ],
+    [
+      "estreia",
+      "humanoide",
+      "janeiro",
+      "prepara",
+      "primeiro",
+      "robo",
+      "samsung"
+    ],
+    [
+      "clientes",
+      "erro",
+      "expulsos",
+      "facial",
+      "leva",
+      "lojas",
+      "reconhecimento",
+      "reino",
+      "serem",
+      "unido"
+    ],
+    [
+      "ameacam",
+      "bloqueiam",
+      "buscador",
+      "deixar",
+      "escolas",
+      "google"
+    ],
+    [
+      "artigo",
+      "commerce",
+      "confianca",
+      "consumidor",
+      "precisar",
+      "precisou",
+      "tambem"
     ]
   ]
 }
