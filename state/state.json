@@ -680,8 +680,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3181881",
-      "https://techcrunch.com/?p=3181922",
       "https://techcrunch.com/?p=3182015",
       "https://techcrunch.com/?p=3182018",
       "https://techcrunch.com/?p=3182045",
@@ -979,10 +977,11 @@
       "https://techcrunch.com/?p=3192694",
       "https://techcrunch.com/?p=3192854",
       "https://techcrunch.com/?p=3192857",
-      "https://techcrunch.com/?p=3192870"
+      "https://techcrunch.com/?p=3192870",
+      "https://techcrunch.com/?p=3192903",
+      "https://techcrunch.com/?p=3192900"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1009337",
       "https://www.theverge.com/?p=1008484",
       "https://www.theverge.com/?p=1009406",
       "https://www.theverge.com/?p=1009465",
@@ -1281,7 +1280,8 @@
       "https://www.theverge.com/?p=1042221",
       "https://www.theverge.com/?p=1042620",
       "https://www.theverge.com/?p=1041801",
-      "https://www.theverge.com/?p=1045337"
+      "https://www.theverge.com/?p=1045337",
+      "https://www.theverge.com/?p=1046023"
     ],
     "the_decoder": [
       "https://the-decoder.com/?p=41714",
@@ -2696,7 +2696,6 @@
   },
   "mercado": {
     "cnbc_tech": [
-      "108419549",
       "108408493",
       "108419907",
       "108422128",
@@ -2995,7 +2994,8 @@
       "108559361",
       "108559382",
       "108556726",
-      "108560112"
+      "108560112",
+      "108559994"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3459,7 +3459,6 @@
       "https://mittechreview.com.br/?p=292115"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1378755",
       "https://olhardigital.com.br/?p=1378866",
       "https://olhardigital.com.br/?p=1378889",
       "https://olhardigital.com.br/?p=1379012",
@@ -3758,7 +3757,8 @@
       "https://olhardigital.com.br/?p=1393463",
       "https://olhardigital.com.br/?p=1394023",
       "https://olhardigital.com.br/?p=1394058",
-      "https://olhardigital.com.br/?p=1394062"
+      "https://olhardigital.com.br/?p=1394062",
+      "https://olhardigital.com.br/?p=1394073"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=916808",
@@ -5168,57 +5168,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "banker",
-      "debt",
-      "markets",
-      "nvidia",
-      "returns",
-      "shudder"
-    ],
-    [
-      "bond",
-      "bugging",
-      "charged",
-      "million",
-      "national",
-      "openai",
-      "released",
-      "saudi"
-    ],
-    [
-      "about",
-      "china",
-      "chips",
-      "huang",
-      "jensen",
-      "more",
-      "nvidia",
-      "race",
-      "return",
-      "shows",
-      "than"
-    ],
-    [
-      "acusado",
-      "espionagem",
-      "fianca",
-      "funcionario",
-      "milionaria",
-      "openai",
-      "sera",
-      "solto"
-    ],
-    [
-      "instagram",
-      "integra",
-      "meta",
-      "muse",
-      "novas",
-      "prepara",
-      "terreno",
-      "vendas"
-    ],
     [
       "bebe",
       "chrome",
@@ -7058,6 +7007,50 @@
       "precisar",
       "precisou",
       "tambem"
+    ],
+    [
+      "dates",
+      "record",
+      "secretly",
+      "whatever",
+      "your"
+    ],
+    [
+      "bandages",
+      "body",
+      "closer",
+      "contact",
+      "getting",
+      "human",
+      "lenses",
+      "smart",
+      "tech"
+    ],
+    [
+      "before",
+      "congress",
+      "huang",
+      "jensen",
+      "scheduled",
+      "testify",
+      "week"
+    ],
+    [
+      "access",
+      "china",
+      "chip",
+      "could",
+      "cracks",
+      "down",
+      "washington",
+      "widen"
+    ],
+    [
+      "alpes",
+      "percorrer",
+      "robo",
+      "suicos",
+      "trilha"
     ]
   ]
 }
