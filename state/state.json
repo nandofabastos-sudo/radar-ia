@@ -1334,8 +1334,6 @@
       "https://www.theverge.com/?p=1050553"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=41946",
-      "https://the-decoder.com/?p=41950",
       "https://the-decoder.com/?p=41955",
       "https://the-decoder.com/?p=41963",
       "https://the-decoder.com/?p=41970",
@@ -1633,7 +1631,9 @@
       "https://the-decoder.com/?p=43626",
       "https://the-decoder.com/?p=43663",
       "https://the-decoder.com/?p=43674",
-      "https://the-decoder.com/?p=43680"
+      "https://the-decoder.com/?p=43680",
+      "https://the-decoder.com/?p=43684",
+      "https://the-decoder.com/?p=43523"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -2463,7 +2463,6 @@
       "6b0dff6471fcd70001923c4d"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49525378",
       "https://news.ycombinator.com/item?id=49526069",
       "https://news.ycombinator.com/item?id=49527396",
       "https://news.ycombinator.com/item?id=49537553",
@@ -2762,7 +2761,8 @@
       "https://news.ycombinator.com/item?id=50760520",
       "https://news.ycombinator.com/item?id=50762585",
       "https://news.ycombinator.com/item?id=50757517",
-      "https://news.ycombinator.com/item?id=50764475"
+      "https://news.ycombinator.com/item?id=50764475",
+      "https://news.ycombinator.com/item?id=50768834"
     ]
   },
   "mercado": {
@@ -4431,8 +4431,6 @@
       "https://canaltech.com.br/hardware/arquitetura-aberta-risc-v-ganha-espaco-no-brasil-com-servidor-de-ia-no-recife/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/10/23/orgao-regulador-de-wall-street-vai-focar-fiscalizacao-sobre-ia-e-tokens.htm",
-      "https://tilt.uol.com.br/colunas/iagora/2026/10/23/agentes-de-ia-comecam-a-invadir-contas-e-bancos-correm-para-mudar-seguranca.htm",
       "https://www.uol.com.br/flash/?c=6ada535cec8e2e27cbdc165c",
       "https://www.uol.com.br/flash/?c=6ada5610977905a5a4433c2f",
       "https://www.uol.com.br/tilt/noticias/afp/2026/10/26/modelo-de-ia-da-anthropic-acessou-dados-de-eleitores-dos-eua-diz-axios.htm",
@@ -4730,7 +4728,9 @@
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/04/sistemas-da-anthropic-e-openai-sao-vulneraveis-a-hackers-da-china-diz-ft.htm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/04/poucos-clientes-relatam-economia-de-custos-por-uso-de-ia-em-escritorios-de-advocacia.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/04/ia-da-meta-mostra-quem-nao-segue-voce-de-volta-no-instagram.ghtm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/04/hackers-ligados-a-china-usaram-ia-para-invadir-agencias-dos-eua-segundonyt.htm"
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/04/hackers-ligados-a-china-usaram-ia-para-invadir-agencias-dos-eua-segundonyt.htm",
+      "https://www.uol.com.br/flash/?c=6b12deb534b6656591d0f2c0",
+      "https://www.uol.com.br/flash/?c=6b12df3c34b6654f93d0f2c6"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5310,43 +5310,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "ciberataque",
-      "cinco",
-      "durante",
-      "horas",
-      "meses",
-      "openai",
-      "preparado",
-      "superam",
-      "teste"
-    ],
-    [
-      "china",
-      "chips",
-      "desviados",
-      "explica",
-      "foram",
-      "nvidia",
-      "quantos"
-    ],
-    [
-      "agente",
-      "libera",
-      "openai",
-      "usuarios"
-    ],
-    [
-      "agora",
-      "buscas",
-      "google",
-      "impedir",
-      "pode",
-      "suas",
-      "treinamento",
-      "virem",
-      "voce"
-    ],
     [
       "abandonou",
       "gamers",
@@ -7176,6 +7139,47 @@
       "mercado",
       "quick",
       "soft"
+    ],
+    [
+      "anthropic",
+      "give",
+      "metr",
+      "parliament",
+      "refuses",
+      "report",
+      "safety",
+      "unredacted"
+    ],
+    [
+      "break",
+      "complex",
+      "help",
+      "human",
+      "into",
+      "latest",
+      "models",
+      "network",
+      "openai",
+      "simulated",
+      "without"
+    ],
+    [
+      "asking",
+      "discovery",
+      "made",
+      "openai",
+      "without"
+    ],
+    [
+      "acirra",
+      "agente",
+      "briga",
+      "chega",
+      "google",
+      "meta",
+      "muse",
+      "openai",
+      "pais"
     ]
   ]
 }
