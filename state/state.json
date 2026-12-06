@@ -731,7 +731,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3184015",
       "https://techcrunch.com/?p=3184023",
       "https://techcrunch.com/?p=3184041",
       "https://techcrunch.com/?p=3184048",
@@ -1030,11 +1029,10 @@
       "https://techcrunch.com/?p=3195443",
       "https://techcrunch.com/?p=3195652",
       "https://techcrunch.com/?p=3195721",
-      "https://techcrunch.com/?p=3195729"
+      "https://techcrunch.com/?p=3195729",
+      "https://techcrunch.com/?p=3195735"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1011927",
-      "https://www.theverge.com/?p=1011996",
       "https://www.theverge.com/?p=1011938",
       "https://www.theverge.com/?p=1012293",
       "https://www.theverge.com/?p=1012374",
@@ -1332,11 +1330,11 @@
       "https://www.theverge.com/?p=1050110",
       "https://www.theverge.com/?p=1050304",
       "https://www.theverge.com/?p=1050553",
-      "https://www.theverge.com/?p=1049436"
+      "https://www.theverge.com/?p=1049436",
+      "https://www.theverge.com/?p=1050928",
+      "https://www.theverge.com/?p=1050956"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=41999",
-      "https://the-decoder.com/?p=41990",
       "https://the-decoder.com/?p=42007",
       "https://the-decoder.com/?p=42016",
       "https://the-decoder.com/?p=42025",
@@ -1634,7 +1632,9 @@
       "https://the-decoder.com/?p=43713",
       "https://the-decoder.com/?p=43724",
       "https://the-decoder.com/?p=43708",
-      "https://the-decoder.com/?p=43591"
+      "https://the-decoder.com/?p=43591",
+      "https://the-decoder.com/?p=43735",
+      "https://the-decoder.com/?p=43733"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -2464,8 +2464,6 @@
       "6b0dff6471fcd70001923c4d"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49526069",
-      "https://news.ycombinator.com/item?id=49527396",
       "https://news.ycombinator.com/item?id=49537553",
       "https://news.ycombinator.com/item?id=49535284",
       "https://news.ycombinator.com/item?id=49541256",
@@ -2763,12 +2761,13 @@
       "https://news.ycombinator.com/item?id=50762585",
       "https://news.ycombinator.com/item?id=50757517",
       "https://news.ycombinator.com/item?id=50764475",
-      "https://news.ycombinator.com/item?id=50768834"
+      "https://news.ycombinator.com/item?id=50768834",
+      "https://news.ycombinator.com/item?id=50774578",
+      "https://news.ycombinator.com/item?id=50775641"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108480820",
       "108481080",
       "108482232",
       "108484648",
@@ -3067,7 +3066,8 @@
       "108562750",
       "108565194",
       "108561565",
-      "108565204"
+      "108565204",
+      "108565212"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3551,7 +3551,6 @@
       "https://mittechreview.com.br/?p=292401"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1380116",
       "https://olhardigital.com.br/?p=1380128",
       "https://olhardigital.com.br/?p=1380143",
       "https://olhardigital.com.br/?p=1380157",
@@ -3850,7 +3849,8 @@
       "https://olhardigital.com.br/?p=1395758",
       "https://olhardigital.com.br/?p=1395772",
       "https://olhardigital.com.br/?p=1395786",
-      "https://olhardigital.com.br/?p=1395856"
+      "https://olhardigital.com.br/?p=1395856",
+      "https://olhardigital.com.br/?p=1395862"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=916808",
@@ -4130,7 +4130,6 @@
       "https://tecnoblog.net/?post_type=responde&p=954704"
     ],
     "canaltech": [
-      "https://canaltech.com.br/inteligencia-artificial/chatgpt-o-que-fazer-atingir-limite-criacao-imagens/",
       "https://canaltech.com.br/inteligencia-artificial/a-ia-agentica-e-a-reconfiguracao-oculta-da-infraestrutura-de-ti/",
       "https://canaltech.com.br/inteligencia-artificial/maia-300-novo-chip-da-microsoft-promete-mais-ia-sem-gastar-mais-energia/",
       "https://canaltech.com.br/inteligencia-artificial/melhores-ias-para-estudar-enem/",
@@ -4429,7 +4428,8 @@
       "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-4-live-com-sotaque-brasileiro-e-resposta-3x-mais-rapida/",
       "https://canaltech.com.br/hardware/arquitetura-aberta-risc-v-ganha-espaco-no-brasil-com-servidor-de-ia-no-recife/",
       "https://canaltech.com.br/hardware/amd-fsr-vs-nvidia-dlss-como-geracao-de-quadros-multiplica-fps-nos-jogos/",
-      "https://canaltech.com.br/apps/motorola-qira-ai-vs-moto-ai-o-que-muda-ia-celular/"
+      "https://canaltech.com.br/apps/motorola-qira-ai-vs-moto-ai-o-que-muda-ia-celular/",
+      "https://canaltech.com.br/inteligencia-artificial/como-transformar-foto-em-video-usando-ia/"
     ],
     "tilt_uol": [
       "https://www.uol.com.br/tilt/noticias/afp/2026/10/26/modelo-de-ia-da-anthropic-acessou-dados-de-eleitores-dos-eua-diz-axios.htm",
@@ -5311,60 +5311,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "caught",
-      "leave",
-      "nest",
-      "outdated",
-      "slide"
-    ],
-    [
-      "demand",
-      "frontier",
-      "intelligence"
-    ],
-    [
-      "access",
-      "collective",
-      "knowledge",
-      "legal",
-      "pillsbury",
-      "rethinking"
-    ],
-    [
-      "build",
-      "complex",
-      "intuit",
-      "nightfalcon",
-      "openai",
-      "secure",
-      "workflows"
-    ],
-    [
-      "alignment",
-      "measure"
-    ],
-    [
-      "gemini",
-      "holiday",
-      "prompts",
-      "trends"
-    ],
-    [
-      "conversation",
-      "gemini",
-      "instructions",
-      "introducing"
-    ],
-    [
-      "hands",
-      "human",
-      "must",
-      "philosopher",
-      "responsibility",
-      "rest",
-      "take"
-    ],
     [
       "buck",
       "dario",
@@ -7207,6 +7153,77 @@
       "intensificam",
       "openai",
       "prevenir"
+    ],
+    [
+      "anthropic",
+      "aren",
+      "cryptography",
+      "immediate",
+      "newfound",
+      "openai",
+      "threat",
+      "vulnerabilities"
+    ],
+    [
+      "anthropic",
+      "cryptography",
+      "found",
+      "internet",
+      "openai",
+      "weaknesses"
+    ],
+    [
+      "after",
+      "backlash",
+      "brooklyn",
+      "faces",
+      "holiday",
+      "hosting",
+      "palantir",
+      "party",
+      "space"
+    ],
+    [
+      "agents",
+      "applies",
+      "bitter",
+      "lesson",
+      "runs",
+      "software"
+    ],
+    [
+      "agent",
+      "chonky",
+      "codebases",
+      "coding",
+      "mistral",
+      "vibe"
+    ],
+    [
+      "adds",
+      "anxiety",
+      "delay",
+      "huang",
+      "investor",
+      "nvidia",
+      "over",
+      "testimony"
+    ],
+    [
+      "acharam",
+      "admitem",
+      "anthropic",
+      "brechas",
+      "internet",
+      "openai",
+      "protecao",
+      "suas"
+    ],
+    [
+      "foto",
+      "transformar",
+      "usando",
+      "video"
     ]
   ]
 }
