@@ -2768,7 +2768,6 @@
   },
   "mercado": {
     "cnbc_tech": [
-      "108481080",
       "108482232",
       "108484648",
       "108484895",
@@ -3067,7 +3066,8 @@
       "108565194",
       "108561565",
       "108565204",
-      "108565212"
+      "108565212",
+      "108563237"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3551,7 +3551,6 @@
       "https://mittechreview.com.br/?p=292401"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1380128",
       "https://olhardigital.com.br/?p=1380143",
       "https://olhardigital.com.br/?p=1380157",
       "https://olhardigital.com.br/?p=1380265",
@@ -3850,7 +3849,8 @@
       "https://olhardigital.com.br/?p=1395772",
       "https://olhardigital.com.br/?p=1395786",
       "https://olhardigital.com.br/?p=1395856",
-      "https://olhardigital.com.br/?p=1395862"
+      "https://olhardigital.com.br/?p=1395862",
+      "https://olhardigital.com.br/?p=1395452"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=916808",
@@ -4432,8 +4432,6 @@
       "https://canaltech.com.br/inteligencia-artificial/como-transformar-foto-em-video-usando-ia/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/afp/2026/10/26/modelo-de-ia-da-anthropic-acessou-dados-de-eleitores-dos-eua-diz-axios.htm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/10/26/pedido-de-ipo-daanthropic-revela-crescimento-explosivo-riscos-e-custos-astronomicos.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/10/26/dona-do-claude-busca-bolsa-sob-alertas-sobre-seguranca-da-ia.ghtm",
       "https://tilt.uol.com.br/colunas/iagora/2026/10/26/ipo-da-anthropic-tem-ia-mais-transformadora-que-eletricidade-e-prejuizos.htm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/10/26/anthropic-deve-integrar-grupo-de-maiores-ipos-do-mundo.htm",
@@ -4731,7 +4729,9 @@
       "https://www.uol.com.br/flash/?c=6b12deb534b6656591d0f2c0",
       "https://www.uol.com.br/flash/?c=6b12df3c34b6654f93d0f2c6",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/05/italia-diz-que-empresas-devem-mapear-sistemas-de-criptografia-em-meio-a-ameacas-da-ia.htm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/05/openai-e-anthropic-intensificam-esforcos-para-prevenir-ataques-a-criptografia.htm"
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/05/openai-e-anthropic-intensificam-esforcos-para-prevenir-ataques-a-criptografia.htm",
+      "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/12/06/amazon-entra-na-corrida-da-ia-para-disputar-com-modelos-chineses.htm",
+      "https://tilt.uol.com.br/colunas/iagora/2026/12/06/quem-perde-emprego-pra-ia-demora-mais-a-achar-outro-veja-novas-pesquisas.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5311,46 +5311,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "buck",
-      "dario",
-      "department",
-      "doing",
-      "energy",
-      "first",
-      "genesis",
-      "matters",
-      "mission",
-      "nvidia",
-      "what",
-      "year"
-    ],
-    [
-      "agents",
-      "bedside",
-      "bench",
-      "head",
-      "healthcare",
-      "kelleher",
-      "nvidia",
-      "rory"
-    ],
-    [
-      "accelerate",
-      "breakthroughs",
-      "correction",
-      "error",
-      "intelligence",
-      "nvidia",
-      "quantum",
-      "simulation",
-      "stanwyck",
-      "super",
-      "timeline"
-    ],
-    [
-      "mistral"
-    ],
     [
       "autonomous",
       "caught",
@@ -7224,6 +7184,45 @@
       "transformar",
       "usando",
       "video"
+    ],
+    [
+      "changing",
+      "could",
+      "engineering",
+      "grunt",
+      "help",
+      "shortage",
+      "skills",
+      "solve",
+      "work"
+    ],
+    [
+      "2026",
+      "ciberseguranca",
+      "corrida",
+      "gitex",
+      "origem",
+      "outra",
+      "pela"
+    ],
+    [
+      "amazon",
+      "chineses",
+      "corrida",
+      "disputar",
+      "entra",
+      "modelos"
+    ],
+    [
+      "achar",
+      "demora",
+      "emprego",
+      "novas",
+      "outro",
+      "perde",
+      "pesquisas",
+      "quem",
+      "veja"
     ]
   ]
 }
