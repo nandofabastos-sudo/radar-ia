@@ -2464,8 +2464,6 @@
       "6b0dff6471fcd70001923c4d"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49551096",
-      "https://news.ycombinator.com/item?id=49554520",
       "https://news.ycombinator.com/item?id=49544762",
       "https://news.ycombinator.com/item?id=49550375",
       "https://news.ycombinator.com/item?id=49551760",
@@ -2763,12 +2761,13 @@
       "https://news.ycombinator.com/item?id=50780836",
       "https://news.ycombinator.com/item?id=50783703",
       "https://news.ycombinator.com/item?id=50784883",
-      "https://news.ycombinator.com/item?id=50787332"
+      "https://news.ycombinator.com/item?id=50787332",
+      "https://news.ycombinator.com/item?id=50787397",
+      "https://news.ycombinator.com/item?id=50788769"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108484895",
       "108476958",
       "108483425",
       "108485767",
@@ -3067,7 +3066,8 @@
       "108565212",
       "108563237",
       "108565233",
-      "108565246"
+      "108565246",
+      "108565304"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -4435,8 +4435,6 @@
       "https://canaltech.com.br/inteligencia-artificial/como-transformar-roteiro-em-video-para-youtube-usando-ia/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/10/26/anthropic-deve-integrar-grupo-de-maiores-ipos-do-mundo.htm",
-      "https://www.uol.com.br/tilt/colunas/iagora/2026/10/26/ipo-da-anthropic-tem-ia-mais-transformadora-que-eletricidade-e-prejuizos.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/10/27/nao-e-golpe-nem-tigrinho-empresa-defende-app-de-videos-para-ia.ghtm",
       "https://economia.uol.com.br/noticias/reuters/2026/10/27/nvidia-e-meta-estreitam-lacos-na-area-de-ia-com-acordo-de-investimento-de-us3-bi.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/10/27/siri-ai-passa-a-falar-portugues-no-iphone-com-ios-272.ghtm",
@@ -4734,7 +4732,9 @@
       "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/12/06/amazon-entra-na-corrida-da-ia-para-disputar-com-modelos-chineses.htm",
       "https://tilt.uol.com.br/colunas/iagora/2026/12/06/quem-perde-emprego-pra-ia-demora-mais-a-achar-outro-veja-novas-pesquisas.htm",
       "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/05/inteligencia-britanica-alerta-sobre-os-riscos-catastroficos-da-ia-e-disrupcao-cibernetica.htm",
-      "https://www.uol.com.br/tilt/colunas/iagora/2026/12/06/quem-perde-emprego-pra-ia-demora-mais-a-achar-outro-veja-novas-pesquisas.htm"
+      "https://www.uol.com.br/tilt/colunas/iagora/2026/12/06/quem-perde-emprego-pra-ia-demora-mais-a-achar-outro-veja-novas-pesquisas.htm",
+      "https://www.uol.com.br/flash/?c=6b12e3dd17267a7e52498eba",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/07/celular-novo-em-2027-ia-e-dolar-devem-manter-precos-elevados.ghtm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5314,49 +5314,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "complaint",
-      "emissions",
-      "human",
-      "openai",
-      "rights",
-      "targets"
-    ],
-    [
-      "gotten",
-      "huang",
-      "jensen",
-      "only",
-      "scandal",
-      "worse"
-    ],
-    [
-      "actually",
-      "breakup",
-      "dystopian",
-      "marketing",
-      "service",
-      "stunt"
-    ],
-    [
-      "anatomy",
-      "chain",
-      "kill"
-    ],
-    [
-      "accounting",
-      "changed",
-      "chip",
-      "hide",
-      "nvidia",
-      "practices",
-      "question",
-      "sales",
-      "suspect",
-      "warren",
-      "whether",
-      "wyden"
-    ],
     [
       "discovery",
       "encryption",
@@ -7225,6 +7182,49 @@
       "nvidia",
       "peca",
       "quem"
+    ],
+    [
+      "cryptography",
+      "powered",
+      "restrictions",
+      "weighing",
+      "work"
+    ],
+    [
+      "anthropic",
+      "burns",
+      "claude",
+      "preparing",
+      "reports",
+      "tokens",
+      "your"
+    ],
+    [
+      "agent",
+      "alice",
+      "foreign",
+      "huang",
+      "investigates",
+      "over",
+      "potential",
+      "violations"
+    ],
+    [
+      "agente",
+      "busca",
+      "empresa",
+      "google",
+      "planeja",
+      "virar"
+    ],
+    [
+      "2027",
+      "celular",
+      "devem",
+      "dolar",
+      "elevados",
+      "manter",
+      "precos"
     ]
   ]
 }
