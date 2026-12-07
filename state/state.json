@@ -731,9 +731,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3184041",
-      "https://techcrunch.com/?p=3184048",
-      "https://techcrunch.com/?p=3184089",
       "https://techcrunch.com/?p=3184073",
       "https://techcrunch.com/?p=3184108",
       "https://techcrunch.com/?p=3184148",
@@ -1030,10 +1027,12 @@
       "https://techcrunch.com/?p=3195721",
       "https://techcrunch.com/?p=3195729",
       "https://techcrunch.com/?p=3195735",
-      "https://techcrunch.com/?p=3195745"
+      "https://techcrunch.com/?p=3195745",
+      "https://techcrunch.com/?p=3195780",
+      "https://techcrunch.com/?p=3195784",
+      "https://techcrunch.com/?p=3195787"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1012293",
       "https://www.theverge.com/?p=1012374",
       "https://www.theverge.com/?p=1012445",
       "https://www.theverge.com/?p=1012438",
@@ -1332,7 +1331,8 @@
       "https://www.theverge.com/?p=1049436",
       "https://www.theverge.com/?p=1050928",
       "https://www.theverge.com/?p=1050956",
-      "https://www.theverge.com/?p=1051064"
+      "https://www.theverge.com/?p=1051064",
+      "https://www.theverge.com/?p=1051081"
     ],
     "the_decoder": [
       "https://the-decoder.com/?p=42043",
@@ -2464,7 +2464,6 @@
       "6b0dff6471fcd70001923c4d"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49554643",
       "https://news.ycombinator.com/item?id=49551096",
       "https://news.ycombinator.com/item?id=49554520",
       "https://news.ycombinator.com/item?id=49544762",
@@ -2763,12 +2762,12 @@
       "https://news.ycombinator.com/item?id=50778976",
       "https://news.ycombinator.com/item?id=50780836",
       "https://news.ycombinator.com/item?id=50783703",
-      "https://news.ycombinator.com/item?id=50784883"
+      "https://news.ycombinator.com/item?id=50784883",
+      "https://news.ycombinator.com/item?id=50787332"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108484648",
       "108484895",
       "108476958",
       "108483425",
@@ -3067,7 +3066,8 @@
       "108565204",
       "108565212",
       "108563237",
-      "108565233"
+      "108565233",
+      "108565246"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3249,7 +3249,8 @@
       "https://techcrunch.com/?p=3194070",
       "https://techcrunch.com/?p=3194090",
       "https://techcrunch.com/?p=3194642",
-      "https://techcrunch.com/?p=3195745"
+      "https://techcrunch.com/?p=3195745",
+      "https://techcrunch.com/?p=3195787"
     ],
     "crunchbase_news": [
       "https://news.crunchbase.com/?p=93880",
@@ -3553,8 +3554,6 @@
       "https://mittechreview.com.br/?p=293039"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1380382",
-      "https://olhardigital.com.br/?p=1380424",
       "https://olhardigital.com.br/?p=1380535",
       "https://olhardigital.com.br/?p=1380670",
       "https://olhardigital.com.br/?p=1380676",
@@ -3852,7 +3851,9 @@
       "https://olhardigital.com.br/?p=1395452",
       "https://olhardigital.com.br/?p=1395894",
       "https://olhardigital.com.br/?p=1395941",
-      "https://olhardigital.com.br/?p=1395944"
+      "https://olhardigital.com.br/?p=1395944",
+      "https://olhardigital.com.br/?p=1395966",
+      "https://olhardigital.com.br/?p=1395979"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=916808",
@@ -5313,72 +5314,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "2027",
-      "accelerates",
-      "agency",
-      "cloudflare",
-      "cyber",
-      "germany",
-      "joins",
-      "quantum",
-      "rollout",
-      "safe",
-      "transatlantic",
-      "warning"
-    ],
-    [
-      "computers",
-      "google",
-      "healthcare",
-      "local",
-      "medgemma",
-      "offline",
-      "open",
-      "phones",
-      "releases",
-      "runs"
-    ],
-    [
-      "boost",
-      "gemini",
-      "google",
-      "live",
-      "major",
-      "reveals",
-      "speed",
-      "translate"
-    ],
-    [
-      "center",
-      "data",
-      "families",
-      "high",
-      "microsoft",
-      "noise",
-      "pitched",
-      "sick",
-      "squealing",
-      "sued"
-    ],
-    [
-      "building",
-      "complementary",
-      "modes",
-      "work"
-    ],
-    [
-      "governance",
-      "rethinking",
-      "scale"
-    ],
-    [
-      "improve",
-      "itself",
-      "lazy",
-      "panic",
-      "still"
-    ],
     [
       "complaint",
       "emissions",
@@ -7218,6 +7153,78 @@
       "ciberneticos",
       "inteligencia",
       "riscos"
+    ],
+    [
+      "attorney",
+      "blanche",
+      "committed",
+      "crimes",
+      "doesn",
+      "general",
+      "nvidia",
+      "think",
+      "todd"
+    ],
+    [
+      "bipartisan",
+      "hearing",
+      "huang",
+      "jensen",
+      "lampoons",
+      "senate",
+      "whoopass"
+    ],
+    [
+      "100m",
+      "after",
+      "anything",
+      "builder",
+      "coding",
+      "down",
+      "reaching",
+      "shuts",
+      "startup",
+      "valuation",
+      "vibe",
+      "year"
+    ],
+    [
+      "agents",
+      "apple",
+      "build",
+      "could",
+      "store"
+    ],
+    [
+      "deputies",
+      "lutnick",
+      "meddled",
+      "much",
+      "nvidia",
+      "probes",
+      "went"
+    ],
+    [
+      "apoiar",
+      "criou",
+      "extremista",
+      "grupo",
+      "operacoes",
+      "pesquisa",
+      "revela",
+      "terroristas",
+      "unidades"
+    ],
+    [
+      "alice",
+      "central",
+      "escandalo",
+      "huang",
+      "kang",
+      "marido",
+      "nvidia",
+      "peca",
+      "quem"
     ]
   ]
 }
