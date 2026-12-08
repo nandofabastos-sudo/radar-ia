@@ -1339,7 +1339,6 @@
       "https://www.theverge.com/?p=1051371"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42102",
       "https://the-decoder.com/?p=42085",
       "https://the-decoder.com/?p=42108",
       "https://the-decoder.com/?p=42122",
@@ -1638,7 +1637,8 @@
       "https://the-decoder.com/?p=43815",
       "https://the-decoder.com/?p=43830",
       "https://the-decoder.com/?p=43825",
-      "https://the-decoder.com/?p=43653"
+      "https://the-decoder.com/?p=43653",
+      "https://the-decoder.com/?p=43839"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -2125,7 +2125,6 @@
       "https://www.technologyreview.com/?p=1151431"
     ],
     "wired_ai": [
-      "6a8f461323e3ef4f03be5d75",
       "6a90f09b06c510ef6758e955",
       "6a83230eadb8c867822be928",
       "6a8f5a92a900bd9d58336fff",
@@ -2424,7 +2423,8 @@
       "6b009f81835bfa4de33ecb69",
       "6b1182e6848c0b6b1a8ecce1",
       "6b12c774717f7b716797df93",
-      "6b12da992ea10ac8a3c0750d"
+      "6b12da992ea10ac8a3c0750d",
+      "6b16ae426bbd4126660051bf"
     ],
     "platformer": [
       "6a43ccef91f68700015b8c17",
@@ -2473,7 +2473,6 @@
       "6b0dff6471fcd70001923c4d"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49544762",
       "https://news.ycombinator.com/item?id=49550375",
       "https://news.ycombinator.com/item?id=49551760",
       "https://news.ycombinator.com/item?id=49563355",
@@ -2772,12 +2771,12 @@
       "https://news.ycombinator.com/item?id=50784883",
       "https://news.ycombinator.com/item?id=50787332",
       "https://news.ycombinator.com/item?id=50787397",
-      "https://news.ycombinator.com/item?id=50788769"
+      "https://news.ycombinator.com/item?id=50788769",
+      "https://news.ycombinator.com/item?id=50796504"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108488216",
       "108492612",
       "108493066",
       "108485906",
@@ -3076,7 +3075,8 @@
       "108565304",
       "108565455",
       "108564704",
-      "108565803"
+      "108565803",
+      "108565998"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3564,9 +3564,6 @@
       "https://mittechreview.com.br/?p=293659"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1380676",
-      "https://olhardigital.com.br/?p=1379951",
-      "https://olhardigital.com.br/?p=1380784",
       "https://olhardigital.com.br/?p=1380904",
       "https://olhardigital.com.br/?p=1380916",
       "https://olhardigital.com.br/?p=1380967",
@@ -3863,7 +3860,10 @@
       "https://olhardigital.com.br/?p=1395966",
       "https://olhardigital.com.br/?p=1395979",
       "https://olhardigital.com.br/?p=1396282",
-      "https://olhardigital.com.br/?p=1396291"
+      "https://olhardigital.com.br/?p=1396291",
+      "https://olhardigital.com.br/?p=1396294",
+      "https://olhardigital.com.br/?p=1396256",
+      "https://olhardigital.com.br/?p=1396330"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=916808",
@@ -4448,9 +4448,6 @@
       "https://canaltech.com.br/hardware/e-oficial-amd-confirma-renderizacao-neural-para-brigar-com-o-dlss-5-da-nvidia/"
     ],
     "tilt_uol": [
-      "https://economia.uol.com.br/noticias/deutsche-welle/2026/10/27/empresas-freiam-uso-de-ia-devido-a-falhas-e-altos-custos.htm",
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/10/27/ia-mantem-ataque-apos-alerta-de-dano-a-humanos-em-teste.ghtm",
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/10/27/openai-diz-ter-refutado-hipotese-central-da-computacao.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/10/27/apple-poe-chatbot-de-ia-no-pages-keynote-e-numbers.ghtm",
       "https://www.uol.com.br/tilt/colunas/iagora/2026/10/27/como-funciona-ia-da-microsoft-que-ja-acerta-mais-do-que-medicos-humanos.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/10/27/anthropic-e-openai-buscam-na-religiao-valores-morais-e-etica-ausentes-na-ia.ghtm",
@@ -4747,7 +4744,10 @@
       "https://tilt.uol.com.br/colunas/helton-simoes-gomes/2026/12/07/amiga-dos-agentes-empresas-moldam-para-robo-sistemas-feitos-para-pessoas.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/07/youtube-corta-royalties-de-musicas-100-feitas-por-ia-em-assinaturas.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/07/openai-pede-arquivamento-de-acoes-por-ataque-em-escola-e-cita-dever-legal.ghtm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/07/nvidia-openai-e-microsoft-formarao-consorcio-para-tornar-agentes-de-ia-interoperaveis.htm"
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/07/nvidia-openai-e-microsoft-formarao-consorcio-para-tornar-agentes-de-ia-interoperaveis.htm",
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/07/diretor-juridico-da-nvidia-diz-que-megaspeed-nao-apresentou-sinais-de-alerta-em-avaliacao.htm",
+      "https://www.uol.com.br/tilt/noticias/afp/2026/12/07/empresas-chinesas-adiam-lancamentos-de-ia-por-temor-sobre-ciberseguranca.htm",
+      "https://www.uol.com.br/vida/colunas/gustavo-miller/2026/12/08/muse-e-os-agentes-de-ia-bonitinhos-mas-ordinarios.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5325,110 +5325,11 @@
       "https://www.mobiletime.com.br/?p=868855",
       "https://www.mobiletime.com.br/?p=868897",
       "https://www.mobiletime.com.br/?p=868949",
-      "https://www.mobiletime.com.br/?p=868954"
+      "https://www.mobiletime.com.br/?p=868954",
+      "https://www.mobiletime.com.br/?p=869041"
     ]
   },
   "_titulos_recentes": [
-    [
-      "advertising",
-      "coding",
-      "growth",
-      "look",
-      "loom",
-      "risks",
-      "spam",
-      "startups",
-      "vibe"
-    ],
-    [
-      "congress",
-      "huang",
-      "jensen",
-      "lied",
-      "prosecuted",
-      "should",
-      "warren"
-    ],
-    [
-      "beating",
-      "credibility",
-      "huang",
-      "jensen",
-      "nvidia",
-      "senate",
-      "takes"
-    ],
-    [
-      "apocalypse",
-      "coming",
-      "encryption",
-      "keep",
-      "rumors"
-    ],
-    [
-      "king",
-      "silicon",
-      "valley",
-      "your"
-    ],
-    [
-      "answers",
-      "better",
-      "evaluators",
-      "getting",
-      "models",
-      "newer",
-      "openai",
-      "spotting",
-      "tailoring",
-      "tests",
-      "their"
-    ],
-    [
-      "accuses",
-      "anthropic",
-      "boogeyman",
-      "employee",
-      "former",
-      "needing",
-      "openai"
-    ],
-    [
-      "about",
-      "after",
-      "amazon",
-      "kids",
-      "knives",
-      "rules",
-      "safety",
-      "teach",
-      "tightens",
-      "toys"
-    ],
-    [
-      "changing",
-      "huang",
-      "jensen",
-      "keeps",
-      "story"
-    ],
-    [
-      "experts",
-      "minimax",
-      "mixture",
-      "model",
-      "multimodal",
-      "natively",
-      "open",
-      "weight"
-    ],
-    [
-      "4090",
-      "748b",
-      "deepseek",
-      "flash",
-      "unmodified"
-    ],
     [
       "build",
       "quit",
@@ -7250,6 +7151,99 @@
       "llms",
       "suporte",
       "toda"
+    ],
+    [
+      "creativity",
+      "effort",
+      "explain",
+      "human",
+      "label",
+      "measures",
+      "music",
+      "suno",
+      "wants"
+    ],
+    [
+      "anthropic",
+      "broken",
+      "researcher",
+      "safety",
+      "testing",
+      "wants"
+    ],
+    [
+      "irrelevant",
+      "skill"
+    ],
+    [
+      "china",
+      "chip",
+      "concern",
+      "diversion",
+      "earliest",
+      "involved",
+      "lawyer",
+      "likely",
+      "nvidia",
+      "recalls",
+      "supermicro"
+    ],
+    [
+      "anthropic",
+      "avancando",
+      "china",
+      "continuar",
+      "devem",
+      "frear"
+    ],
+    [
+      "ciberseguranca",
+      "criando",
+      "esta",
+      "paradoxo",
+      "setor",
+      "spotlight"
+    ],
+    [
+      "contradicoes",
+      "depoimento",
+      "diretor",
+      "expoe",
+      "huang",
+      "jensen",
+      "juridico",
+      "novas",
+      "nvidia"
+    ],
+    [
+      "alerta",
+      "apresentou",
+      "avaliacao",
+      "diretor",
+      "megaspeed",
+      "nvidia",
+      "sinais"
+    ],
+    [
+      "adiam",
+      "chinesas",
+      "ciberseguranca",
+      "empresas",
+      "lancamentos",
+      "temor"
+    ],
+    [
+      "agentes",
+      "bonitinhos",
+      "muse",
+      "ordinarios"
+    ],
+    [
+      "agentes",
+      "checkout",
+      "conecta",
+      "getnet",
+      "mastercard"
     ]
   ]
 }
