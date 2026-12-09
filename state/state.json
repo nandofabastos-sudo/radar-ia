@@ -737,8 +737,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3184717",
-      "https://techcrunch.com/?p=3184774",
       "https://techcrunch.com/?p=3184699",
       "https://techcrunch.com/?p=3184842",
       "https://techcrunch.com/?p=3184896",
@@ -1036,7 +1034,9 @@
       "https://techcrunch.com/?p=3196455",
       "https://techcrunch.com/?p=3196540",
       "https://techcrunch.com/?p=3196485",
-      "https://techcrunch.com/?p=3196604"
+      "https://techcrunch.com/?p=3196604",
+      "https://techcrunch.com/?p=3196616",
+      "https://techcrunch.com/?p=3196011"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1013113",
@@ -2481,9 +2481,6 @@
       "6b0dff6471fcd70001923c4d"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49563355",
-      "https://news.ycombinator.com/item?id=49563386",
-      "https://news.ycombinator.com/item?id=49568506",
       "https://news.ycombinator.com/item?id=49569366",
       "https://news.ycombinator.com/item?id=49574167",
       "https://news.ycombinator.com/item?id=49580164",
@@ -2780,15 +2777,14 @@
       "https://news.ycombinator.com/item?id=50788769",
       "https://news.ycombinator.com/item?id=50796504",
       "https://news.ycombinator.com/item?id=50809071",
-      "https://news.ycombinator.com/item?id=50810966"
+      "https://news.ycombinator.com/item?id=50810966",
+      "https://news.ycombinator.com/item?id=50806994",
+      "https://news.ycombinator.com/item?id=50810899",
+      "https://news.ycombinator.com/item?id=50813672"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108500668",
-      "108500929",
-      "108502453",
-      "108503877",
       "108504297",
       "108505005",
       "108507194",
@@ -3084,7 +3080,11 @@
       "108563733",
       "108565996",
       "108566500",
-      "108566606"
+      "108566606",
+      "108566829",
+      "108566783",
+      "108566857",
+      "108566929"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3269,7 +3269,8 @@
       "https://techcrunch.com/?p=3195745",
       "https://techcrunch.com/?p=3195787",
       "https://techcrunch.com/?p=3196135",
-      "https://techcrunch.com/?p=3196006"
+      "https://techcrunch.com/?p=3196006",
+      "https://techcrunch.com/?p=3196630"
     ],
     "crunchbase_news": [
       "https://news.crunchbase.com/?p=93880",
@@ -3576,9 +3577,6 @@
       "https://mittechreview.com.br/?p=293659"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1380967",
-      "https://olhardigital.com.br/?p=1380985",
-      "https://olhardigital.com.br/?p=1381000",
       "https://olhardigital.com.br/?p=1381039",
       "https://olhardigital.com.br/?p=1381196",
       "https://olhardigital.com.br/?p=1381210",
@@ -3875,7 +3873,10 @@
       "https://olhardigital.com.br/?p=1396256",
       "https://olhardigital.com.br/?p=1396330",
       "https://olhardigital.com.br/?p=1396597",
-      "https://olhardigital.com.br/?p=1396675"
+      "https://olhardigital.com.br/?p=1396675",
+      "https://olhardigital.com.br/?p=1396730",
+      "https://olhardigital.com.br/?p=1396704",
+      "https://olhardigital.com.br/?p=1396776"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=916808",
@@ -4160,7 +4161,6 @@
       "https://tecnoblog.net/?post_type=noticias&p=957156"
     ],
     "canaltech": [
-      "https://canaltech.com.br/smartphone/apple-e-samsung-avancam-enquanto-crise-da-ia-sufoca-marcas-chinesas/",
       "https://canaltech.com.br/hardware/nvidia-tem-planos-de-lancar-rtx-5080-com-24-gb-e-aposentar-modelo-de-16-gb/",
       "https://canaltech.com.br/games/chefao-da-epic-games-manda-devs-usarem-100-de-ia-para-criar-jogos/",
       "https://canaltech.com.br/apps/dev-cria-clone-gratuito-do-photoshop-word-e-excel-com-ajuda-da-ia/",
@@ -4459,11 +4459,10 @@
       "https://canaltech.com.br/apps/novo-visual-do-chatgpt-no-celular-irrita-usuarios-e-faz-openai-repensar-mudancas/",
       "https://canaltech.com.br/inteligencia-artificial/google-lanca-nano-banana-3-com-edicao-de-imagens-mais-precisa-e-novos-recursos/",
       "https://canaltech.com.br/internet-e-redes-sociais/canva-lanca-ia-para-criar-posts-e-apresentacoes-editaveis-de-graca/",
-      "https://canaltech.com.br/inteligencia-artificial/gigantes-de-ia-se-unem-para-padronizar-contexto-e-habilidades-de-agentes/"
+      "https://canaltech.com.br/inteligencia-artificial/gigantes-de-ia-se-unem-para-padronizar-contexto-e-habilidades-de-agentes/",
+      "https://canaltech.com.br/apps/whatsapp-testa-ferramenta-com-ia-para-apagar-prints-e-liberar-espaco-no-celular/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/10/28/app-leva-chatgpt-e-gemini-a-nokia-6300-de-quase-20-anos.ghtm",
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/10/28/pais-acusam-gpt-4o-de-orientar-filha-a-cortar-remedio-contra-epilepsia.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/10/28/onu-inteligencia-artificial-nao-pode-alimentar-estereotipos-de-genero-br.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/10/28/nova-york-veta-chatbots-que-fingem-ser-amigos-de-menores.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/10/28/oracle-ameniza-preocupacoes-com-gastos-em-ia-com-plano-para-tornar-fluxo-de-caixa-positivo.htm",
@@ -4761,7 +4760,9 @@
       "https://www.uol.com.br/flash/?c=6b183eb9458023fc4885f89a",
       "https://www.uol.com.br/tilt/noticias/afp/2026/12/08/eua-acusam-tres-pessoas-de-contrabando-de-chips-da-nvidia-para-a-china.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/08/bbc-teste-expoe-brecha-em-grok-e-gemini-para-criar-explosivos.ghtm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/08/anthropic-barra-uso-de-claude-para-novos-metodos-de-quebra-de-criptografia.htm"
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/08/anthropic-barra-uso-de-claude-para-novos-metodos-de-quebra-de-criptografia.htm",
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/08/eua-alegam-que-ceo-chines-colaborou-com-megaspeed-para-desviar-tecnologia-da-nvidia-para-china.htm",
+      "https://www.uol.com.br/tilt/noticias/afp/2026/12/08/ceo-da-anthropic-acolhe-planos-da-california-para-regulamentar-ia.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5351,157 +5352,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "ajudado",
-      "chineses",
-      "hackers",
-      "invadir",
-      "sistemas",
-      "teria"
-    ],
-    [
-      "admite",
-      "canal",
-      "denuncias",
-      "falhas",
-      "gestao",
-      "interno",
-      "nvidia",
-      "problemas",
-      "revela"
-    ],
-    [
-      "aberta",
-      "arquitetura",
-      "brasil",
-      "espaco",
-      "ganha",
-      "recife",
-      "risc",
-      "servidor"
-    ],
-    [
-      "alema",
-      "alerta",
-      "ataques",
-      "chefe",
-      "cibernetica",
-      "esta",
-      "ninguem",
-      "preparado",
-      "seguranca"
-    ],
-    [
-      "afirma",
-      "dito",
-      "fazerem",
-      "nvidia",
-      "quiserem",
-      "republicanos",
-      "trump"
-    ],
-    [
-      "centrados",
-      "charles",
-      "humano",
-      "lancam",
-      "principios",
-      "techs"
-    ],
-    [
-      "anthropic",
-      "china",
-      "hackers",
-      "openai",
-      "sistemas",
-      "vulneraveis"
-    ],
-    [
-      "advocacia",
-      "clientes",
-      "custos",
-      "economia",
-      "escritorios",
-      "poucos",
-      "relatam"
-    ],
-    [
-      "instagram",
-      "meta",
-      "mostra",
-      "quem",
-      "segue",
-      "voce",
-      "volta"
-    ],
-    [
-      "agencias",
-      "china",
-      "hackers",
-      "invadir",
-      "ligados",
-      "segundo",
-      "usaram"
-    ],
-    [
-      "credito",
-      "estruturado",
-      "lanca",
-      "levar",
-      "mercado",
-      "quick",
-      "soft"
-    ],
-    [
-      "anthropic",
-      "give",
-      "metr",
-      "parliament",
-      "refuses",
-      "report",
-      "safety",
-      "unredacted"
-    ],
-    [
-      "break",
-      "complex",
-      "help",
-      "human",
-      "into",
-      "latest",
-      "models",
-      "network",
-      "openai",
-      "simulated",
-      "without"
-    ],
-    [
-      "asking",
-      "discovery",
-      "made",
-      "openai",
-      "without"
-    ],
-    [
-      "acirra",
-      "agente",
-      "briga",
-      "chega",
-      "google",
-      "meta",
-      "muse",
-      "openai",
-      "pais"
-    ],
-    [
-      "advances",
-      "anthropic",
-      "cryptography",
-      "joint",
-      "openai",
-      "recent",
-      "statement"
-    ],
     [
       "does",
       "huang",
@@ -7238,6 +7088,157 @@
       "criar",
       "estrategico",
       "usar"
+    ],
+    [
+      "agents",
+      "calls",
+      "control",
+      "human",
+      "laws",
+      "microsoft",
+      "slipping",
+      "warning"
+    ],
+    [
+      "elon",
+      "going",
+      "mega",
+      "merger",
+      "musk",
+      "never",
+      "spacex",
+      "tesla"
+    ],
+    [
+      "development",
+      "here",
+      "local"
+    ],
+    [
+      "2026",
+      "state"
+    ],
+    [
+      "chiffre",
+      "cryptography",
+      "research",
+      "restricting",
+      "usage"
+    ],
+    [
+      "after",
+      "billion",
+      "business",
+      "buyout",
+      "cooling",
+      "deal",
+      "expand",
+      "fall",
+      "modexus",
+      "samsung",
+      "shares"
+    ],
+    [
+      "chatgpt",
+      "court",
+      "filing",
+      "generated",
+      "graphic",
+      "mass",
+      "ridge",
+      "scenarios",
+      "shooter",
+      "tumbler",
+      "violent"
+    ],
+    [
+      "agency",
+      "brings",
+      "charges",
+      "china",
+      "chip",
+      "diversion",
+      "executives",
+      "linked",
+      "megaspeed",
+      "reportedly"
+    ],
+    [
+      "attend",
+      "david",
+      "dimon",
+      "house",
+      "jamie",
+      "meeting",
+      "security",
+      "solomon",
+      "white"
+    ],
+    [
+      "126m",
+      "after",
+      "just",
+      "last",
+      "mecka",
+      "months",
+      "raises",
+      "robotics",
+      "round",
+      "startup",
+      "valuation"
+    ],
+    [
+      "bomba",
+      "consegue",
+      "fabricar",
+      "gemini",
+      "grok",
+      "instrucoes",
+      "usando"
+    ],
+    [
+      "agora",
+      "ajudar",
+      "anthropic",
+      "claude",
+      "criptografia",
+      "fala",
+      "proibe",
+      "quebrar"
+    ],
+    [
+      "conversei",
+      "gitex",
+      "humanoide",
+      "milhao",
+      "robo"
+    ],
+    [
+      "apagar",
+      "celular",
+      "espaco",
+      "ferramenta",
+      "liberar",
+      "prints",
+      "testa",
+      "whatsapp"
+    ],
+    [
+      "alegam",
+      "china",
+      "chines",
+      "colaborou",
+      "desviar",
+      "megaspeed",
+      "nvidia",
+      "tecnologia"
+    ],
+    [
+      "acolhe",
+      "anthropic",
+      "california",
+      "planos",
+      "regulamentar"
     ]
   ]
 }
