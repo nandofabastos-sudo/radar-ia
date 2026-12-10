@@ -445,7 +445,8 @@
       "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+      "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
     ],
     "microsoft_ai": [
       "https://news.microsoft.com/source/?p=24749",
@@ -738,10 +739,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3185181",
-      "https://techcrunch.com/?p=3185152",
-      "https://techcrunch.com/?p=3185205",
-      "https://techcrunch.com/?p=3185172",
       "https://techcrunch.com/?p=3185268",
       "https://techcrunch.com/?p=3185305",
       "https://techcrunch.com/?p=3185307",
@@ -1037,10 +1034,13 @@
       "https://techcrunch.com/?p=3197301",
       "https://techcrunch.com/?p=3197286",
       "https://techcrunch.com/?p=3197200",
-      "https://techcrunch.com/?p=3197414"
+      "https://techcrunch.com/?p=3197414",
+      "https://techcrunch.com/?p=3197412",
+      "https://techcrunch.com/?p=3197273",
+      "https://techcrunch.com/?p=3197455",
+      "https://techcrunch.com/?p=3196905"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1013954",
       "https://www.theverge.com/?p=1014246",
       "https://www.theverge.com/?p=1014284",
       "https://www.theverge.com/?p=1014627",
@@ -1339,11 +1339,10 @@
       "https://www.theverge.com/?p=1052708",
       "https://www.theverge.com/?p=1052532",
       "https://www.theverge.com/?p=1052977",
-      "https://www.theverge.com/?p=1052926"
+      "https://www.theverge.com/?p=1052926",
+      "https://www.theverge.com/?p=1053443"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42191",
-      "https://the-decoder.com/?p=42199",
       "https://the-decoder.com/?p=42208",
       "https://the-decoder.com/?p=42211",
       "https://the-decoder.com/?p=42195",
@@ -1641,7 +1640,9 @@
       "https://the-decoder.com/?p=43894",
       "https://the-decoder.com/?p=43906",
       "https://the-decoder.com/?p=43900",
-      "https://the-decoder.com/?p=43913"
+      "https://the-decoder.com/?p=43913",
+      "https://the-decoder.com/?p=43918",
+      "https://the-decoder.com/?p=43924"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -2137,8 +2138,6 @@
       "https://www.technologyreview.com/?p=1151901"
     ],
     "wired_ai": [
-      "6a91a28c803370e4d9cbd822",
-      "6a8dc20a07538691fe0533d6",
       "6a832bd4364359700ebc52b3",
       "6a9582ab4bec28bfced5a370",
       "6a95c50b1ed47ec1f88c0129",
@@ -2436,7 +2435,9 @@
       "6b12fd8a78fb7f47f0fce742",
       "6b184e59d908f3fa1e5fbba8",
       "6b1817893cef18d97c9142b0",
-      "6b170f7788300a4973962f8b"
+      "6b170f7788300a4973962f8b",
+      "6b183b1ce2f4f2fcd25aa09b",
+      "6b0da5ca30ff7d65e8fc9f34"
     ],
     "platformer": [
       "6a43ccef91f68700015b8c17",
@@ -2485,7 +2486,6 @@
       "6b0dff6471fcd70001923c4d"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49574167",
       "https://news.ycombinator.com/item?id=49580164",
       "https://news.ycombinator.com/item?id=49586898",
       "https://news.ycombinator.com/item?id=49585644",
@@ -2784,15 +2784,12 @@
       "https://news.ycombinator.com/item?id=50806994",
       "https://news.ycombinator.com/item?id=50810899",
       "https://news.ycombinator.com/item?id=50813672",
-      "https://news.ycombinator.com/item?id=50823377"
+      "https://news.ycombinator.com/item?id=50823377",
+      "https://news.ycombinator.com/item?id=50833479"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108512037",
-      "108511426",
-      "108511433",
-      "108512039",
       "108506116",
       "108511899",
       "108513230",
@@ -3088,7 +3085,11 @@
       "108566667",
       "108566623",
       "108567389",
-      "108567501"
+      "108567501",
+      "108566905",
+      "108567847",
+      "108567850",
+      "108567958"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3588,8 +3589,6 @@
       "https://mittechreview.com.br/?p=294083"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1381210",
-      "https://olhardigital.com.br/?p=1381357",
       "https://olhardigital.com.br/?p=1381345",
       "https://olhardigital.com.br/?p=1381389",
       "https://olhardigital.com.br/?p=1381539",
@@ -3887,7 +3886,9 @@
       "https://olhardigital.com.br/?p=1396704",
       "https://olhardigital.com.br/?p=1396776",
       "https://olhardigital.com.br/?p=1397127",
-      "https://olhardigital.com.br/?p=1397125"
+      "https://olhardigital.com.br/?p=1397125",
+      "https://olhardigital.com.br/?p=1397136",
+      "https://olhardigital.com.br/?p=1397202"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=916808",
@@ -4479,11 +4480,6 @@
       "https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/flash/?c=6ae0c3e58fae8c409fb0df4f",
-      "https://www.uol.com.br/tilt/colunas/helton-simoes-gomes/2026/10/29/parlamentar-tem-voz-recriada-com-ia-e-faz-discurso-historico-no-reino-unido.htm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/10/29/samsung-preve-que-escassez-de-chips-de-ia-se-agrave.htm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/10/29/finlandia-inicia-investigacao-criminal-sobre-danos-ambientais-em-data-center-do-google.htm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/10/29/alphabet-lucra-bilhoes-com-chips-de-ia-mas-formacao-de-estoque-aperta-o-caixa.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/10/29/hackers-expoem-dados-de-41-mil-agentes-de-imigracao-dos-eua.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/10/29/eua-suspeitam-de-espionagem-chinesa-ligada-ao-ceo-da-nvidia.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/10/29/siri-ai-no-ios-27-veja-como-usar-e-aparelhos-compativeis-no-brasil.ghtm",
@@ -4778,7 +4774,12 @@
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/09/levantamento-data-center-brasil.ghtm",
       "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/09/reino-unido-investiga-meta-por-bloquear-outros-assistentes-de-ia-no-whatsapp.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/09/cia-compartilha-inteligencia-sobre-ia-da-china-com-gigantes-de-tecnologia-diz-jornal.ghtm",
-      "https://www.uol.com.br/tilt/noticias/afp/2026/12/09/megaspeed-nega-vinculo-com-chines-acusado-de-contrabandear-chips-da-nvidia.htm"
+      "https://www.uol.com.br/tilt/noticias/afp/2026/12/09/megaspeed-nega-vinculo-com-chines-acusado-de-contrabandear-chips-da-nvidia.htm",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/09/salario-ceo-nvidia-1-dolar-por-ano-ate-2028.ghtm",
+      "https://www.uol.com.br/tilt/noticias/afp/2026/12/09/consulta-ao-chatgpt-usa-energia-equivalente-a-2-minutos-de-tv-diz-openai.htm",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/10/a-ia-piorou-ou-os-usuarios-ficaram-mais-exigentes.ghtm",
+      "https://www.uol.com.br/flash/?c=6b184e2534b665ea05d0fc0a",
+      "https://www.uol.com.br/flash/?c=6b18502b415fd3002c727e68"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5371,230 +5372,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "agent",
-      "alice",
-      "foreign",
-      "huang",
-      "investigates",
-      "over",
-      "potential",
-      "violations"
-    ],
-    [
-      "agente",
-      "busca",
-      "empresa",
-      "google",
-      "planeja",
-      "virar"
-    ],
-    [
-      "2027",
-      "celular",
-      "devem",
-      "dolar",
-      "elevados",
-      "manter",
-      "precos"
-    ],
-    [
-      "evaluation",
-      "google",
-      "intensive",
-      "join",
-      "kaggle"
-    ],
-    [
-      "agent",
-      "meet",
-      "muse",
-      "personal",
-      "your"
-    ],
-    [
-      "across",
-      "break",
-      "fields",
-      "ground",
-      "invite",
-      "models",
-      "nvidia",
-      "open",
-      "researchers"
-    ],
-    [
-      "american",
-      "manufacturing",
-      "needs",
-      "nvidia",
-      "suppliers"
-    ],
-    [
-      "anxiety",
-      "better",
-      "cyber",
-      "encryption",
-      "promising",
-      "raises",
-      "security",
-      "series",
-      "time"
-    ],
-    [
-      "cohere",
-      "launches",
-      "model",
-      "nano",
-      "open",
-      "source",
-      "transcription",
-      "updates",
-      "version"
-    ],
-    [
-      "call",
-      "disagreements",
-      "merger",
-      "over",
-      "spacex",
-      "tesla",
-      "valuation"
-    ],
-    [
-      "chatgpt",
-      "conversations",
-      "dismiss",
-      "judge",
-      "lawsuits",
-      "openai",
-      "rejects",
-      "school",
-      "seal",
-      "seeks",
-      "shooting"
-    ],
-    [
-      "counts",
-      "generated",
-      "label",
-      "music",
-      "redefine",
-      "suno",
-      "wants",
-      "what"
-    ],
-    [
-      "beijing",
-      "catch",
-      "chinese",
-      "deal",
-      "helped",
-      "labs",
-      "nvidia",
-      "regulators",
-      "secret"
-    ],
-    [
-      "agent",
-      "deliveries",
-      "doordash",
-      "instinct",
-      "team"
-    ],
-    [
-      "paranoia",
-      "welcome"
-    ],
-    [
-      "agents",
-      "connect",
-      "microsoft",
-      "nvidia",
-      "openai",
-      "team"
-    ],
-    [
-      "could",
-      "crack",
-      "encryption",
-      "help",
-      "intelligence",
-      "internet",
-      "limits",
-      "research",
-      "wants"
-    ],
-    [
-      "blasts",
-      "centers",
-      "data",
-      "ganzi",
-      "germany",
-      "grid",
-      "investor",
-      "marc",
-      "percent",
-      "renewable",
-      "rule",
-      "tapped",
-      "warning",
-      "while"
-    ],
-    [
-      "arrive",
-      "biotech",
-      "cybersecurity",
-      "global",
-      "incident",
-      "late",
-      "major",
-      "peng",
-      "rules",
-      "stop",
-      "warns",
-      "will",
-      "xiao"
-    ],
-    [
-      "agents",
-      "bets",
-      "builder",
-      "burj",
-      "check",
-      "face",
-      "keep",
-      "khalifa",
-      "labs",
-      "lawsuits",
-      "models",
-      "their",
-      "they",
-      "warns"
-    ],
-    [
-      "amodei",
-      "anthropic",
-      "fight",
-      "investor",
-      "mafia",
-      "rules",
-      "safety",
-      "state",
-      "style",
-      "threats",
-      "used"
-    ],
-    [
-      "benchmarks",
-      "cohere",
-      "open",
-      "recognition",
-      "speech",
-      "tops",
-      "transcribe",
-      "weight"
-    ],
     [
       "blaming",
       "companies",
@@ -7261,6 +7038,232 @@
       "moises",
       "treino",
       "veta"
+    ],
+    [
+      "agents",
+      "coding",
+      "eligible",
+      "google",
+      "plan",
+      "ultra",
+      "your"
+    ],
+    [
+      "a16z",
+      "after",
+      "checks",
+      "discovery",
+      "drug",
+      "hits",
+      "index",
+      "sequoia",
+      "startup",
+      "valkai",
+      "valuation"
+    ],
+    [
+      "called",
+      "chief",
+      "foil",
+      "former",
+      "infrastructure",
+      "launches",
+      "product",
+      "startup",
+      "trust"
+    ],
+    [
+      "about",
+      "business",
+      "issued",
+      "just",
+      "nvidia",
+      "problems",
+      "slew",
+      "warnings"
+    ],
+    [
+      "carl",
+      "challenger",
+      "more",
+      "nothing",
+      "plans",
+      "than",
+      "wearables"
+    ],
+    [
+      "chatgpt",
+      "conversations",
+      "interventions",
+      "involving",
+      "openai",
+      "others",
+      "risk",
+      "violence"
+    ],
+    [
+      "approach",
+      "behind",
+      "brain",
+      "brings",
+      "foundation",
+      "meta",
+      "model",
+      "modern",
+      "research"
+    ],
+    [
+      "about",
+      "answers",
+      "anthropic",
+      "before",
+      "change",
+      "even",
+      "future",
+      "internal",
+      "model",
+      "post",
+      "reasoned",
+      "started",
+      "training",
+      "unreleased",
+      "updates",
+      "would"
+    ],
+    [
+      "fallout",
+      "financial",
+      "huang",
+      "investors",
+      "jensen",
+      "nvidia",
+      "potential",
+      "scandal",
+      "warns"
+    ],
+    [
+      "break",
+      "china",
+      "enlisting",
+      "grip",
+      "manufacturing",
+      "robots",
+      "startup"
+    ],
+    [
+      "bill",
+      "federal",
+      "frontier",
+      "oversight",
+      "provide"
+    ],
+    [
+      "commerce",
+      "delayed",
+      "investigating",
+      "matters",
+      "megaspeed",
+      "nvidia",
+      "others",
+      "related"
+    ],
+    [
+      "forfeited",
+      "huang",
+      "jensen",
+      "million",
+      "nvidia",
+      "resigned",
+      "salary",
+      "take",
+      "when",
+      "will"
+    ],
+    [
+      "chip",
+      "demand",
+      "jump",
+      "november",
+      "sales",
+      "stays",
+      "strong",
+      "tsmc"
+    ],
+    [
+      "after",
+      "alleging",
+      "china",
+      "chips",
+      "deal",
+      "director",
+      "fired",
+      "flagging",
+      "former",
+      "involving",
+      "nvidia",
+      "sales",
+      "sues",
+      "supermicro"
+    ],
+    [
+      "amanha",
+      "brasil",
+      "centers",
+      "data",
+      "infraestrutura",
+      "nossa",
+      "olhar"
+    ],
+    [
+      "entrega",
+      "nvidia",
+      "relatorio",
+      "resumo",
+      "streamings",
+      "taxados",
+      "techs"
+    ],
+    [
+      "2028",
+      "ganhar",
+      "nvidia",
+      "salario"
+    ],
+    [
+      "chatgpt",
+      "consulta",
+      "energia",
+      "equivalente",
+      "minutos",
+      "openai"
+    ],
+    [
+      "alta",
+      "aponta",
+      "estudo",
+      "exigentes",
+      "reprovacao",
+      "respostas",
+      "usuarios"
+    ],
+    [
+      "agora",
+      "cavalo",
+      "dinheiro",
+      "empaca",
+      "ganhar",
+      "openai",
+      "prioridade"
+    ],
+    [
+      "aponta",
+      "arranjar",
+      "demora",
+      "emprego",
+      "outro",
+      "perde",
+      "pesquisa",
+      "quem"
     ]
   ]
 }
