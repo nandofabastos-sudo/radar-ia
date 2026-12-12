@@ -743,7 +743,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3185656",
       "https://techcrunch.com/?p=3185713",
       "https://techcrunch.com/?p=3185667",
       "https://techcrunch.com/?p=3185376",
@@ -1042,10 +1041,10 @@
       "https://techcrunch.com/?p=3197946",
       "https://techcrunch.com/?p=3197956",
       "https://techcrunch.com/?p=3197947",
-      "https://techcrunch.com/?p=3198112"
+      "https://techcrunch.com/?p=3198112",
+      "https://techcrunch.com/?p=3198032"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1015824",
       "https://www.theverge.com/?p=1016443",
       "https://www.theverge.com/?p=1015811",
       "https://www.theverge.com/?p=1016399",
@@ -1344,10 +1343,10 @@
       "https://www.theverge.com/?p=1054194",
       "https://www.theverge.com/?p=1053803",
       "https://www.theverge.com/?p=1054342",
-      "https://www.theverge.com/?p=1054987"
+      "https://www.theverge.com/?p=1054987",
+      "https://www.theverge.com/?p=1055315"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42296",
       "https://the-decoder.com/?p=42299",
       "https://the-decoder.com/?p=42313",
       "https://the-decoder.com/?p=42305",
@@ -1646,7 +1645,8 @@
       "https://the-decoder.com/?p=43999",
       "https://the-decoder.com/?p=44019",
       "https://the-decoder.com/?p=44012",
-      "https://the-decoder.com/?p=44029"
+      "https://the-decoder.com/?p=44029",
+      "https://the-decoder.com/?p=44040"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -2145,7 +2145,6 @@
       "https://www.technologyreview.com/?p=1152208"
     ],
     "wired_ai": [
-      "6a9583dc88d28650c32558cc",
       "6a98445d5b3846267183e587",
       "6a98b7478c9d6f1d2a0923d6",
       "6a8726cd18568cdcce1a1065",
@@ -2444,7 +2443,8 @@
       "6b1866130b47bd23abd55a9b",
       "6b1af84d41555c19547a796b",
       "6b1ada2149ca2e53a8fe5e17",
-      "6b19f250149c1049d70dbfaa"
+      "6b19f250149c1049d70dbfaa",
+      "6b19aadeaa8da585b62c976a"
     ],
     "platformer": [
       "6a43ccef91f68700015b8c17",
@@ -2494,8 +2494,6 @@
       "6b1b1c5adf1a7f0001208aed"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49610538",
-      "https://news.ycombinator.com/item?id=49611251",
       "https://news.ycombinator.com/item?id=49613262",
       "https://news.ycombinator.com/item?id=49615537",
       "https://news.ycombinator.com/item?id=49616968",
@@ -2793,13 +2791,13 @@
       "https://news.ycombinator.com/item?id=50848787",
       "https://news.ycombinator.com/item?id=50850418",
       "https://news.ycombinator.com/item?id=50852005",
-      "https://news.ycombinator.com/item?id=50857431"
+      "https://news.ycombinator.com/item?id=50857431",
+      "https://news.ycombinator.com/item?id=50852427",
+      "https://news.ycombinator.com/item?id=50859326"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108522890",
-      "108484357",
       "108511568",
       "108526275",
       "108525706",
@@ -3097,7 +3095,9 @@
       "108568655",
       "108568985",
       "108569064",
-      "108569166"
+      "108569166",
+      "108568695",
+      "108567366"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3607,9 +3607,6 @@
       "https://mittechreview.com.br/?p=294484"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1381554",
-      "https://olhardigital.com.br/?p=1381592",
-      "https://olhardigital.com.br/?p=1381590",
       "https://olhardigital.com.br/?p=1381618",
       "https://olhardigital.com.br/?p=1381627",
       "https://olhardigital.com.br/?p=1381644",
@@ -3906,7 +3903,10 @@
       "https://olhardigital.com.br/?p=1397202",
       "https://olhardigital.com.br/?p=1397577",
       "https://olhardigital.com.br/?p=1397847",
-      "https://olhardigital.com.br/?p=1397879"
+      "https://olhardigital.com.br/?p=1397879",
+      "https://olhardigital.com.br/?p=1397953",
+      "https://olhardigital.com.br/?p=1397965",
+      "https://olhardigital.com.br/?p=1397764"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=916808",
@@ -4502,7 +4502,6 @@
       "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/colunas/helton-simoes-gomes/2026/11/02/humanos-estariam-presos-se-fizessem-o-que-ia-faz-diz-lider-de-think-tank.htm",
       "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/11/02/ia-consegue-criar-virus-que-se-espalha-por-conta-propria-em-eletrodomesticos.htm",
       "https://www.uol.com.br/tilt/colunas/iagora/2026/11/03/teste-sinistro-mostra-que-ia-nao-sente-pena-de-ferir-humanos.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/03/apple-watch-testa-ia-que-recupera-falas-e-resume-conversas.ghtm",
@@ -4801,7 +4800,8 @@
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/11/baixa-adocao-de-ia-no-trabalho-ameaca-aprofundar-abismo-entre-paises-diz-ocde.htm",
       "https://www.uol.com.br/tilt/noticias/afp/2026/12/11/universidade-australiana-cria-fonte-especial-para-impedir-que-ia-copie-textos.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/11/novo-modelo-da-openai-analisa-som-e-movimento-em-videos.ghtm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/11/nvidia-troca-venda-por-aluguel-de-chips-e-assume-riscos-de-depreciacao-de-hardware.htm"
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/11/nvidia-troca-venda-por-aluguel-de-chips-e-assume-riscos-de-depreciacao-de-hardware.htm",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/12/assistentes-de-ia-falam-portugues-mas-sabem-conversar-com-brasileiros.ghtm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5404,138 +5404,11 @@
       "https://www.mobiletime.com.br/?p=868664",
       "https://www.mobiletime.com.br/?p=869221",
       "https://www.mobiletime.com.br/?p=869225",
-      "https://www.mobiletime.com.br/?p=869232"
+      "https://www.mobiletime.com.br/?p=869232",
+      "https://www.mobiletime.com.br/?p=869369"
     ]
   },
   "_titulos_recentes": [
-    [
-      "bill",
-      "center",
-      "data",
-      "first",
-      "hawley",
-      "introduces",
-      "moratorium",
-      "republican",
-      "senator"
-    ],
-    [
-      "inside",
-      "launches",
-      "mechanics",
-      "million",
-      "peer",
-      "powers",
-      "robots",
-      "world"
-    ],
-    [
-      "governor",
-      "help",
-      "made",
-      "over",
-      "reforms",
-      "york"
-    ],
-    [
-      "agent",
-      "gemini",
-      "google",
-      "rolling",
-      "work"
-    ],
-    [
-      "confusing",
-      "cryptography",
-      "post",
-      "quantum",
-      "transition",
-      "urgent"
-    ],
-    [
-      "cloudflare",
-      "crypto",
-      "into",
-      "matthew",
-      "prince",
-      "security",
-      "turned",
-      "warning"
-    ],
-    [
-      "attackers",
-      "behind",
-      "checks",
-      "companies",
-      "driven",
-      "finds",
-      "leave",
-      "ownership",
-      "sacr",
-      "security",
-      "superficial",
-      "unclear",
-      "weeks"
-    ],
-    [
-      "carbon",
-      "earthborne",
-      "gains",
-      "gemini",
-      "human",
-      "nears",
-      "practice",
-      "rangers"
-    ],
-    [
-      "capabilities",
-      "compute",
-      "driven",
-      "exciting",
-      "frontier",
-      "internal",
-      "jump",
-      "model",
-      "openai",
-      "unlocks"
-    ],
-    [
-      "companies",
-      "first",
-      "intelligence",
-      "private",
-      "reportedly",
-      "secret",
-      "sharing",
-      "time"
-    ],
-    [
-      "chatgpt",
-      "everyday",
-      "openai",
-      "text",
-      "unreliable",
-      "watermark"
-    ],
-    [
-      "alice",
-      "alleged",
-      "china",
-      "chips",
-      "huang",
-      "nvidia",
-      "role",
-      "show",
-      "smuggling",
-      "texts",
-      "unsealed"
-    ],
-    [
-      "catalyst",
-      "fraud",
-      "growth",
-      "prevention"
-    ],
     [
       "2030",
       "checked",
@@ -7255,6 +7128,118 @@
       "meta",
       "proprio",
       "whatsapp"
+    ],
+    [
+      "delivery",
+      "founder",
+      "newest",
+      "project",
+      "robot",
+      "shape",
+      "shifting",
+      "zoox"
+    ],
+    [
+      "c2pa",
+      "checking",
+      "detector",
+      "google",
+      "metadata",
+      "synthid"
+    ],
+    [
+      "2027",
+      "eyeing",
+      "misses",
+      "nearly",
+      "november",
+      "openai",
+      "reportedly",
+      "still",
+      "targets",
+      "while"
+    ],
+    [
+      "alert",
+      "here",
+      "launching",
+      "scam",
+      "tool",
+      "whatsapp",
+      "works"
+    ],
+    [
+      "cryptography",
+      "researchers",
+      "statement"
+    ],
+    [
+      "astra",
+      "behind",
+      "claude",
+      "cost",
+      "fable",
+      "lower",
+      "point",
+      "task"
+    ],
+    [
+      "crisis",
+      "deepens",
+      "draws",
+      "huang",
+      "increased",
+      "nvidia",
+      "return",
+      "role",
+      "scrutiny",
+      "trump"
+    ],
+    [
+      "ambitions",
+      "betting",
+      "energy",
+      "europe",
+      "homegrown",
+      "power",
+      "startups"
+    ],
+    [
+      "adia",
+      "anthropic",
+      "identificar",
+      "riscos",
+      "seguranca",
+      "treinamento"
+    ],
+    [
+      "aposta",
+      "fracasso",
+      "modelo",
+      "openai",
+      "perde",
+      "receita",
+      "tudo"
+    ],
+    [
+      "agente",
+      "automacao",
+      "decide",
+      "robo"
+    ],
+    [
+      "assistentes",
+      "brasileiros",
+      "conversar",
+      "falam",
+      "portugues",
+      "sabem"
+    ],
+    [
+      "apoiar",
+      "expert",
+      "investidor",
+      "lanca"
     ]
   ]
 }
