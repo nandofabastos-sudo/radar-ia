@@ -743,8 +743,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3185780",
-      "https://techcrunch.com/?p=3185848",
       "https://techcrunch.com/?post_type=tc_video&p=3185895",
       "https://techcrunch.com/?post_type=tc_podcast&p=3185898",
       "https://techcrunch.com/?p=3185929",
@@ -1042,7 +1040,9 @@
       "https://techcrunch.com/?p=3198032",
       "https://techcrunch.com/?p=3198263",
       "https://techcrunch.com/?p=3198240",
-      "https://techcrunch.com/?p=3198274"
+      "https://techcrunch.com/?p=3198274",
+      "https://techcrunch.com/?p=3198282",
+      "https://techcrunch.com/?p=3197984"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1015408",
@@ -1347,11 +1347,6 @@
       "https://www.theverge.com/?p=1055420"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42327",
-      "https://the-decoder.com/?p=42331",
-      "https://the-decoder.com/?p=42335",
-      "https://the-decoder.com/?p=42338",
-      "https://the-decoder.com/?p=42340",
       "https://the-decoder.com/?p=42344",
       "https://the-decoder.com/?p=42352",
       "https://the-decoder.com/?p=42359",
@@ -1646,7 +1641,12 @@
       "https://the-decoder.com/?p=44049",
       "https://the-decoder.com/?p=44057",
       "https://the-decoder.com/?p=44066",
-      "https://the-decoder.com/?p=44069"
+      "https://the-decoder.com/?p=44069",
+      "https://the-decoder.com/?p=43821",
+      "https://the-decoder.com/?p=44082",
+      "https://the-decoder.com/?p=44087",
+      "https://the-decoder.com/?p=44085",
+      "https://the-decoder.com/?p=44097"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -2145,7 +2145,6 @@
       "https://www.technologyreview.com/?p=1152208"
     ],
     "wired_ai": [
-      "6a98b7478c9d6f1d2a0923d6",
       "6a8726cd18568cdcce1a1065",
       "6a906b97096f095c67a177d0",
       "6a91b5991f4267c18de22d44",
@@ -2444,7 +2443,8 @@
       "6b1ada2149ca2e53a8fe5e17",
       "6b19f250149c1049d70dbfaa",
       "6b19aadeaa8da585b62c976a",
-      "6b1c2b2940c48cf81b013fa3"
+      "6b1c2b2940c48cf81b013fa3",
+      "6b1b75b9f7afdbffc0efb20d"
     ],
     "platformer": [
       "6a43ccef91f68700015b8c17",
@@ -2798,8 +2798,6 @@
   },
   "mercado": {
     "cnbc_tech": [
-      "108511568",
-      "108526275",
       "108525706",
       "108528037",
       "108527911",
@@ -3097,7 +3095,9 @@
       "108569064",
       "108569166",
       "108568695",
-      "108567366"
+      "108567366",
+      "108569779",
+      "108569813"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3608,8 +3608,6 @@
       "https://mittechreview.com.br/?p=294343"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1381627",
-      "https://olhardigital.com.br/?p=1381644",
       "https://olhardigital.com.br/?p=1381658",
       "https://olhardigital.com.br/?p=1381671",
       "https://olhardigital.com.br/?p=1381679",
@@ -3907,7 +3905,9 @@
       "https://olhardigital.com.br/?p=1397953",
       "https://olhardigital.com.br/?p=1397965",
       "https://olhardigital.com.br/?p=1397764",
-      "https://olhardigital.com.br/?p=1398059"
+      "https://olhardigital.com.br/?p=1398059",
+      "https://olhardigital.com.br/?p=1398081",
+      "https://olhardigital.com.br/?p=1398139"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=916808",
@@ -4201,8 +4201,6 @@
       "https://tecnoblog.net/?post_type=noticias&p=959336"
     ],
     "canaltech": [
-      "https://canaltech.com.br/apps/cansou-de-musica-feita-por-ia-youtube-music-comeca-a-rotular-faixas-sinteticas/",
-      "https://canaltech.com.br/apps/adeus-one-ui-samsung-pode-lancar-galaxy-os-com-foco-total-em-ia/",
       "https://canaltech.com.br/apps/app-do-nubank-ganha-ia-que-avalia-carteira-e-sugere-investimentos/",
       "https://canaltech.com.br/produtos/amazon-lanca-gravadores-com-ia-que-podem-ouvir-voce-o-dia-todo/",
       "https://canaltech.com.br/inteligencia-artificial/agente-de-ia-apaga-temporada-inteira-de-reality-show-dias-antes-da-estreia/",
@@ -4500,10 +4498,11 @@
       "https://canaltech.com.br/apps/inss-comeca-a-testar-ia-generativa-na-assistente-virtual-do-meu-inss/",
       "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/",
       "https://canaltech.com.br/apps/como-criar-retrospectiva-do-instagram-com-ia-da-meta/",
-      "https://canaltech.com.br/inteligencia-artificial/como-personalizar-chatgpt-ter-respostas-melhores/"
+      "https://canaltech.com.br/inteligencia-artificial/como-personalizar-chatgpt-ter-respostas-melhores/",
+      "https://canaltech.com.br/inteligencia-artificial/como-identificar-cameras-escondidas-no-airbnb-e-hoteis/",
+      "https://canaltech.com.br/software/dicas-transformar-chatgpt-em-assistente-completo-android/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/colunas/iagora/2026/11/03/teste-sinistro-mostra-que-ia-nao-sente-pena-de-ferir-humanos.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/03/apple-watch-testa-ia-que-recupera-falas-e-resume-conversas.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/03/nyt-processa-brave-por-driblar-paywall-e-alimentar-ia.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/03/openai-testa-ia-para-organizar-financas-e-burocracia-do-dia-a-dia.ghtm",
@@ -4802,7 +4801,8 @@
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/11/novo-modelo-da-openai-analisa-som-e-movimento-em-videos.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/11/nvidia-troca-venda-por-aluguel-de-chips-e-assume-riscos-de-depreciacao-de-hardware.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/12/assistentes-de-ia-falam-portugues-mas-sabem-conversar-com-brasileiros.ghtm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/12/ia-revoluciona-a-matematica-conforme-maquinas-passam-a-resolver-problemas-antes-reservados-aos-humanos.htm"
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/12/ia-revoluciona-a-matematica-conforme-maquinas-passam-a-resolver-problemas-antes-reservados-aos-humanos.htm",
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/13/kashkari-do-fed-diz-nao-estar-vendo-sinais-de-que-o-setor-de-ia-seja-uma-bolha.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5410,131 +5410,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "agentes",
-      "ambientes",
-      "construir",
-      "desafios",
-      "inteligentes",
-      "negocios",
-      "preparados"
-    ],
-    [
-      "armadilhas",
-      "atencao",
-      "escapar",
-      "querem",
-      "redes",
-      "sociais"
-    ],
-    [
-      "agora",
-      "claude",
-      "colegas",
-      "copiar",
-      "criadas",
-      "encontrar",
-      "ferramentas",
-      "permite"
-    ],
-    [
-      "chatgpt",
-      "diferente",
-      "saiba"
-    ],
-    [
-      "dizem",
-      "duolingo",
-      "investidores",
-      "piorou",
-      "processam"
-    ],
-    [
-      "anthropic",
-      "barrar",
-      "claude",
-      "contra",
-      "criptografia",
-      "decide",
-      "pesquisas"
-    ],
-    [
-      "2026",
-      "brasil",
-      "buscados",
-      "google",
-      "revela",
-      "usos"
-    ],
-    [
-      "agentes",
-      "entra",
-      "fofinhos",
-      "gemini",
-      "google",
-      "lanca",
-      "minis",
-      "onda"
-    ],
-    [
-      "alertas",
-      "antes",
-      "atiradora",
-      "escola",
-      "ignorou",
-      "internos",
-      "massacre",
-      "meses",
-      "openai"
-    ],
-    [
-      "alerta",
-      "estao",
-      "humanos",
-      "idioma",
-      "incompreensivel",
-      "microsoft",
-      "pensando"
-    ],
-    [
-      "agentes",
-      "chatgpt",
-      "cria",
-      "dots",
-      "mail",
-      "openai",
-      "proprio",
-      "receberem",
-      "tarefas"
-    ],
-    [
-      "anuncios",
-      "brasil",
-      "chatbots",
-      "chatgpt",
-      "marcas",
-      "testa"
-    ],
-    [
-      "cada",
-      "centers",
-      "consome",
-      "data",
-      "domina",
-      "energia",
-      "paulo",
-      "setor"
-    ],
-    [
-      "assistentes",
-      "bloquear",
-      "investiga",
-      "meta",
-      "outros",
-      "reino",
-      "unido",
-      "whatsapp"
-    ],
     [
       "china",
       "compartilha",
@@ -7225,6 +7100,138 @@
       "reservados",
       "resolver",
       "revoluciona"
+    ],
+    [
+      "circulating",
+      "internet",
+      "more",
+      "slop",
+      "there",
+      "viking"
+    ],
+    [
+      "agent",
+      "could",
+      "decades",
+      "design",
+      "guide",
+      "human",
+      "management",
+      "research",
+      "teams"
+    ],
+    [
+      "calls",
+      "conjured",
+      "dream",
+      "extended",
+      "hypothesis",
+      "math",
+      "openai",
+      "professor",
+      "proof",
+      "psychedelic",
+      "riemann",
+      "superhuman"
+    ],
+    [
+      "critics",
+      "ended",
+      "expect",
+      "messy",
+      "might",
+      "open",
+      "permanent",
+      "tasks",
+      "wall"
+    ],
+    [
+      "astra",
+      "learned",
+      "microfilm",
+      "minutes",
+      "robotic",
+      "scanner"
+    ],
+    [
+      "agents",
+      "bloated",
+      "codebases",
+      "nanolize",
+      "nvidia",
+      "rebuild",
+      "scratch",
+      "uses"
+    ],
+    [
+      "banana",
+      "editing",
+      "google",
+      "here",
+      "nano",
+      "officially",
+      "tried"
+    ],
+    [
+      "about",
+      "agents",
+      "communicate",
+      "microsoft",
+      "neuralese",
+      "what",
+      "worried"
+    ],
+    [
+      "amodei",
+      "anthropic",
+      "concerned",
+      "deeply",
+      "industry",
+      "leaders",
+      "need",
+      "technology",
+      "unpredictable"
+    ],
+    [
+      "ataques",
+      "branca",
+      "casa",
+      "combater",
+      "contra",
+      "hackers",
+      "ordena",
+      "trump"
+    ],
+    [
+      "anthropic",
+      "cobra",
+      "imprevisivel",
+      "lideres",
+      "setor"
+    ],
+    [
+      "airbnb",
+      "cameras",
+      "escondidas",
+      "hoteis",
+      "identificar"
+    ],
+    [
+      "android",
+      "assistente",
+      "chatgpt",
+      "completo",
+      "dicas",
+      "transformam"
+    ],
+    [
+      "bolha",
+      "estar",
+      "kashkari",
+      "seja",
+      "setor",
+      "sinais",
+      "vendo"
     ]
   ]
 }
