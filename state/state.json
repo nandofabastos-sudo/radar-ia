@@ -743,8 +743,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?post_type=tc_video&p=3185895",
-      "https://techcrunch.com/?post_type=tc_podcast&p=3185898",
       "https://techcrunch.com/?p=3185929",
       "https://techcrunch.com/?p=3185905",
       "https://techcrunch.com/?p=3186034",
@@ -1042,7 +1040,9 @@
       "https://techcrunch.com/?p=3198240",
       "https://techcrunch.com/?p=3198274",
       "https://techcrunch.com/?p=3198282",
-      "https://techcrunch.com/?p=3197984"
+      "https://techcrunch.com/?p=3197984",
+      "https://techcrunch.com/?p=3198302",
+      "https://techcrunch.com/?p=3198310"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1015408",
@@ -1347,7 +1347,6 @@
       "https://www.theverge.com/?p=1055420"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42344",
       "https://the-decoder.com/?p=42352",
       "https://the-decoder.com/?p=42359",
       "https://the-decoder.com/?p=42368",
@@ -1646,7 +1645,8 @@
       "https://the-decoder.com/?p=44082",
       "https://the-decoder.com/?p=44087",
       "https://the-decoder.com/?p=44085",
-      "https://the-decoder.com/?p=44097"
+      "https://the-decoder.com/?p=44097",
+      "https://the-decoder.com/?p=44113"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -2494,8 +2494,6 @@
       "6b1b1c5adf1a7f0001208aed"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49615537",
-      "https://news.ycombinator.com/item?id=49616968",
       "https://news.ycombinator.com/item?id=49623754",
       "https://news.ycombinator.com/item?id=49624603",
       "https://news.ycombinator.com/item?id=49627370",
@@ -2793,13 +2791,13 @@
       "https://news.ycombinator.com/item?id=50857431",
       "https://news.ycombinator.com/item?id=50852427",
       "https://news.ycombinator.com/item?id=50859326",
-      "https://news.ycombinator.com/item?id=50867875"
+      "https://news.ycombinator.com/item?id=50867875",
+      "https://news.ycombinator.com/item?id=50869724",
+      "https://news.ycombinator.com/item?id=50883914"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108525706",
-      "108528037",
       "108527911",
       "108526766",
       "108531820",
@@ -3097,7 +3095,9 @@
       "108568695",
       "108567366",
       "108569779",
-      "108569813"
+      "108569813",
+      "108569850",
+      "108569913"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3608,7 +3608,6 @@
       "https://mittechreview.com.br/?p=294343"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1381658",
       "https://olhardigital.com.br/?p=1381671",
       "https://olhardigital.com.br/?p=1381679",
       "https://olhardigital.com.br/?p=1381699",
@@ -3907,7 +3906,8 @@
       "https://olhardigital.com.br/?p=1397764",
       "https://olhardigital.com.br/?p=1398059",
       "https://olhardigital.com.br/?p=1398081",
-      "https://olhardigital.com.br/?p=1398139"
+      "https://olhardigital.com.br/?p=1398139",
+      "https://olhardigital.com.br/?p=1398160"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=916808",
@@ -5410,83 +5410,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "china",
-      "compartilha",
-      "inteligencia",
-      "jornal",
-      "techs"
-    ],
-    [
-      "acusado",
-      "chines",
-      "chips",
-      "contrabandear",
-      "megaspeed",
-      "nega",
-      "nvidia",
-      "vinculo"
-    ],
-    [
-      "clube",
-      "competitiva",
-      "conquistou",
-      "financeiro",
-      "mercado",
-      "vantagem"
-    ],
-    [
-      "abre",
-      "artistas",
-      "estudio",
-      "gravacoes",
-      "moises",
-      "treino",
-      "veta"
-    ],
-    [
-      "agents",
-      "coding",
-      "eligible",
-      "google",
-      "plan",
-      "ultra",
-      "your"
-    ],
-    [
-      "a16z",
-      "after",
-      "checks",
-      "discovery",
-      "drug",
-      "hits",
-      "index",
-      "sequoia",
-      "startup",
-      "valkai",
-      "valuation"
-    ],
-    [
-      "called",
-      "chief",
-      "foil",
-      "former",
-      "infrastructure",
-      "launches",
-      "product",
-      "startup",
-      "trust"
-    ],
-    [
-      "about",
-      "business",
-      "issued",
-      "just",
-      "nvidia",
-      "problems",
-      "slew",
-      "warnings"
-    ],
     [
       "carl",
       "challenger",
@@ -7232,6 +7155,84 @@
       "setor",
       "sinais",
       "vendo"
+    ],
+    [
+      "biggest",
+      "claude",
+      "request",
+      "safety",
+      "users"
+    ],
+    [
+      "2027",
+      "apple",
+      "could",
+      "glasses",
+      "iphones",
+      "launch",
+      "many",
+      "smart"
+    ],
+    [
+      "anthropic",
+      "finds",
+      "forget",
+      "people",
+      "survey",
+      "themselves",
+      "they",
+      "think",
+      "worry"
+    ],
+    [
+      "agent",
+      "cracks",
+      "encryption",
+      "hdcp",
+      "hdmi",
+      "keys",
+      "monitors"
+    ],
+    [
+      "content",
+      "interest",
+      "losing",
+      "made",
+      "viewers",
+      "young"
+    ],
+    [
+      "back",
+      "could",
+      "hold",
+      "innovation",
+      "lack",
+      "microsoft",
+      "president",
+      "public",
+      "trust",
+      "warns"
+    ],
+    [
+      "analyst",
+      "chip",
+      "earnings",
+      "estimates",
+      "favor",
+      "guidance",
+      "nvidia",
+      "peers",
+      "sector",
+      "should",
+      "slash"
+    ],
+    [
+      "alerta",
+      "ataque",
+      "dias",
+      "grande",
+      "havera",
+      "microsoft"
     ]
   ]
 }
