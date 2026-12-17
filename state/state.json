@@ -757,9 +757,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3186475",
-      "https://techcrunch.com/?p=3186876",
-      "https://techcrunch.com/?p=3186632",
       "https://techcrunch.com/?p=3186906",
       "https://techcrunch.com/?p=3187050",
       "https://techcrunch.com/?p=3187028",
@@ -1056,7 +1053,10 @@
       "https://techcrunch.com/?p=3199710",
       "https://techcrunch.com/?p=3199744",
       "https://techcrunch.com/?p=3199861",
-      "https://techcrunch.com/?p=3199892"
+      "https://techcrunch.com/?p=3199892",
+      "https://techcrunch.com/?p=3199841",
+      "https://techcrunch.com/?p=3200117",
+      "https://techcrunch.com/?p=3200114"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1018264",
@@ -2522,8 +2522,6 @@
       "6b21e9ff06753a0001710959"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49645480",
-      "https://news.ycombinator.com/item?id=49673098",
       "https://news.ycombinator.com/item?id=49678683",
       "https://news.ycombinator.com/item?id=49678969",
       "https://news.ycombinator.com/item?id=49685253",
@@ -2821,13 +2819,13 @@
       "https://news.ycombinator.com/item?id=50920909",
       "https://news.ycombinator.com/item?id=50921426",
       "https://news.ycombinator.com/item?id=50921547",
-      "https://news.ycombinator.com/item?id=50921788"
+      "https://news.ycombinator.com/item?id=50921788",
+      "https://news.ycombinator.com/item?id=50921804",
+      "https://news.ycombinator.com/item?id=50927814"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108545725",
-      "108545608",
       "108545996",
       "108545283",
       "108546465",
@@ -3125,7 +3123,9 @@
       "108569626",
       "108571421",
       "108572035",
-      "108572274"
+      "108572274",
+      "108572319",
+      "108572711"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3649,8 +3649,6 @@
       "https://mittechreview.com.br/?p=295379"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1381884",
-      "https://olhardigital.com.br/?p=1381886",
       "https://olhardigital.com.br/?p=1381888",
       "https://olhardigital.com.br/?p=1381892",
       "https://olhardigital.com.br/?p=1381908",
@@ -3948,11 +3946,11 @@
       "https://olhardigital.com.br/?p=1398864",
       "https://olhardigital.com.br/?p=1398921",
       "https://olhardigital.com.br/?p=1399121",
-      "https://olhardigital.com.br/?p=1399154"
+      "https://olhardigital.com.br/?p=1399154",
+      "https://olhardigital.com.br/?p=1399177",
+      "https://olhardigital.com.br/?p=1399197"
     ],
     "tecnoblog": [
-      "https://tecnoblog.net/?post_type=noticias&p=917240",
-      "https://tecnoblog.net/?post_type=noticias&p=917252",
       "https://tecnoblog.net/?post_type=noticias&p=918893",
       "https://tecnoblog.net/?post_type=noticias&p=918904",
       "https://tecnoblog.net/?post_type=noticias&p=918945",
@@ -4250,7 +4248,9 @@
       "https://tecnoblog.net/?post_type=noticias&p=961640",
       "https://tecnoblog.net/?post_type=noticias&p=961737",
       "https://tecnoblog.net/?post_type=noticias&p=961754",
-      "https://tecnoblog.net/?post_type=noticias&p=961835"
+      "https://tecnoblog.net/?post_type=noticias&p=961835",
+      "https://tecnoblog.net/?post_type=guias&p=961683",
+      "https://tecnoblog.net/?post_type=noticias&p=961954"
     ],
     "canaltech": [
       "https://canaltech.com.br/inteligencia-artificial/modelo-de-ia-da-openai-rouba-criptomoedas-e-mente-para-cientistas-em-relatorio/",
@@ -5483,110 +5483,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "address",
-      "apple",
-      "delays",
-      "features",
-      "feedback",
-      "listening",
-      "watch"
-    ],
-    [
-      "cloudflare",
-      "disruption",
-      "expect",
-      "first",
-      "internet",
-      "make",
-      "safer",
-      "some",
-      "will"
-    ],
-    [
-      "erase",
-      "gains",
-      "huang",
-      "jensen",
-      "nvidia",
-      "returned",
-      "shares",
-      "since"
-    ],
-    [
-      "2027",
-      "crunchbase",
-      "dollars",
-      "draw",
-      "efficient",
-      "frontier",
-      "labs",
-      "more",
-      "predicts",
-      "race",
-      "will"
-    ],
-    [
-      "algoritmo",
-      "assumiu",
-      "chefia",
-      "decisao",
-      "devolver",
-      "humano",
-      "tenta"
-    ],
-    [
-      "comprometer",
-      "dados",
-      "garantir",
-      "governanca",
-      "llms",
-      "performance",
-      "privadas",
-      "soberania"
-    ],
-    [
-      "infraestrutura",
-      "interoperabilizar",
-      "precisa",
-      "saude"
-    ],
-    [
-      "abastecer",
-      "aposta",
-      "centers",
-      "data",
-      "empresa",
-      "energia",
-      "nuclear",
-      "trump"
-    ],
-    [
-      "gastar",
-      "livros",
-      "meta",
-      "milhoes",
-      "queria",
-      "treinar"
-    ],
-    [
-      "ajudar",
-      "autoridades",
-      "chefe",
-      "nvidia",
-      "seguranca",
-      "trump",
-      "usou"
-    ],
-    [
-      "apoio",
-      "dispara",
-      "milionario",
-      "nvidia",
-      "perplexity",
-      "recebe",
-      "valor"
-    ],
     [
       "acelerar",
       "dramatica",
@@ -7270,6 +7166,105 @@
       "governanca",
       "governo",
       "lideres"
+    ],
+    [
+      "cyber",
+      "dedicated",
+      "first",
+      "frontier",
+      "google",
+      "launches",
+      "model",
+      "titanium"
+    ],
+    [
+      "allege",
+      "anthropic",
+      "bent",
+      "competitive",
+      "former",
+      "openai",
+      "researchers",
+      "safety",
+      "standards",
+      "stay"
+    ],
+    [
+      "brace",
+      "holiday",
+      "images",
+      "make",
+      "meta",
+      "muse",
+      "slop",
+      "videos"
+    ],
+    [
+      "decades",
+      "effective",
+      "problem",
+      "research",
+      "solving",
+      "undermines"
+    ],
+    [
+      "claude",
+      "goddamn",
+      "output",
+      "want",
+      "your"
+    ],
+    [
+      "anthropic",
+      "cramer",
+      "eyeing",
+      "just",
+      "pull",
+      "trigger",
+      "wouldn"
+    ],
+    [
+      "amazon",
+      "join",
+      "microsoft",
+      "pact",
+      "safety",
+      "trump",
+      "voluntary"
+    ],
+    [
+      "broadcom",
+      "chip",
+      "desenvolve",
+      "parceria",
+      "proprio",
+      "spacex"
+    ],
+    [
+      "ataque",
+      "encontrar",
+      "exigir",
+      "fotos",
+      "hackers",
+      "hospital",
+      "intimas",
+      "resgate",
+      "usam"
+    ],
+    [
+      "aplicativo",
+      "condicionado",
+      "controle",
+      "inteligente",
+      "modelos"
+    ],
+    [
+      "chips",
+      "milhoes",
+      "nvidia",
+      "policia",
+      "recupera",
+      "roubados"
     ]
   ]
 }
