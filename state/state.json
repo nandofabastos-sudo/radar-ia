@@ -757,8 +757,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3186906",
-      "https://techcrunch.com/?p=3187050",
       "https://techcrunch.com/?p=3187028",
       "https://techcrunch.com/?p=3187145",
       "https://techcrunch.com/?p=3187116",
@@ -1056,7 +1054,9 @@
       "https://techcrunch.com/?p=3199892",
       "https://techcrunch.com/?p=3199841",
       "https://techcrunch.com/?p=3200117",
-      "https://techcrunch.com/?p=3200114"
+      "https://techcrunch.com/?p=3200114",
+      "https://techcrunch.com/?p=3186475",
+      "https://techcrunch.com/?p=3199837"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1018264",
@@ -2826,8 +2826,6 @@
   },
   "mercado": {
     "cnbc_tech": [
-      "108545996",
-      "108545283",
       "108546465",
       "108546599",
       "108546364",
@@ -3125,7 +3123,9 @@
       "108572035",
       "108572274",
       "108572319",
-      "108572711"
+      "108572711",
+      "108571541",
+      "108569146"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3321,7 +3321,8 @@
       "https://techcrunch.com/?p=3198218",
       "https://techcrunch.com/?p=3198486",
       "https://techcrunch.com/?p=3199281",
-      "https://techcrunch.com/?p=3198563"
+      "https://techcrunch.com/?p=3198563",
+      "https://techcrunch.com/?p=3199837"
     ],
     "crunchbase_news": [
       "https://news.crunchbase.com/?p=93880",
@@ -3649,7 +3650,6 @@
       "https://mittechreview.com.br/?p=295379"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1381888",
       "https://olhardigital.com.br/?p=1381892",
       "https://olhardigital.com.br/?p=1381908",
       "https://olhardigital.com.br/?p=1382024",
@@ -3948,7 +3948,8 @@
       "https://olhardigital.com.br/?p=1399121",
       "https://olhardigital.com.br/?p=1399154",
       "https://olhardigital.com.br/?p=1399177",
-      "https://olhardigital.com.br/?p=1399197"
+      "https://olhardigital.com.br/?p=1399197",
+      "https://olhardigital.com.br/?p=1399158"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=918893",
@@ -4555,8 +4556,6 @@
       "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/colunas/iagora/2026/11/06/bolha-da-ia-comeca-a-desinflar-revolta-das-urnas-nos-eua-atinge-mercados.htm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/11/06/governo-trump-cancela-reuniao-de-influente-conselho-de-tecnologia.htm",
       "https://www.uol.com.br/tilt/colunas/helton-simoes-gomes/2026/11/06/governo-lula-aprova-r-463-mi-para-rede-nacional-de-data-center.htm",
       "https://www.uol.com.br/tilt/ultimas-noticias/estado/2026/11/06/meta-adia-regra-que-permite-uso-de-conteudo-jornalistico-por-ia-sem-licenca.htm",
       "https://tilt.uol.com.br/colunas/iagora/2026/11/06/bolha-da-ia-comeca-a-desinflar-revolta-das-urnas-nos-eua-atinge-mercados.htm",
@@ -4854,7 +4853,9 @@
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/16/ansiedade-em-relacao-a-ia-passa-de-preocupacoes-com-demissoes-para-medos-existenciais.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/16/hackers-usam-ia-para-localizar-fotos-intimas-e-cobrar-hospital.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/16/google-pagara-us1-bi-e-permitira-que-escolas-optem-por-nao-usar-modo-de-ia-em-buscas-nos-eua.htm",
-      "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/camara-aprova-urgencia-para-projeto-de-ia-por-298-a-145-votos.ghtm"
+      "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/camara-aprova-urgencia-para-projeto-de-ia-por-298-a-145-votos.ghtm",
+      "https://www.uol.com.br/flash/?c=6b218a9d3f4163d1738d6cab",
+      "https://www.uol.com.br/flash/?c=6b21797317267a489049a1e0"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5483,71 +5484,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "acelerar",
-      "dramatica",
-      "forma",
-      "meses",
-      "pode",
-      "proximos",
-      "spotlight"
-    ],
-    [
-      "amazon",
-      "aparelhos",
-      "deve",
-      "executivo",
-      "lancar",
-      "proximo"
-    ],
-    [
-      "agentes",
-      "chatgpt",
-      "claude",
-      "conta",
-      "direto",
-      "libera",
-      "nubank",
-      "outros"
-    ],
-    [
-      "agente",
-      "chatgpt",
-      "gemini",
-      "integra",
-      "repete",
-      "sozinho",
-      "trabalhar"
-    ],
-    [
-      "astra",
-      "confira",
-      "muda",
-      "novidades"
-    ],
-    [
-      "claude",
-      "design",
-      "encerra",
-      "nesta",
-      "projetos",
-      "salvar",
-      "segunda",
-      "separado",
-      "seus",
-      "site",
-      "veja"
-    ],
-    [
-      "agora",
-      "celular",
-      "claude",
-      "consegue",
-      "criar",
-      "inicial",
-      "tela",
-      "widgets"
-    ],
     [
       "compartilharem",
       "geforce",
@@ -7265,6 +7201,73 @@
       "policia",
       "recupera",
       "roubados"
+    ],
+    [
+      "huang",
+      "jensen",
+      "scandal",
+      "timeline",
+      "unfolding"
+    ],
+    [
+      "around",
+      "built",
+      "business",
+      "fast",
+      "growing",
+      "higgsfield",
+      "video"
+    ],
+    [
+      "asia",
+      "beyond",
+      "bring",
+      "everyday",
+      "hype",
+      "into",
+      "life",
+      "race",
+      "robots"
+    ],
+    [
+      "debt",
+      "finance",
+      "growing",
+      "here",
+      "still",
+      "street",
+      "wall",
+      "wary",
+      "what",
+      "will"
+    ],
+    [
+      "amanha",
+      "brasil",
+      "modelo",
+      "nacional",
+      "olhar",
+      "possivel",
+      "quer",
+      "regular",
+      "treinar"
+    ],
+    [
+      "artificial",
+      "fisica",
+      "humanoides",
+      "inteligencia",
+      "passo",
+      "proximo",
+      "robos"
+    ],
+    [
+      "algo",
+      "diferente",
+      "nome",
+      "onde",
+      "superinteligencia",
+      "veio"
     ]
   ]
 }
