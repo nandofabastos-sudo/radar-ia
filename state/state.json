@@ -1,7 +1,6 @@
 {
   "labs": {
     "openai_news": [
-      "https://openai.com/index/partnering-with-codeai",
       "https://openai.com/index/introducing-chatgpt-for-teens",
       "https://openai.com/index/asana",
       "https://openai.com/index/pacing-model-development-cyber-capabilities",
@@ -300,7 +299,8 @@
       "https://openai.com/index/dynamic-weird-machine-programming",
       "https://openai.com/index/the-judgement-bubble",
       "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+      "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "https://openai.com/business/customer-stories/perfectted"
     ],
     "anthropic_news": [
       "https://www.anthropic.com/news/donation-public-first-action",
@@ -757,8 +757,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3187028",
-      "https://techcrunch.com/?p=3187145",
       "https://techcrunch.com/?p=3187116",
       "https://techcrunch.com/?p=3187258",
       "https://techcrunch.com/?p=3187089",
@@ -1056,11 +1054,11 @@
       "https://techcrunch.com/?p=3200117",
       "https://techcrunch.com/?p=3200114",
       "https://techcrunch.com/?p=3186475",
-      "https://techcrunch.com/?p=3199837"
+      "https://techcrunch.com/?p=3199837",
+      "https://techcrunch.com/?p=3200349",
+      "https://techcrunch.com/?p=3200332"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1018264",
-      "https://www.theverge.com/?p=1018666",
       "https://www.theverge.com/?p=1018738",
       "https://www.theverge.com/?p=1018713",
       "https://www.theverge.com/?p=1018994",
@@ -1358,17 +1356,11 @@
       "https://www.theverge.com/?p=1057449",
       "https://www.theverge.com/?p=1057321",
       "https://www.theverge.com/?p=1057620",
-      "https://www.theverge.com/?p=1057612"
+      "https://www.theverge.com/?p=1057612",
+      "https://www.theverge.com/?p=1057810",
+      "https://www.theverge.com/?p=1057751"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42525",
-      "https://the-decoder.com/?p=42463",
-      "https://the-decoder.com/?p=42532",
-      "https://the-decoder.com/?p=42545",
-      "https://the-decoder.com/?p=42554",
-      "https://the-decoder.com/?p=42561",
-      "https://the-decoder.com/?p=42569",
-      "https://the-decoder.com/?p=42579",
       "https://the-decoder.com/?p=42583",
       "https://the-decoder.com/?p=42596",
       "https://the-decoder.com/?p=42602",
@@ -1660,7 +1652,15 @@
       "https://the-decoder.com/?p=44268",
       "https://the-decoder.com/?p=44274",
       "https://the-decoder.com/?p=44288",
-      "https://the-decoder.com/?p=44294"
+      "https://the-decoder.com/?p=44294",
+      "https://the-decoder.com/?p=44306",
+      "https://the-decoder.com/?p=44313",
+      "https://the-decoder.com/?p=44311",
+      "https://the-decoder.com/?p=44317",
+      "https://the-decoder.com/?p=44300",
+      "https://the-decoder.com/?p=44325",
+      "https://the-decoder.com/?p=44334",
+      "https://the-decoder.com/?p=44328"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -1948,7 +1948,8 @@
       "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
       "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
       "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+      "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
     ],
     "venturebeat": [
       "17KltwQMK9J0fSG39y2Ztu",
@@ -2169,11 +2170,10 @@
       "https://www.technologyreview.com/?p=1152972",
       "https://www.technologyreview.com/?p=1148156",
       "https://www.technologyreview.com/?p=1148691",
-      "https://www.technologyreview.com/?p=1153039"
+      "https://www.technologyreview.com/?p=1153039",
+      "https://www.technologyreview.com/?p=1153367"
     ],
     "wired_ai": [
-      "6a99cf877b162d837701baf2",
-      "6a9acd6e4c28b30a706b709a",
       "6a9841fc882152f5a8e0044d",
       "6a97057af5cd56d0322d3a8e",
       "6a985e26ae63a30d70e113b7",
@@ -2471,7 +2471,9 @@
       "6b2000db18e017cf565ffad1",
       "6b1af6c8995df94efb06d52a",
       "6b107b41d43386ec85df752c",
-      "6b204a1904502a379de2c46a"
+      "6b204a1904502a379de2c46a",
+      "6b202fceeb28ddbf2f9a6e94",
+      "6b0edd19a9489647f7089ade"
     ],
     "platformer": [
       "6a43ccef91f68700015b8c17",
@@ -2522,8 +2524,6 @@
       "6b21e9ff06753a0001710959"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49678683",
-      "https://news.ycombinator.com/item?id=49678969",
       "https://news.ycombinator.com/item?id=49685253",
       "https://news.ycombinator.com/item?id=49688695",
       "https://news.ycombinator.com/item?id=49695876",
@@ -2821,15 +2821,13 @@
       "https://news.ycombinator.com/item?id=50921547",
       "https://news.ycombinator.com/item?id=50921788",
       "https://news.ycombinator.com/item?id=50921804",
-      "https://news.ycombinator.com/item?id=50927814"
+      "https://news.ycombinator.com/item?id=50927814",
+      "https://news.ycombinator.com/item?id=50925298",
+      "https://news.ycombinator.com/item?id=50927560"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108546465",
-      "108546599",
-      "108546364",
-      "108546439",
       "108546594",
       "108546544",
       "108546708",
@@ -3125,7 +3123,11 @@
       "108572319",
       "108572711",
       "108571541",
-      "108569146"
+      "108569146",
+      "108572789",
+      "108571189",
+      "108572836",
+      "108573019"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3650,7 +3652,6 @@
       "https://mittechreview.com.br/?p=295379"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1381892",
       "https://olhardigital.com.br/?p=1381908",
       "https://olhardigital.com.br/?p=1382024",
       "https://olhardigital.com.br/?p=1382130",
@@ -3949,10 +3950,10 @@
       "https://olhardigital.com.br/?p=1399154",
       "https://olhardigital.com.br/?p=1399177",
       "https://olhardigital.com.br/?p=1399197",
-      "https://olhardigital.com.br/?p=1399158"
+      "https://olhardigital.com.br/?p=1399158",
+      "https://olhardigital.com.br/?p=1399293"
     ],
     "tecnoblog": [
-      "https://tecnoblog.net/?post_type=noticias&p=918893",
       "https://tecnoblog.net/?post_type=noticias&p=918904",
       "https://tecnoblog.net/?post_type=noticias&p=918945",
       "https://tecnoblog.net/?post_type=noticias&p=919053",
@@ -4251,10 +4252,10 @@
       "https://tecnoblog.net/?post_type=noticias&p=961754",
       "https://tecnoblog.net/?post_type=noticias&p=961835",
       "https://tecnoblog.net/?post_type=guias&p=961683",
-      "https://tecnoblog.net/?post_type=noticias&p=961954"
+      "https://tecnoblog.net/?post_type=noticias&p=961954",
+      "https://tecnoblog.net/?post_type=noticias&p=962218"
     ],
     "canaltech": [
-      "https://canaltech.com.br/inteligencia-artificial/modelo-de-ia-da-openai-rouba-criptomoedas-e-mente-para-cientistas-em-relatorio/",
       "https://canaltech.com.br/games/xbox-ganha-upscaling-com-ia-da-amd-para-disputar-contra-playstation-e-nintendo/",
       "https://canaltech.com.br/seguranca/prompt-de-menos-de-100-caracteres-fez-agentes-de-ia-invadirem-mais-de-100-empresas/",
       "https://canaltech.com.br/inteligencia-artificial/brecha-na-ia-da-meta-expoe-milhares-de-conversas-e-dados-sigilosos-dos-usuarios/",
@@ -4553,14 +4554,10 @@
       "https://canaltech.com.br/inteligencia-artificial/gpt-63-astra-consegue-adivinhar-pin-do-celular-so-de-observar-voce-digita-lo/",
       "https://canaltech.com.br/inteligencia-artificial/inteligencia-artificial-entra-na-lista-de-criterios-para-escolher-um-computador/",
       "https://canaltech.com.br/seguranca/como-hackers-usam-ia-para-roubar-dados-intimos-e-extorquir-vitimas/",
-      "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/"
+      "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/",
+      "https://canaltech.com.br/software/adobe-agora-permite-desativar-a-ia-generativa-do-photoshop-e-do-lightroom/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/colunas/helton-simoes-gomes/2026/11/06/governo-lula-aprova-r-463-mi-para-rede-nacional-de-data-center.htm",
-      "https://www.uol.com.br/tilt/ultimas-noticias/estado/2026/11/06/meta-adia-regra-que-permite-uso-de-conteudo-jornalistico-por-ia-sem-licenca.htm",
-      "https://tilt.uol.com.br/colunas/iagora/2026/11/06/bolha-da-ia-comeca-a-desinflar-revolta-das-urnas-nos-eua-atinge-mercados.htm",
-      "https://tilt.uol.com.br/colunas/helton-simoes-gomes/2026/11/06/governo-lula-aprova-r-463-mi-para-rede-nacional-de-data-center.htm",
-      "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/11/08/k-pop-vira-laboratorio-de-artistas-clonados-com-inteligencia-artificial.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/09/instagram-amplia-uso-de-ia-para-identificar-adolescentes-no-mundo.ghtm",
       "https://economia.uol.com.br/noticias/reuters/2026/11/09/corrida-por-energia-para-ia-leva-data-centers-a-buscar-turbinas-e-motores-de-aviao-usados.htm",
       "https://economia.uol.com.br/noticias/redacao/2026/11/09/nvidia-espionagem-investigacao.ghtm",
@@ -4855,7 +4852,12 @@
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/16/google-pagara-us1-bi-e-permitira-que-escolas-optem-por-nao-usar-modo-de-ia-em-buscas-nos-eua.htm",
       "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/camara-aprova-urgencia-para-projeto-de-ia-por-298-a-145-votos.ghtm",
       "https://www.uol.com.br/flash/?c=6b218a9d3f4163d1738d6cab",
-      "https://www.uol.com.br/flash/?c=6b21797317267a489049a1e0"
+      "https://www.uol.com.br/flash/?c=6b21797317267a489049a1e0",
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/17/spacex-desenvolve-chip-de-ia-proprio-em-parceria-com-broadcom-dizem-fontes.htm",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/17/justica-dos-eua-autoriza-venda-da-characterai-por-us-247-milhoes.ghtm",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/17/google-vai-comecar-a-exibir-anuncios-em-resultados-de-ia-no-brasil.ghtm",
+      "https://economia.uol.com.br/colunas/2026/12/17/marco-da-ia-chega-ao-plenario-da-camara-pior-do-que-saiu-do-senado.ghtm",
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/17/secretario-de-comercio-dos-eua-diz-que-ceo-da-nvidia-detestava-processo-de-licenciamento-de-controle-de-exportacoes.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -4983,7 +4985,8 @@
       "https://neofeed.com.br/?p=250594",
       "https://neofeed.com.br/?p=249543",
       "https://neofeed.com.br/?p=251333",
-      "https://neofeed.com.br/?p=251319"
+      "https://neofeed.com.br/?p=251319",
+      "https://neofeed.com.br/?p=251623"
     ],
     "brazil_journal": [
       "https://braziljournal.com/?p=101004",
@@ -5484,225 +5487,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "compartilharem",
-      "geforce",
-      "gpus",
-      "radeon",
-      "treinar",
-      "vram"
-    ],
-    [
-      "chipotle",
-      "comida",
-      "preparada",
-      "prever",
-      "quantidade",
-      "restaurantes"
-    ],
-    [
-      "agencias",
-      "ataques",
-      "atingidas",
-      "energia",
-      "espacial",
-      "patentes"
-    ],
-    [
-      "criar",
-      "governo",
-      "instituto",
-      "libera",
-      "lula",
-      "nacional",
-      "recife"
-    ],
-    [
-      "ajudar",
-      "descentralizar",
-      "ganha",
-      "instituto",
-      "pais",
-      "pesquisa",
-      "recife"
-    ],
-    [
-      "agenda",
-      "avanca",
-      "gerenciamento",
-      "google",
-      "lancamento",
-      "ligacoes"
-    ],
-    [
-      "computador",
-      "controlar",
-      "forma",
-      "maos",
-      "openai",
-      "skydive",
-      "usar"
-    ],
-    [
-      "aposta",
-      "bitcoin",
-      "dados",
-      "fundador",
-      "jumpad",
-      "mercado",
-      "soberania"
-    ],
-    [
-      "brasileiros",
-      "conta",
-      "levam",
-      "propria",
-      "trabalho"
-    ],
-    [
-      "bndes",
-      "demite",
-      "garantir",
-      "investimentos",
-      "sankhya"
-    ],
-    [
-      "assistentes",
-      "barreiras",
-      "cade",
-      "investiga",
-      "meta",
-      "whatsapp"
-    ],
-    [
-      "conexao",
-      "disponibiliza",
-      "entre",
-      "nubank",
-      "plataformas"
-    ],
-    [
-      "bancarias",
-      "conecta",
-      "contas",
-      "pactual",
-      "plataformas"
-    ],
-    [
-      "adiamento",
-      "coalizao",
-      "entidades",
-      "marco",
-      "pede",
-      "regulatorio"
-    ],
-    [
-      "bolha",
-      "dessa",
-      "financeira",
-      "ligada",
-      "lula",
-      "risco"
-    ],
-    [
-      "clear",
-      "lets",
-      "meesho",
-      "pull",
-      "requests",
-      "risk"
-    ],
-    [
-      "accelerating",
-      "between",
-      "companies"
-    ],
-    [
-      "dynamic",
-      "machine",
-      "programming",
-      "weird"
-    ],
-    [
-      "bubble",
-      "judgement"
-    ],
-    [
-      "companies",
-      "embedding",
-      "evaluators",
-      "frontier",
-      "independent",
-      "policy",
-      "principles"
-    ],
-    [
-      "claude",
-      "deceptive",
-      "disrupting",
-      "operation",
-      "recruitment",
-      "russia",
-      "ukraine"
-    ],
-    [
-      "decision",
-      "frontier",
-      "gemini",
-      "model"
-    ],
-    [
-      "accelerate",
-      "gemini",
-      "helping",
-      "research",
-      "scientists",
-      "their"
-    ],
-    [
-      "evolving",
-      "generation",
-      "into",
-      "lyria",
-      "music",
-      "production"
-    ],
-    [
-      "interactions",
-      "learned",
-      "million",
-      "things"
-    ],
-    [
-      "according",
-      "data",
-      "really",
-      "scientists"
-    ],
-    [
-      "android",
-      "claude",
-      "create",
-      "lets",
-      "widgets"
-    ],
-    [
-      "after",
-      "agents",
-      "allow",
-      "blocked",
-      "instinct",
-      "orders",
-      "other",
-      "whatsapp"
-    ],
-    [
-      "bets",
-      "free",
-      "freebuff",
-      "raises",
-      "tools"
-    ],
     [
       "china",
       "chip",
@@ -7268,6 +7052,297 @@
       "onde",
       "superinteligencia",
       "veio"
+    ],
+    [
+      "advantage",
+      "everyone",
+      "making",
+      "perfectted"
+    ],
+    [
+      "delay",
+      "knew",
+      "lutnick",
+      "megaspeed",
+      "senators",
+      "testifies",
+      "what",
+      "when"
+    ],
+    [
+      "aren",
+      "chatbots",
+      "frontier",
+      "labs",
+      "opening",
+      "safety",
+      "testing",
+      "user"
+    ],
+    [
+      "agent",
+      "does",
+      "money",
+      "responsible",
+      "sure",
+      "what",
+      "your"
+    ],
+    [
+      "could",
+      "meredith",
+      "messaging",
+      "private",
+      "signal",
+      "warns",
+      "whittaker",
+      "within",
+      "years"
+    ],
+    [
+      "image",
+      "launches",
+      "meta",
+      "models",
+      "muse",
+      "video"
+    ],
+    [
+      "banned",
+      "billion",
+      "blackwell",
+      "china",
+      "chips",
+      "detail",
+      "funneling",
+      "nvidia",
+      "pipeline",
+      "reports",
+      "taiwan",
+      "ultra"
+    ],
+    [
+      "conversations",
+      "duplex",
+      "gemini",
+      "google",
+      "live",
+      "releases",
+      "video",
+      "voice"
+    ],
+    [
+      "adapt",
+      "cyberattacks",
+      "dynamic",
+      "lets",
+      "machine",
+      "openai",
+      "programming",
+      "real",
+      "time",
+      "weird"
+    ],
+    [
+      "astra",
+      "attack",
+      "bitcoin",
+      "build",
+      "encryption",
+      "helps",
+      "researcher",
+      "theoretical",
+      "tsinghua",
+      "used",
+      "widely"
+    ],
+    [
+      "hitting",
+      "horizon",
+      "intelligence",
+      "minute",
+      "model",
+      "nearly",
+      "physical",
+      "reveals",
+      "robotic",
+      "seven",
+      "task"
+    ],
+    [
+      "1593",
+      "court",
+      "digitized",
+      "document",
+      "earliest",
+      "known",
+      "legal",
+      "models",
+      "records",
+      "shakespeare",
+      "uncover"
+    ],
+    [
+      "about",
+      "here",
+      "know",
+      "models",
+      "moment",
+      "need",
+      "open",
+      "them",
+      "what",
+      "year"
+    ],
+    [
+      "2026",
+      "changed",
+      "charts",
+      "show",
+      "these",
+      "what"
+    ],
+    [
+      "couples",
+      "crisis",
+      "help",
+      "relationship",
+      "solve",
+      "therapists",
+      "these",
+      "think",
+      "your"
+    ],
+    [
+      "celebrity",
+      "clicks",
+      "creators",
+      "fake",
+      "gossip",
+      "meet",
+      "nigerian",
+      "posting",
+      "rage"
+    ],
+    [
+      "duplex",
+      "gemini",
+      "live"
+    ],
+    [
+      "built",
+      "playground",
+      "show",
+      "wisdom"
+    ],
+    [
+      "advanced",
+      "banking",
+      "chair",
+      "china",
+      "chips",
+      "lutnick",
+      "nvidia",
+      "reaching",
+      "scott",
+      "senate",
+      "slow",
+      "stop"
+    ],
+    [
+      "ceos",
+      "cnbc",
+      "finds",
+      "government",
+      "involvement",
+      "meets",
+      "opposition",
+      "overwhelming",
+      "picking",
+      "survey"
+    ],
+    [
+      "ahead",
+      "chip",
+      "grilling",
+      "lutnick",
+      "nvidia",
+      "rally",
+      "stocks"
+    ],
+    [
+      "agents",
+      "army",
+      "bankers",
+      "getting",
+      "jpmorgan",
+      "rich",
+      "small",
+      "ultra"
+    ],
+    [
+      "agora",
+      "chatgpt",
+      "computador",
+      "controla",
+      "entenda",
+      "envolvidos",
+      "riscos"
+    ],
+    [
+      "assinantes",
+      "chatgpt",
+      "mudanca",
+      "openai",
+      "revoltam"
+    ],
+    [
+      "adobe",
+      "agora",
+      "desativar",
+      "generativa",
+      "lightroom",
+      "permite",
+      "photoshop"
+    ],
+    [
+      "autoriza",
+      "chats",
+      "disputa",
+      "falida",
+      "justica",
+      "meio",
+      "privados",
+      "venda"
+    ],
+    [
+      "camara",
+      "chega",
+      "marco",
+      "pior",
+      "plenario",
+      "saiu",
+      "senado"
+    ],
+    [
+      "comercio",
+      "controle",
+      "detestava",
+      "exportacoes",
+      "licenciamento",
+      "nvidia",
+      "processo",
+      "secretario"
+    ],
+    [
+      "ataca",
+      "caravela",
+      "claro",
+      "custo",
+      "decisoes",
+      "investe",
+      "oculto",
+      "startup"
     ]
   ]
 }
