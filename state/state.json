@@ -758,8 +758,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?post_type=tc_video&p=3187347",
-      "https://techcrunch.com/?p=3187540",
       "https://techcrunch.com/?p=3187556",
       "https://techcrunch.com/?p=3187615",
       "https://techcrunch.com/?p=3187860",
@@ -1057,10 +1055,11 @@
       "https://techcrunch.com/?p=3200578",
       "https://techcrunch.com/?p=3200603",
       "https://techcrunch.com/?p=3200773",
-      "https://techcrunch.com/?p=3200768"
+      "https://techcrunch.com/?p=3200768",
+      "https://techcrunch.com/?p=3200444",
+      "https://techcrunch.com/?p=3200852"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1019143",
       "https://www.theverge.com/?p=1019152",
       "https://www.theverge.com/?p=1019373",
       "https://www.theverge.com/?p=1019076",
@@ -1359,7 +1358,8 @@
       "https://www.theverge.com/?p=1057751",
       "https://www.theverge.com/?p=1058421",
       "https://www.theverge.com/?p=1058449",
-      "https://www.theverge.com/?p=1058656"
+      "https://www.theverge.com/?p=1058656",
+      "https://www.theverge.com/?p=1058774"
     ],
     "the_decoder": [
       "https://the-decoder.com/?p=42624",
@@ -2524,7 +2524,8 @@
       "6b04e6d3d4b66900013a6407",
       "6b0dff6471fcd70001923c4d",
       "6b1b1c5adf1a7f0001208aed",
-      "6b21e9ff06753a0001710959"
+      "6b21e9ff06753a0001710959",
+      "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
       "https://news.ycombinator.com/item?id=49717558",
@@ -3655,9 +3656,6 @@
       "https://mittechreview.com.br/?p=295379"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1382224",
-      "https://olhardigital.com.br/?p=1382257",
-      "https://olhardigital.com.br/?p=1379964",
       "https://olhardigital.com.br/?p=1381829",
       "https://olhardigital.com.br/?p=1379965",
       "https://olhardigital.com.br/?p=1382451",
@@ -3954,7 +3952,10 @@
       "https://olhardigital.com.br/?p=1399293",
       "https://olhardigital.com.br/?p=1399414",
       "https://olhardigital.com.br/?p=1399425",
-      "https://olhardigital.com.br/?p=1399460"
+      "https://olhardigital.com.br/?p=1399460",
+      "https://olhardigital.com.br/?p=1399471",
+      "https://olhardigital.com.br/?p=1399484",
+      "https://olhardigital.com.br/?p=1399490"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=919109",
@@ -5491,83 +5492,11 @@
       "https://www.mobiletime.com.br/?p=869526",
       "https://www.mobiletime.com.br/?p=869528",
       "https://www.mobiletime.com.br/?p=869581",
-      "https://www.mobiletime.com.br/?p=869577"
+      "https://www.mobiletime.com.br/?p=869577",
+      "https://www.mobiletime.com.br/?p=869621"
     ]
   },
   "_titulos_recentes": [
-    [
-      "ameacadas",
-      "artificial",
-      "estao",
-      "inteligencia",
-      "pela",
-      "profissoes",
-      "quais"
-    ],
-    [
-      "ajudou",
-      "anthropic",
-      "dizem",
-      "exercito",
-      "jovens",
-      "openai",
-      "recrutar",
-      "russo"
-    ],
-    [
-      "acha",
-      "asteroide",
-      "objetos",
-      "perigo",
-      "possivel",
-      "projeto",
-      "sistema",
-      "solar"
-    ],
-    [
-      "2023",
-      "2338",
-      "aberta",
-      "amplo",
-      "artificial",
-      "carta",
-      "congresso",
-      "conjunta",
-      "construcao",
-      "debate",
-      "inteligencia",
-      "legal",
-      "marco",
-      "nacional",
-      "pelo"
-    ],
-    [
-      "agentes",
-      "aposta",
-      "hipartners",
-      "investida",
-      "muda",
-      "nome",
-      "verificacao"
-    ],
-    [
-      "construir",
-      "dificil",
-      "dinheiro",
-      "endeavor",
-      "facil",
-      "produto",
-      "provar",
-      "tornou"
-    ],
-    [
-      "agentes",
-      "chega",
-      "equipes",
-      "mira",
-      "perplexity",
-      "valuation"
-    ],
     [
       "coleta",
       "contatos",
@@ -7352,6 +7281,76 @@
       "instagram",
       "meta",
       "whatsapp"
+    ],
+    [
+      "ambitions",
+      "appetite",
+      "collide",
+      "deep",
+      "india",
+      "risk",
+      "tech"
+    ],
+    [
+      "about",
+      "after",
+      "first",
+      "launches",
+      "limited",
+      "machines",
+      "model",
+      "months",
+      "preview",
+      "real",
+      "seven",
+      "showing",
+      "thinking",
+      "time"
+    ],
+    [
+      "center",
+      "congress",
+      "data",
+      "massive",
+      "meta",
+      "permitting",
+      "putting",
+      "test"
+    ],
+    [
+      "2027",
+      "predictions"
+    ],
+    [
+      "apostas",
+      "elon",
+      "familia",
+      "grok",
+      "incentivar",
+      "musk",
+      "orientar",
+      "processa",
+      "suicidio",
+      "supostamente"
+    ],
+    [
+      "alertas",
+      "aponta",
+      "criancas",
+      "denuncia",
+      "gemini",
+      "google",
+      "ignorou",
+      "internos",
+      "levar"
+    ],
+    [
+      "adia",
+      "camara",
+      "legal",
+      "marco",
+      "novamente",
+      "votacao"
     ]
   ]
 }
