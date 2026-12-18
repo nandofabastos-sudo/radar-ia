@@ -1362,8 +1362,6 @@
       "https://www.theverge.com/?p=1058774"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42624",
-      "https://the-decoder.com/?p=42628",
       "https://the-decoder.com/?p=42632",
       "https://the-decoder.com/?p=42640",
       "https://the-decoder.com/?p=42645",
@@ -1661,7 +1659,9 @@
       "https://the-decoder.com/?p=44343",
       "https://the-decoder.com/?p=44352",
       "https://the-decoder.com/?p=44351",
-      "https://the-decoder.com/?p=44360"
+      "https://the-decoder.com/?p=44360",
+      "https://the-decoder.com/?p=44365",
+      "https://the-decoder.com/?p=44368"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -2177,7 +2177,6 @@
       "https://www.technologyreview.com/?p=1153367"
     ],
     "wired_ai": [
-      "6a9b2b6de2d6587d5e6b3c23",
       "6a986e558a0ee29aae9e184f",
       "6a99c117ea54a6b9ca0b7009",
       "6aa1a26ea58b3128b9c68bcb",
@@ -2476,7 +2475,8 @@
       "6b22b96ae20a9640c295783a",
       "6b217af4605ecd133a96b5ba",
       "6b23f11c2046b3c966f62de3",
-      "6b22fed8c11f5d256e0d82cf"
+      "6b22fed8c11f5d256e0d82cf",
+      "6b206c17af16525736942632"
     ],
     "platformer": [
       "6a43ccef91f68700015b8c17",
@@ -2832,7 +2832,6 @@
   },
   "mercado": {
     "cnbc_tech": [
-      "108547163",
       "108547316",
       "108546848",
       "108547341",
@@ -3131,7 +3130,8 @@
       "108573019",
       "108573304",
       "108573224",
-      "108573684"
+      "108573684",
+      "108571642"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3656,7 +3656,6 @@
       "https://mittechreview.com.br/?p=295379"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1381829",
       "https://olhardigital.com.br/?p=1379965",
       "https://olhardigital.com.br/?p=1382451",
       "https://olhardigital.com.br/?p=1382542",
@@ -3955,7 +3954,8 @@
       "https://olhardigital.com.br/?p=1399460",
       "https://olhardigital.com.br/?p=1399471",
       "https://olhardigital.com.br/?p=1399484",
-      "https://olhardigital.com.br/?p=1399490"
+      "https://olhardigital.com.br/?p=1399490",
+      "https://olhardigital.com.br/?p=1399503"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=919109",
@@ -5497,55 +5497,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "coleta",
-      "contatos",
-      "ganha",
-      "hour",
-      "leads",
-      "ligacao",
-      "linkedin",
-      "real",
-      "tempo",
-      "touch"
-    ],
-    [
-      "brasil",
-      "experimentacao",
-      "fase",
-      "oracle",
-      "passamos",
-      "presidente"
-    ],
-    [
-      "connection",
-      "conversation",
-      "deutsche",
-      "into",
-      "telekom",
-      "turns"
-    ],
-    [
-      "agent",
-      "available",
-      "built",
-      "everyone",
-      "first",
-      "india",
-      "muse",
-      "personal",
-      "world"
-    ],
-    [
-      "after",
-      "brings",
-      "forcing",
-      "india",
-      "instinct",
-      "meta",
-      "muse",
-      "whatsapp"
-    ],
     [
       "business",
       "glitchy",
@@ -7351,6 +7302,55 @@
       "marco",
       "novamente",
       "votacao"
+    ],
+    [
+      "2027",
+      "accessing",
+      "agents",
+      "google",
+      "january",
+      "platforms",
+      "starting",
+      "will"
+    ],
+    [
+      "about",
+      "android",
+      "hermes",
+      "iphone",
+      "launches",
+      "mobile",
+      "more",
+      "nous",
+      "percent",
+      "research",
+      "store",
+      "subscribers"
+    ],
+    [
+      "clearance",
+      "experts",
+      "polyamorous",
+      "researcher",
+      "secret"
+    ],
+    [
+      "changes",
+      "coach",
+      "managers",
+      "teams",
+      "their"
+    ],
+    [
+      "cerco",
+      "contra",
+      "conversas",
+      "musk",
+      "processo",
+      "redes",
+      "resumo",
+      "sociais",
+      "vendem"
     ]
   ]
 }
