@@ -1365,7 +1365,6 @@
       "https://www.theverge.com/?p=1059120"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42715",
       "https://the-decoder.com/?p=42728",
       "https://the-decoder.com/?p=42736",
       "https://the-decoder.com/?p=42742",
@@ -1664,7 +1663,8 @@
       "https://the-decoder.com/?p=44339",
       "https://the-decoder.com/?p=44147",
       "https://the-decoder.com/?p=44451",
-      "https://the-decoder.com/?p=44459"
+      "https://the-decoder.com/?p=44459",
+      "https://the-decoder.com/?p=44462"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -2535,7 +2535,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49752056",
       "https://news.ycombinator.com/item?id=49747925",
       "https://news.ycombinator.com/item?id=49747070",
       "https://news.ycombinator.com/item?id=49757520",
@@ -2834,7 +2833,8 @@
       "https://news.ycombinator.com/item?id=50958822",
       "https://news.ycombinator.com/item?id=50956530",
       "https://news.ycombinator.com/item?id=50960304",
-      "https://news.ycombinator.com/item?id=50965083"
+      "https://news.ycombinator.com/item?id=50965083",
+      "https://news.ycombinator.com/item?id=50966598"
     ]
   },
   "mercado": {
@@ -4269,8 +4269,6 @@
       "https://tecnoblog.net/?post_type=noticias&p=962877"
     ],
     "canaltech": [
-      "https://canaltech.com.br/inteligencia-artificial/chatgpt-ganha-pasta-protegida-por-senha-e-biometria-para-esconder-segredos/",
-      "https://canaltech.com.br/hardware/driver-da-nvidia-usa-nuvem-para-resolver-lentidao-da-compilacao-de-shaders-em-jogos-de-pcs/",
       "https://canaltech.com.br/inteligencia-artificial/ia-do-android-auto-leva-e-mails-e-eventos-da-agenda-para-motorista-no-volante/",
       "https://canaltech.com.br/seguranca/ia-revela-falhas-escondidas-ha-mais-de-10-anos-no-php-entenda-a-descoberta/",
       "https://canaltech.com.br/inteligencia-artificial/symantec-descobre-agente-que-sequestra-ias-para-disparar-100-mil-ataques-hacker-sozinho/",
@@ -4568,7 +4566,9 @@
       "https://canaltech.com.br/produtos/chatgpt-quer-desbancar-alexa-com-sua-propria-caixa-de-som-inteligente/",
       "https://canaltech.com.br/tablet/xiaomi-lanca-tablet-com-bateria-gigante-e-ia-que-ajuda-na-licao-de-casa/",
       "https://canaltech.com.br/inteligencia-artificial/adeus-teclado-claude-agora-edita-planilhas-e-responde-e-mails-so-com-sua-voz/",
-      "https://canaltech.com.br/inteligencia-artificial/da-era-dos-zettaflops-aos-yottaflops-o-proximo-salto-de-escala-e-visao-da-inteligencia-artificial/"
+      "https://canaltech.com.br/inteligencia-artificial/da-era-dos-zettaflops-aos-yottaflops-o-proximo-salto-de-escala-e-visao-da-inteligencia-artificial/",
+      "https://canaltech.com.br/inteligencia-artificial/chatgpt-como-desativar-troca-automatica-de-modelos-monitorar-limite-uso/",
+      "https://canaltech.com.br/carros/familia-x-ira-muito-alem-do-argo-no-brasil-saiba-o-que-vem-por-ai/"
     ],
     "tilt_uol": [
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/10/ia-no-google-meet-e-comeca-a-preparar-material-durante-a-reuniao.ghtm",
@@ -5515,46 +5515,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "debt",
-      "finance",
-      "growing",
-      "here",
-      "still",
-      "street",
-      "wall",
-      "wary",
-      "what",
-      "will"
-    ],
-    [
-      "amanha",
-      "brasil",
-      "modelo",
-      "nacional",
-      "olhar",
-      "possivel",
-      "quer",
-      "regular",
-      "treinar"
-    ],
-    [
-      "artificial",
-      "fisica",
-      "humanoides",
-      "inteligencia",
-      "passo",
-      "proximo",
-      "robos"
-    ],
-    [
-      "algo",
-      "diferente",
-      "nome",
-      "onde",
-      "superinteligencia",
-      "veio"
-    ],
     [
       "advantage",
       "everyone",
@@ -7343,6 +7303,40 @@
       "google",
       "pesquisador",
       "risco"
+    ],
+    [
+      "agents",
+      "decisions",
+      "humans",
+      "lost",
+      "more",
+      "openai",
+      "research",
+      "took",
+      "track",
+      "while"
+    ],
+    [
+      "claude",
+      "license",
+      "mitnc"
+    ],
+    [
+      "automatica",
+      "chatgpt",
+      "desativar",
+      "limite",
+      "modelos",
+      "monitorar",
+      "troca"
+    ],
+    [
+      "alem",
+      "argo",
+      "brasil",
+      "familia",
+      "muito",
+      "saiba"
     ]
   ]
 }
