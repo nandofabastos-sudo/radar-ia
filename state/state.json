@@ -1063,9 +1063,6 @@
       "https://techcrunch.com/?p=3201166"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1019551",
-      "https://www.theverge.com/?p=1019470",
-      "https://www.theverge.com/?p=1017064",
       "https://www.theverge.com/?p=1019921",
       "https://www.theverge.com/?p=1020410",
       "https://www.theverge.com/?p=1018676",
@@ -1362,14 +1359,12 @@
       "https://www.theverge.com/?p=1058774",
       "https://www.theverge.com/?p=1059029",
       "https://www.theverge.com/?p=1059671",
-      "https://www.theverge.com/?p=1059712"
+      "https://www.theverge.com/?p=1059712",
+      "https://www.theverge.com/?p=1059462",
+      "https://www.theverge.com/?p=1059453",
+      "https://www.theverge.com/?p=1059120"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42697",
-      "https://the-decoder.com/?p=42698",
-      "https://the-decoder.com/?p=42703",
-      "https://the-decoder.com/?p=42720",
-      "https://the-decoder.com/?p=42713",
       "https://the-decoder.com/?p=42715",
       "https://the-decoder.com/?p=42728",
       "https://the-decoder.com/?p=42736",
@@ -1664,7 +1659,12 @@
       "https://the-decoder.com/?p=44410",
       "https://the-decoder.com/?p=44414",
       "https://the-decoder.com/?p=44425",
-      "https://the-decoder.com/?p=44433"
+      "https://the-decoder.com/?p=44433",
+      "https://the-decoder.com/?p=44442",
+      "https://the-decoder.com/?p=44339",
+      "https://the-decoder.com/?p=44147",
+      "https://the-decoder.com/?p=44451",
+      "https://the-decoder.com/?p=44459"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -2184,7 +2184,6 @@
       "https://www.technologyreview.com/?p=1153367"
     ],
     "wired_ai": [
-      "6aa178485ff5f87d9a4e6267",
       "6a971655b7b1a625defc4dd9",
       "6aa1efe41fbc971c9b4403e6",
       "6aa2f5da9bfef15e7a640b9f",
@@ -2483,7 +2482,8 @@
       "6b0dfa4adfab7708b43a466b",
       "6b2030428a6c569821c441ef",
       "6b246ebacff1092349096c8f",
-      "6b184de7af77bb7d0538c6a9"
+      "6b184de7af77bb7d0538c6a9",
+      "6b2547b82d22a721668ea80d"
     ],
     "platformer": [
       "6a43ccef91f68700015b8c17",
@@ -2535,7 +2535,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49749656",
       "https://news.ycombinator.com/item?id=49752056",
       "https://news.ycombinator.com/item?id=49747925",
       "https://news.ycombinator.com/item?id=49747070",
@@ -2834,7 +2833,8 @@
       "https://news.ycombinator.com/item?id=50957517",
       "https://news.ycombinator.com/item?id=50958822",
       "https://news.ycombinator.com/item?id=50956530",
-      "https://news.ycombinator.com/item?id=50960304"
+      "https://news.ycombinator.com/item?id=50960304",
+      "https://news.ycombinator.com/item?id=50965083"
     ]
   },
   "mercado": {
@@ -3665,7 +3665,6 @@
       "https://mittechreview.com.br/?p=295791"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1383090",
       "https://olhardigital.com.br/?p=1383166",
       "https://olhardigital.com.br/?p=1383286",
       "https://olhardigital.com.br/?p=1383304",
@@ -3964,7 +3963,8 @@
       "https://olhardigital.com.br/?p=1399821",
       "https://olhardigital.com.br/?p=1399830",
       "https://olhardigital.com.br/?p=1399833",
-      "https://olhardigital.com.br/?p=1399273"
+      "https://olhardigital.com.br/?p=1399273",
+      "https://olhardigital.com.br/?p=1399878"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=920114",
@@ -5515,100 +5515,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "decades",
-      "effective",
-      "problem",
-      "research",
-      "solving",
-      "undermines"
-    ],
-    [
-      "claude",
-      "goddamn",
-      "output",
-      "want",
-      "your"
-    ],
-    [
-      "anthropic",
-      "cramer",
-      "eyeing",
-      "just",
-      "pull",
-      "trigger",
-      "wouldn"
-    ],
-    [
-      "amazon",
-      "join",
-      "microsoft",
-      "pact",
-      "safety",
-      "trump",
-      "voluntary"
-    ],
-    [
-      "broadcom",
-      "chip",
-      "desenvolve",
-      "parceria",
-      "proprio",
-      "spacex"
-    ],
-    [
-      "ataque",
-      "encontrar",
-      "exigir",
-      "fotos",
-      "hackers",
-      "hospital",
-      "intimas",
-      "resgate",
-      "usam"
-    ],
-    [
-      "aplicativo",
-      "condicionado",
-      "controle",
-      "inteligente",
-      "modelos"
-    ],
-    [
-      "chips",
-      "milhoes",
-      "nvidia",
-      "policia",
-      "recupera",
-      "roubados"
-    ],
-    [
-      "huang",
-      "jensen",
-      "scandal",
-      "timeline",
-      "unfolding"
-    ],
-    [
-      "around",
-      "built",
-      "business",
-      "fast",
-      "growing",
-      "higgsfield",
-      "video"
-    ],
-    [
-      "asia",
-      "beyond",
-      "bring",
-      "everyday",
-      "hype",
-      "into",
-      "life",
-      "race",
-      "robots"
-    ],
     [
       "debt",
       "finance",
@@ -7330,6 +7236,113 @@
       "mudancas",
       "profundas",
       "propoe"
+    ],
+    [
+      "2026",
+      "favorite",
+      "installer",
+      "things"
+    ],
+    [
+      "course",
+      "make"
+    ],
+    [
+      "backlash",
+      "better",
+      "worse",
+      "year"
+    ],
+    [
+      "anthropic",
+      "block",
+      "claude",
+      "exempting",
+      "labs",
+      "pretraining",
+      "research",
+      "users",
+      "while"
+    ],
+    [
+      "accuse",
+      "anthropic",
+      "bending",
+      "former",
+      "keep",
+      "openai",
+      "race",
+      "researchers",
+      "safety",
+      "standards"
+    ],
+    [
+      "bullet",
+      "casings",
+      "could",
+      "crime",
+      "databases",
+      "experts",
+      "federal",
+      "fragment",
+      "match",
+      "minutes",
+      "national",
+      "police",
+      "warn"
+    ],
+    [
+      "agent",
+      "bureaucracy",
+      "fall",
+      "herd",
+      "mentality",
+      "multi",
+      "prey",
+      "shows",
+      "study",
+      "systems"
+    ],
+    [
+      "anthropic",
+      "built",
+      "code",
+      "down",
+      "formally",
+      "inspired",
+      "language",
+      "level",
+      "machine",
+      "rattle",
+      "rust",
+      "verifies"
+    ],
+    [
+      "aren",
+      "border",
+      "celebrities",
+      "control",
+      "data",
+      "exposures",
+      "part",
+      "worst"
+    ],
+    [
+      "anthropic",
+      "becoming",
+      "freedom",
+      "greatest",
+      "scientific",
+      "threats"
+    ],
+    [
+      "alerta",
+      "chernobyl",
+      "deixa",
+      "empresa",
+      "google",
+      "pesquisador",
+      "risco"
     ]
   ]
 }
