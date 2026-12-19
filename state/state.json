@@ -1,7 +1,6 @@
 {
   "labs": {
     "openai_news": [
-      "https://openai.com/index/our-commitment-to-zero-data-retention",
       "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
       "https://openai.com/index/stampli",
       "https://openai.com/index/introducing-ai-futures",
@@ -300,7 +299,8 @@
       "https://openai.com/index/how-we-built-intelligent-ui",
       "https://openai.com/index/human-oversight-of-ai-research",
       "https://openai.com/business/customer-stories/qodo",
-      "https://openai.com/index/faster-inference-with-etched"
+      "https://openai.com/index/faster-inference-with-etched",
+      "https://openai.com/business/customer-stories/abundance-wealth-counselors"
     ],
     "anthropic_news": [
       "https://www.anthropic.com/news/donation-public-first-action",
@@ -353,7 +353,8 @@
       "https://www.anthropic.com/news/risk-report-updates",
       "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "https://www.anthropic.com/news/model-hardware-standard-arm"
+      "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research"
     ],
     "google_deepmind": [
       "https://deepmind.google/blog/start-building-with-nano-banana-2-lite-and-gemini-omni-flash/",
@@ -2534,8 +2535,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49724881",
-      "https://news.ycombinator.com/item?id=49737922",
       "https://news.ycombinator.com/item?id=49745940",
       "https://news.ycombinator.com/item?id=49746163",
       "https://news.ycombinator.com/item?id=49749656",
@@ -2833,7 +2832,9 @@
       "https://news.ycombinator.com/item?id=50948647",
       "https://news.ycombinator.com/item?id=50953208",
       "https://news.ycombinator.com/item?id=50953345",
-      "https://news.ycombinator.com/item?id=50953587"
+      "https://news.ycombinator.com/item?id=50953587",
+      "https://news.ycombinator.com/item?id=50957517",
+      "https://news.ycombinator.com/item?id=50958822"
     ]
   },
   "mercado": {
@@ -3664,9 +3665,6 @@
       "https://mittechreview.com.br/?p=295791"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1383022",
-      "https://olhardigital.com.br/?p=1383045",
-      "https://olhardigital.com.br/?p=1383065",
       "https://olhardigital.com.br/?p=1383079",
       "https://olhardigital.com.br/?p=1383090",
       "https://olhardigital.com.br/?p=1383166",
@@ -3963,7 +3961,10 @@
       "https://olhardigital.com.br/?p=1399765",
       "https://olhardigital.com.br/?p=1399768",
       "https://olhardigital.com.br/?p=1399764",
-      "https://olhardigital.com.br/?p=1399787"
+      "https://olhardigital.com.br/?p=1399787",
+      "https://olhardigital.com.br/?p=1399821",
+      "https://olhardigital.com.br/?p=1399830",
+      "https://olhardigital.com.br/?p=1399833"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=920114",
@@ -4570,7 +4571,6 @@
       "https://canaltech.com.br/inteligencia-artificial/adeus-teclado-claude-agora-edita-planilhas-e-responde-e-mails-so-com-sua-voz/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/11/10/anthropic-mira-avaliacao-de-us14-trilhao-em-ipo.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/10/ia-no-google-meet-e-comeca-a-preparar-material-durante-a-reuniao.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/10/google-amplia-acesso-a-ia-para-programacao-e-pesquisa-cientifica.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/10/anthropic-lanca-rival-do-excel-com-inteligencia-artificial.ghtm",
@@ -4869,7 +4869,8 @@
       "https://www.uol.com.br/tilt/ultimas-noticias/deutschewelle/2026/12/18/os-riscos-da-estrategia-chinesa-de-ia-de-baixo-custo.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/18/google-lanca-ia-para-tarefas-de-alto-volume-com-custo-menor.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/18/quem-e-a-bilionaria-de-39-anos-que-promete-doar-80-de-sua-fortuna.ghtm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/18/openai-diz-que-seus-pesquisadores-nao-conseguem-explicar-o-que-ia-decide.htm"
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/18/openai-diz-que-seus-pesquisadores-nao-conseguem-explicar-o-que-ia-decide.htm",
+      "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/18/anthropic-ultrapassa-pela-primeira-vez-os-us-2-trilhoes-em-valor-de-mercado.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5507,98 +5508,12 @@
       "https://www.mobiletime.com.br/?p=869577",
       "https://www.mobiletime.com.br/?p=869621",
       "https://www.mobiletime.com.br/?p=869654",
-      "https://www.mobiletime.com.br/?p=869641"
+      "https://www.mobiletime.com.br/?p=869641",
+      "https://www.mobiletime.com.br/?p=869644",
+      "https://www.mobiletime.com.br/?p=869646"
     ]
   },
   "_titulos_recentes": [
-    [
-      "acidentes",
-      "ambulancia",
-      "carros",
-      "chamam",
-      "evitam",
-      "funciona",
-      "pets",
-      "veja"
-    ],
-    [
-      "ameaca",
-      "coloca",
-      "dados",
-      "depois",
-      "gangue",
-      "hacker",
-      "intel",
-      "mira",
-      "nvidia",
-      "vazar"
-    ],
-    [
-      "agente",
-      "agora",
-      "cria",
-      "edita",
-      "flow",
-      "google",
-      "inteiros",
-      "narra",
-      "segundos",
-      "videos"
-    ],
-    [
-      "adivinhar",
-      "astra",
-      "celular",
-      "consegue",
-      "digita",
-      "observar",
-      "voce"
-    ],
-    [
-      "artificial",
-      "computador",
-      "criterios",
-      "entra",
-      "escolher",
-      "inteligencia",
-      "lista"
-    ],
-    [
-      "dados",
-      "extorquir",
-      "hackers",
-      "intimos",
-      "roubar",
-      "usam",
-      "vitimas"
-    ],
-    [
-      "estados",
-      "modelos",
-      "novos",
-      "pedem",
-      "quatro",
-      "suspensao"
-    ],
-    [
-      "estados",
-      "exigem",
-      "gigantes",
-      "independente",
-      "processam",
-      "quatro",
-      "seguranca",
-      "supervisao"
-    ],
-    [
-      "ansiedade",
-      "demissoes",
-      "existenciais",
-      "medos",
-      "passa",
-      "preocupacoes",
-      "relacao"
-    ],
     [
       "expoem",
       "extorquir",
@@ -7352,6 +7267,73 @@
       "setor",
       "trilhao",
       "trimestre"
+    ],
+    [
+      "chatgpt",
+      "codex",
+      "dots",
+      "firm",
+      "puts",
+      "small",
+      "wealth",
+      "work"
+    ],
+    [
+      "expanding",
+      "research",
+      "safeguards"
+    ],
+    [
+      "glimmer",
+      "muse"
+    ],
+    [
+      "anthropic",
+      "bugs",
+      "parser",
+      "rattle",
+      "three",
+      "verified"
+    ],
+    [
+      "comando",
+      "conflitos",
+      "entre",
+      "muda",
+      "openai",
+      "pesquisadores",
+      "seguranca"
+    ],
+    [
+      "desliguem",
+      "google",
+      "permitir",
+      "pressionado",
+      "recursos",
+      "usuarios"
+    ],
+    [
+      "anthropic",
+      "mercado",
+      "pela",
+      "primeira",
+      "trilhoes",
+      "ultrapassa",
+      "valor"
+    ],
+    [
+      "diretor",
+      "killer",
+      "mediatek",
+      "nosso"
+    ],
+    [
+      "agentes",
+      "creditas",
+      "credito",
+      "meio",
+      "simulacao",
+      "traz"
     ]
   ]
 }
