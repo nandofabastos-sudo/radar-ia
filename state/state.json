@@ -1365,9 +1365,6 @@
       "https://www.theverge.com/?p=1059712"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42680",
-      "https://the-decoder.com/?p=42688",
-      "https://the-decoder.com/?p=42692",
       "https://the-decoder.com/?p=42697",
       "https://the-decoder.com/?p=42698",
       "https://the-decoder.com/?p=42703",
@@ -1664,7 +1661,10 @@
       "https://the-decoder.com/?p=44394",
       "https://the-decoder.com/?p=44399",
       "https://the-decoder.com/?p=44403",
-      "https://the-decoder.com/?p=44410"
+      "https://the-decoder.com/?p=44410",
+      "https://the-decoder.com/?p=44414",
+      "https://the-decoder.com/?p=44425",
+      "https://the-decoder.com/?p=44433"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -2184,7 +2184,6 @@
       "https://www.technologyreview.com/?p=1153367"
     ],
     "wired_ai": [
-      "6aa18ecc989080f6e79c9e38",
       "6aa178485ff5f87d9a4e6267",
       "6a971655b7b1a625defc4dd9",
       "6aa1efe41fbc971c9b4403e6",
@@ -2483,7 +2482,8 @@
       "6b206c17af16525736942632",
       "6b0dfa4adfab7708b43a466b",
       "6b2030428a6c569821c441ef",
-      "6b246ebacff1092349096c8f"
+      "6b246ebacff1092349096c8f",
+      "6b184de7af77bb7d0538c6a9"
     ],
     "platformer": [
       "6a43ccef91f68700015b8c17",
@@ -2535,8 +2535,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49745940",
-      "https://news.ycombinator.com/item?id=49746163",
       "https://news.ycombinator.com/item?id=49749656",
       "https://news.ycombinator.com/item?id=49752056",
       "https://news.ycombinator.com/item?id=49747925",
@@ -2834,12 +2832,13 @@
       "https://news.ycombinator.com/item?id=50953345",
       "https://news.ycombinator.com/item?id=50953587",
       "https://news.ycombinator.com/item?id=50957517",
-      "https://news.ycombinator.com/item?id=50958822"
+      "https://news.ycombinator.com/item?id=50958822",
+      "https://news.ycombinator.com/item?id=50956530",
+      "https://news.ycombinator.com/item?id=50960304"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108547556",
       "108546775",
       "108548366",
       "108548309",
@@ -3138,7 +3137,8 @@
       "108572892",
       "108574126",
       "108574764",
-      "108575009"
+      "108575009",
+      "108574110"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3665,7 +3665,6 @@
       "https://mittechreview.com.br/?p=295791"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1383079",
       "https://olhardigital.com.br/?p=1383090",
       "https://olhardigital.com.br/?p=1383166",
       "https://olhardigital.com.br/?p=1383286",
@@ -3964,7 +3963,8 @@
       "https://olhardigital.com.br/?p=1399787",
       "https://olhardigital.com.br/?p=1399821",
       "https://olhardigital.com.br/?p=1399830",
-      "https://olhardigital.com.br/?p=1399833"
+      "https://olhardigital.com.br/?p=1399833",
+      "https://olhardigital.com.br/?p=1399273"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=920114",
@@ -4269,7 +4269,6 @@
       "https://tecnoblog.net/?post_type=noticias&p=962877"
     ],
     "canaltech": [
-      "https://canaltech.com.br/hardware/nvidia-ja-teria-data-para-anunciar-fim-das-rtx-5090-e-5080-veja-quando-sera-despedida/",
       "https://canaltech.com.br/inteligencia-artificial/chatgpt-ganha-pasta-protegida-por-senha-e-biometria-para-esconder-segredos/",
       "https://canaltech.com.br/hardware/driver-da-nvidia-usa-nuvem-para-resolver-lentidao-da-compilacao-de-shaders-em-jogos-de-pcs/",
       "https://canaltech.com.br/inteligencia-artificial/ia-do-android-auto-leva-e-mails-e-eventos-da-agenda-para-motorista-no-volante/",
@@ -4568,7 +4567,8 @@
       "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-titanium-ia-dedicada-a-ciberseguranca-e-defesa-contra-hackers/",
       "https://canaltech.com.br/produtos/chatgpt-quer-desbancar-alexa-com-sua-propria-caixa-de-som-inteligente/",
       "https://canaltech.com.br/tablet/xiaomi-lanca-tablet-com-bateria-gigante-e-ia-que-ajuda-na-licao-de-casa/",
-      "https://canaltech.com.br/inteligencia-artificial/adeus-teclado-claude-agora-edita-planilhas-e-responde-e-mails-so-com-sua-voz/"
+      "https://canaltech.com.br/inteligencia-artificial/adeus-teclado-claude-agora-edita-planilhas-e-responde-e-mails-so-com-sua-voz/",
+      "https://canaltech.com.br/inteligencia-artificial/da-era-dos-zettaflops-aos-yottaflops-o-proximo-salto-de-escala-e-visao-da-inteligencia-artificial/"
     ],
     "tilt_uol": [
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/10/ia-no-google-meet-e-comeca-a-preparar-material-durante-a-reuniao.ghtm",
@@ -5510,104 +5510,11 @@
       "https://www.mobiletime.com.br/?p=869654",
       "https://www.mobiletime.com.br/?p=869641",
       "https://www.mobiletime.com.br/?p=869644",
-      "https://www.mobiletime.com.br/?p=869646"
+      "https://www.mobiletime.com.br/?p=869646",
+      "https://www.mobiletime.com.br/?p=869673"
     ]
   },
   "_titulos_recentes": [
-    [
-      "expoem",
-      "extorquir",
-      "hackers",
-      "hospital",
-      "pacientes",
-      "usam"
-    ],
-    [
-      "buscas",
-      "escolas",
-      "google",
-      "modo",
-      "optem",
-      "pagara",
-      "permitira",
-      "usar"
-    ],
-    [
-      "aprova",
-      "camara",
-      "projeto",
-      "urgencia",
-      "votos"
-    ],
-    [
-      "agentes",
-      "aquisicao",
-      "cline",
-      "emplacar",
-      "leva",
-      "maior",
-      "replit"
-    ],
-    [
-      "637m",
-      "acelerar",
-      "catarinense",
-      "compra",
-      "dynamox",
-      "servicos"
-    ],
-    [
-      "agita",
-      "ciberseguranca",
-      "deals",
-      "mercado",
-      "sinal",
-      "tempos"
-    ],
-    [
-      "center",
-      "dados",
-      "data",
-      "decreto",
-      "dizem",
-      "especialistas",
-      "exclui",
-      "governanca",
-      "governo",
-      "lideres"
-    ],
-    [
-      "cyber",
-      "dedicated",
-      "first",
-      "frontier",
-      "google",
-      "launches",
-      "model",
-      "titanium"
-    ],
-    [
-      "allege",
-      "anthropic",
-      "bent",
-      "competitive",
-      "former",
-      "openai",
-      "researchers",
-      "safety",
-      "standards",
-      "stay"
-    ],
-    [
-      "brace",
-      "holiday",
-      "images",
-      "make",
-      "meta",
-      "muse",
-      "slop",
-      "videos"
-    ],
     [
       "decades",
       "effective",
@@ -7334,6 +7241,95 @@
       "meio",
       "simulacao",
       "traz"
+    ],
+    [
+      "astra",
+      "business",
+      "dollars",
+      "exploiting",
+      "into",
+      "loophole",
+      "quindecillion",
+      "simulation",
+      "turns"
+    ],
+    [
+      "24gb",
+      "card",
+      "glimmer",
+      "graphics",
+      "locally",
+      "memory",
+      "meta",
+      "muse",
+      "runs",
+      "single"
+    ],
+    [
+      "control",
+      "could",
+      "deepmind",
+      "down",
+      "google",
+      "lose",
+      "researcher",
+      "safety",
+      "steps",
+      "warns"
+    ],
+    [
+      "dune",
+      "hates",
+      "should",
+      "universe",
+      "weapons"
+    ],
+    [
+      "3090",
+      "mistral",
+      "nano",
+      "show"
+    ],
+    [
+      "expanding",
+      "research",
+      "safeguards"
+    ],
+    [
+      "bootleg",
+      "console",
+      "only",
+      "part",
+      "running",
+      "thanks",
+      "version"
+    ],
+    [
+      "alto",
+      "brasileiras",
+      "centro",
+      "crescimento",
+      "empresas",
+      "metade",
+      "produto"
+    ],
+    [
+      "artificial",
+      "escala",
+      "inteligencia",
+      "proximo",
+      "salto",
+      "visao",
+      "yottaflops",
+      "zettaflops"
+    ],
+    [
+      "camara",
+      "legal",
+      "marco",
+      "mudancas",
+      "profundas",
+      "propoe"
     ]
   ]
 }
