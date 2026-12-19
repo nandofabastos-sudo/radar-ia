@@ -761,8 +761,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3187911",
-      "https://techcrunch.com/?p=3185934",
       "https://techcrunch.com/?p=3187955",
       "https://techcrunch.com/?p=3187972",
       "https://techcrunch.com/?p=3187922",
@@ -1060,7 +1058,9 @@
       "https://techcrunch.com/?p=3201021",
       "https://techcrunch.com/?p=3201329",
       "https://techcrunch.com/?p=3201173",
-      "https://techcrunch.com/?p=3201166"
+      "https://techcrunch.com/?p=3201166",
+      "https://techcrunch.com/?p=3201736",
+      "https://techcrunch.com/?p=3201744"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1019921",
@@ -5516,22 +5516,6 @@
   },
   "_titulos_recentes": [
     [
-      "advantage",
-      "everyone",
-      "making",
-      "perfectted"
-    ],
-    [
-      "delay",
-      "knew",
-      "lutnick",
-      "megaspeed",
-      "senators",
-      "testifies",
-      "what",
-      "when"
-    ],
-    [
       "aren",
       "chatbots",
       "frontier",
@@ -7337,6 +7321,23 @@
       "familia",
       "muito",
       "saiba"
+    ],
+    [
+      "anthropic",
+      "competitors",
+      "kneecap",
+      "research",
+      "restricting",
+      "safety"
+    ],
+    [
+      "confused",
+      "controllers",
+      "frustrated",
+      "leaving",
+      "rollout",
+      "traffic",
+      "whistleblower"
     ]
   ]
 }
