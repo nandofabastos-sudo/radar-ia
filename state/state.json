@@ -761,8 +761,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3187955",
-      "https://techcrunch.com/?p=3187972",
       "https://techcrunch.com/?p=3187922",
       "https://techcrunch.com/?p=3188037",
       "https://techcrunch.com/?p=3187494",
@@ -1060,7 +1058,9 @@
       "https://techcrunch.com/?p=3201173",
       "https://techcrunch.com/?p=3201166",
       "https://techcrunch.com/?p=3201736",
-      "https://techcrunch.com/?p=3201744"
+      "https://techcrunch.com/?p=3201744",
+      "https://techcrunch.com/?p=3201327",
+      "https://techcrunch.com/?p=3201781"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1020410",
@@ -1365,9 +1365,6 @@
       "https://www.theverge.com/?p=1059950"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42770",
-      "https://the-decoder.com/?p=42773",
-      "https://the-decoder.com/?p=42781",
       "https://the-decoder.com/?p=42793",
       "https://the-decoder.com/?p=42800",
       "https://the-decoder.com/?p=42803",
@@ -1664,7 +1661,10 @@
       "https://the-decoder.com/?p=44490",
       "https://the-decoder.com/?p=44486",
       "https://the-decoder.com/?p=44498",
-      "https://the-decoder.com/?p=44507"
+      "https://the-decoder.com/?p=44507",
+      "https://the-decoder.com/?p=44512",
+      "https://the-decoder.com/?p=44511",
+      "https://the-decoder.com/?p=44521"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit/",
@@ -2839,8 +2839,6 @@
   },
   "mercado": {
     "cnbc_tech": [
-      "108546775",
-      "108548366",
       "108548309",
       "108548391",
       "108548645",
@@ -3138,7 +3136,9 @@
       "108574126",
       "108574764",
       "108575009",
-      "108574110"
+      "108574110",
+      "108575213",
+      "108575217"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3665,8 +3665,6 @@
       "https://mittechreview.com.br/?p=295791"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1383286",
-      "https://olhardigital.com.br/?p=1383304",
       "https://olhardigital.com.br/?p=1383351",
       "https://olhardigital.com.br/?p=1383370",
       "https://olhardigital.com.br/?p=1383367",
@@ -3964,7 +3962,9 @@
       "https://olhardigital.com.br/?p=1399833",
       "https://olhardigital.com.br/?p=1399273",
       "https://olhardigital.com.br/?p=1399878",
-      "https://olhardigital.com.br/?p=1399271"
+      "https://olhardigital.com.br/?p=1399271",
+      "https://olhardigital.com.br/?p=1399980",
+      "https://olhardigital.com.br/?p=1399986"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=920114",
@@ -4571,7 +4571,6 @@
       "https://canaltech.com.br/inteligencia-artificial/o-que-e-neuralese-como-funciona-raciocinio-interno-das-ias/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/11/openai-deixa-empresas-reivindicarem-perfil-oficial-no-chatgpt.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/11/alerta-sobre-conversas-de-adolescente-com-ia-vai-para-ex-funcionaria.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/11/alterar-seis-neuronios-de-ia-pode-abrir-porta-para-ataque.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/11/alexa-com-ia-generativa-chega-aos-navegadores-de-internet-no-brasil.ghtm",
@@ -4870,7 +4869,8 @@
       "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/12/20/de-biometria-a-direito-autoral-camara-corre-para-votar-novas-regras-da-ia.htm",
       "https://www.uol.com.br/flash/?c=6b257492415fd39d4a72904b",
       "https://www.uol.com.br/tilt/colunas/iagora/2026/12/20/metade-das-pequenas-empresas-diz-que-trocou-gente-por-ia-veja-6-pesquisas.htm",
-      "https://www.uol.com.br/tilt/ultimas-noticias/deutschewelle/2026/12/20/superpoderes-de-novo-modelo-da-openai-geram-alvoroco-na-internet.htm"
+      "https://www.uol.com.br/tilt/ultimas-noticias/deutschewelle/2026/12/20/superpoderes-de-novo-modelo-da-openai-geram-alvoroco-na-internet.htm",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/20/openai-resolve-problema-matematico-de-us-1-milhao-com-ia.ghtm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5516,95 +5516,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "ahead",
-      "chip",
-      "grilling",
-      "lutnick",
-      "nvidia",
-      "rally",
-      "stocks"
-    ],
-    [
-      "agents",
-      "army",
-      "bankers",
-      "getting",
-      "jpmorgan",
-      "rich",
-      "small",
-      "ultra"
-    ],
-    [
-      "agora",
-      "chatgpt",
-      "computador",
-      "controla",
-      "entenda",
-      "envolvidos",
-      "riscos"
-    ],
-    [
-      "assinantes",
-      "chatgpt",
-      "mudanca",
-      "openai",
-      "revoltam"
-    ],
-    [
-      "adobe",
-      "agora",
-      "desativar",
-      "generativa",
-      "lightroom",
-      "permite",
-      "photoshop"
-    ],
-    [
-      "autoriza",
-      "chats",
-      "disputa",
-      "falida",
-      "justica",
-      "meio",
-      "privados",
-      "venda"
-    ],
-    [
-      "camara",
-      "chega",
-      "marco",
-      "pior",
-      "plenario",
-      "saiu",
-      "senado"
-    ],
-    [
-      "comercio",
-      "controle",
-      "detestava",
-      "exportacoes",
-      "licenciamento",
-      "nvidia",
-      "processo",
-      "secretario"
-    ],
-    [
-      "ataca",
-      "caravela",
-      "claro",
-      "custo",
-      "decisoes",
-      "investe",
-      "oculto",
-      "startup"
-    ],
-    [
-      "election",
-      "global",
-      "post",
-      "report"
-    ],
     [
       "mistral"
     ],
@@ -7315,6 +7226,101 @@
       "modelo",
       "openai",
       "superpoderes"
+    ],
+    [
+      "a16z",
+      "been",
+      "building",
+      "casado",
+      "martin",
+      "successful",
+      "westworld"
+    ],
+    [
+      "chalamet",
+      "closes",
+      "guardrails",
+      "plea",
+      "timothee"
+    ],
+    [
+      "block",
+      "companies",
+      "independent",
+      "service",
+      "tech",
+      "terms",
+      "tests",
+      "using"
+    ],
+    [
+      "closing",
+      "door",
+      "five",
+      "lenders",
+      "loans",
+      "nervous",
+      "openai",
+      "reportedly",
+      "year"
+    ],
+    [
+      "cyberattackers",
+      "defense",
+      "favors",
+      "labs",
+      "microsoft",
+      "nadella",
+      "prioritize",
+      "satya",
+      "urges",
+      "warns"
+    ],
+    [
+      "amid",
+      "approves",
+      "bills",
+      "chip",
+      "control",
+      "export",
+      "house",
+      "nvidia",
+      "scandal",
+      "senate",
+      "sends"
+    ],
+    [
+      "anthropic",
+      "being",
+      "block",
+      "claude",
+      "models",
+      "pretrain",
+      "used"
+    ],
+    [
+      "anthropic",
+      "modelo",
+      "opus",
+      "pesquisas",
+      "proximo",
+      "restringir"
+    ],
+    [
+      "antes",
+      "lancamento",
+      "oficial",
+      "rodar",
+      "usam"
+    ],
+    [
+      "confirma",
+      "especialista",
+      "matematico",
+      "milhao",
+      "openai",
+      "problema",
+      "resolve"
     ]
   ]
 }
