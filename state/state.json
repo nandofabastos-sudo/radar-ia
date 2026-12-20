@@ -2535,7 +2535,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49747925",
       "https://news.ycombinator.com/item?id=49747070",
       "https://news.ycombinator.com/item?id=49757520",
       "https://news.ycombinator.com/item?id=49760187",
@@ -2834,7 +2833,8 @@
       "https://news.ycombinator.com/item?id=50956530",
       "https://news.ycombinator.com/item?id=50960304",
       "https://news.ycombinator.com/item?id=50965083",
-      "https://news.ycombinator.com/item?id=50966598"
+      "https://news.ycombinator.com/item?id=50966598",
+      "https://news.ycombinator.com/item?id=50971112"
     ]
   },
   "mercado": {
@@ -5516,16 +5516,6 @@
   },
   "_titulos_recentes": [
     [
-      "aren",
-      "chatbots",
-      "frontier",
-      "labs",
-      "opening",
-      "safety",
-      "testing",
-      "user"
-    ],
-    [
       "agent",
       "does",
       "money",
@@ -7338,6 +7328,10 @@
       "rollout",
       "traffic",
       "whistleblower"
+    ],
+    [
+      "claude",
+      "rates"
     ]
   ]
 }
