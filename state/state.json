@@ -2535,7 +2535,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49747070",
       "https://news.ycombinator.com/item?id=49757520",
       "https://news.ycombinator.com/item?id=49760187",
       "https://news.ycombinator.com/item?id=49764791",
@@ -2834,7 +2833,8 @@
       "https://news.ycombinator.com/item?id=50960304",
       "https://news.ycombinator.com/item?id=50965083",
       "https://news.ycombinator.com/item?id=50966598",
-      "https://news.ycombinator.com/item?id=50971112"
+      "https://news.ycombinator.com/item?id=50971112",
+      "https://news.ycombinator.com/item?id=50972876"
     ]
   },
   "mercado": {
@@ -4571,9 +4571,6 @@
       "https://canaltech.com.br/carros/familia-x-ira-muito-alem-do-argo-no-brasil-saiba-o-que-vem-por-ai/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/10/ia-no-google-meet-e-comeca-a-preparar-material-durante-a-reuniao.ghtm",
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/10/google-amplia-acesso-a-ia-para-programacao-e-pesquisa-cientifica.ghtm",
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/10/anthropic-lanca-rival-do-excel-com-inteligencia-artificial.ghtm",
       "https://www.uol.com.br/flash/?c=6af3680b1c2b09b021b605d4",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/11/11/universidade-chinesa-ligada-as-forcas-armadas-comprou-chips-da-nvidiaapesar-de-restricoes-diz-documento.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/11/openai-deixa-empresas-reivindicarem-perfil-oficial-no-chatgpt.ghtm",
@@ -4870,7 +4867,10 @@
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/18/google-lanca-ia-para-tarefas-de-alto-volume-com-custo-menor.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/18/quem-e-a-bilionaria-de-39-anos-que-promete-doar-80-de-sua-fortuna.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/18/openai-diz-que-seus-pesquisadores-nao-conseguem-explicar-o-que-ia-decide.htm",
-      "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/18/anthropic-ultrapassa-pela-primeira-vez-os-us-2-trilhoes-em-valor-de-mercado.htm"
+      "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/18/anthropic-ultrapassa-pela-primeira-vez-os-us-2-trilhoes-em-valor-de-mercado.htm",
+      "https://tilt.uol.com.br/colunas/iagora/2026/12/20/metade-das-pequenas-empresas-diz-que-trocou-gente-por-ia-veja-6-pesquisas.htm",
+      "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/12/20/de-biometria-a-direito-autoral-camara-corre-para-votar-novas-regras-da-ia.htm",
+      "https://www.uol.com.br/flash/?c=6b257492415fd39d4a72904b"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5068,7 +5068,8 @@
       "/ceg5vicCzG at https://braziljournal.com",
       "/cepihz5eqS at https://braziljournal.com",
       "/ceJOGKcUMk at https://braziljournal.com",
-      "/ceKFpyVsDp at https://braziljournal.com"
+      "/ceKFpyVsDp at https://braziljournal.com",
+      "/ceXCGcWIux at https://braziljournal.com"
     ],
     "startups_com_br": [
       "https://startups.com.br/?p=339318",
@@ -5515,58 +5516,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "agent",
-      "does",
-      "money",
-      "responsible",
-      "sure",
-      "what",
-      "your"
-    ],
-    [
-      "could",
-      "meredith",
-      "messaging",
-      "private",
-      "signal",
-      "warns",
-      "whittaker",
-      "within",
-      "years"
-    ],
-    [
-      "image",
-      "launches",
-      "meta",
-      "models",
-      "muse",
-      "video"
-    ],
-    [
-      "banned",
-      "billion",
-      "blackwell",
-      "china",
-      "chips",
-      "detail",
-      "funneling",
-      "nvidia",
-      "pipeline",
-      "reports",
-      "taiwan",
-      "ultra"
-    ],
-    [
-      "conversations",
-      "duplex",
-      "gemini",
-      "google",
-      "live",
-      "releases",
-      "video",
-      "voice"
-    ],
     [
       "adapt",
       "cyberattacks",
@@ -7332,6 +7281,50 @@
     [
       "claude",
       "rates"
+    ],
+    [
+      "1214",
+      "cheapest",
+      "deepseek",
+      "fastest",
+      "flash",
+      "token",
+      "uncensored"
+    ],
+    [
+      "empresas",
+      "gente",
+      "metade",
+      "pequenas",
+      "pesquisas",
+      "trocou",
+      "veja"
+    ],
+    [
+      "autoral",
+      "biometria",
+      "camara",
+      "corre",
+      "direito",
+      "novas",
+      "regras",
+      "votar"
+    ],
+    [
+      "adota",
+      "camara",
+      "corre",
+      "lema",
+      "silicio",
+      "vale",
+      "votar"
+    ],
+    [
+      "artigo",
+      "attention",
+      "need",
+      "obscuro",
+      "pariu"
     ]
   ]
 }
