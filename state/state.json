@@ -761,8 +761,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3187922",
-      "https://techcrunch.com/?p=3188037",
       "https://techcrunch.com/?p=3187494",
       "https://techcrunch.com/?p=3188050",
       "https://techcrunch.com/?p=3188106",
@@ -1060,7 +1058,9 @@
       "https://techcrunch.com/?p=3201736",
       "https://techcrunch.com/?p=3201744",
       "https://techcrunch.com/?p=3201327",
-      "https://techcrunch.com/?p=3201781"
+      "https://techcrunch.com/?p=3201781",
+      "https://techcrunch.com/?p=3201807",
+      "https://techcrunch.com/?p=3201818"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1020410",
@@ -3665,8 +3665,6 @@
       "https://mittechreview.com.br/?p=295791"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1383351",
-      "https://olhardigital.com.br/?p=1383370",
       "https://olhardigital.com.br/?p=1383367",
       "https://olhardigital.com.br/?p=1383379",
       "https://olhardigital.com.br/?p=1383378",
@@ -3964,7 +3962,9 @@
       "https://olhardigital.com.br/?p=1399878",
       "https://olhardigital.com.br/?p=1399271",
       "https://olhardigital.com.br/?p=1399980",
-      "https://olhardigital.com.br/?p=1399986"
+      "https://olhardigital.com.br/?p=1399986",
+      "https://olhardigital.com.br/?p=1399994",
+      "https://olhardigital.com.br/?p=1399998"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=920114",
@@ -4269,7 +4269,6 @@
       "https://tecnoblog.net/?post_type=noticias&p=962877"
     ],
     "canaltech": [
-      "https://canaltech.com.br/seguranca/ia-revela-falhas-escondidas-ha-mais-de-10-anos-no-php-entenda-a-descoberta/",
       "https://canaltech.com.br/inteligencia-artificial/symantec-descobre-agente-que-sequestra-ias-para-disparar-100-mil-ataques-hacker-sozinho/",
       "https://canaltech.com.br/seguranca/chrome-reforca-ia-para-alertar-usuarios-sobre-golpes-e-lojas-falsas/",
       "https://canaltech.com.br/mercado/bolha-anthropic-expoe-rombo-de-r-400-bilhoes-as-vesperas-de-abrir-capital-na-bolsa/",
@@ -4568,7 +4567,8 @@
       "https://canaltech.com.br/inteligencia-artificial/da-era-dos-zettaflops-aos-yottaflops-o-proximo-salto-de-escala-e-visao-da-inteligencia-artificial/",
       "https://canaltech.com.br/inteligencia-artificial/chatgpt-como-desativar-troca-automatica-de-modelos-monitorar-limite-uso/",
       "https://canaltech.com.br/carros/familia-x-ira-muito-alem-do-argo-no-brasil-saiba-o-que-vem-por-ai/",
-      "https://canaltech.com.br/inteligencia-artificial/o-que-e-neuralese-como-funciona-raciocinio-interno-das-ias/"
+      "https://canaltech.com.br/inteligencia-artificial/o-que-e-neuralese-como-funciona-raciocinio-interno-das-ias/",
+      "https://canaltech.com.br/inteligencia-artificial/claude-duet-vs-chatgpt-dots-qual-agente-pessoal-ia-e-melhor/"
     ],
     "tilt_uol": [
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/11/alerta-sobre-conversas-de-adolescente-com-ia-vai-para-ex-funcionaria.ghtm",
@@ -5516,41 +5516,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "mistral"
-    ],
-    [
-      "600k",
-      "agent",
-      "automation",
-      "devices",
-      "launch",
-      "pocket",
-      "preps",
-      "sold",
-      "work"
-    ],
-    [
-      "about",
-      "board",
-      "chip",
-      "next",
-      "nvidia",
-      "publicly",
-      "smuggling",
-      "testify",
-      "told",
-      "year"
-    ],
-    [
-      "claude",
-      "emails",
-      "tasks",
-      "trigger",
-      "voice",
-      "will",
-      "write"
-    ],
     [
       "meta",
       "muse",
@@ -7321,6 +7286,43 @@
       "openai",
       "problema",
       "resolve"
+    ],
+    [
+      "director",
+      "dune",
+      "film",
+      "there"
+    ],
+    [
+      "matematica",
+      "milenio",
+      "openai",
+      "pode",
+      "premio",
+      "problema",
+      "resolvido"
+    ],
+    [
+      "acusa",
+      "apostas",
+      "familia",
+      "fornecer",
+      "grok",
+      "incentivar",
+      "instrucoes",
+      "jovem",
+      "suicidas",
+      "vicio"
+    ],
+    [
+      "agente",
+      "chatgpt",
+      "claude",
+      "dots",
+      "duet",
+      "melhor",
+      "pessoal",
+      "qual"
     ]
   ]
 }
