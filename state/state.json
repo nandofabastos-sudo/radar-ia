@@ -761,7 +761,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3187494",
       "https://techcrunch.com/?p=3188050",
       "https://techcrunch.com/?p=3188106",
       "https://techcrunch.com/?p=3188119",
@@ -1060,7 +1059,8 @@
       "https://techcrunch.com/?p=3201327",
       "https://techcrunch.com/?p=3201781",
       "https://techcrunch.com/?p=3201807",
-      "https://techcrunch.com/?p=3201818"
+      "https://techcrunch.com/?p=3201818",
+      "https://techcrunch.com/?p=3201732"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1020410",
@@ -2535,9 +2535,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49760187",
-      "https://news.ycombinator.com/item?id=49764791",
-      "https://news.ycombinator.com/item?id=49763987",
       "https://news.ycombinator.com/item?id=49775499",
       "https://news.ycombinator.com/item?id=49776699",
       "https://news.ycombinator.com/item?id=49776729",
@@ -2834,12 +2831,14 @@
       "https://news.ycombinator.com/item?id=50966598",
       "https://news.ycombinator.com/item?id=50971112",
       "https://news.ycombinator.com/item?id=50972876",
-      "https://news.ycombinator.com/item?id=50976255"
+      "https://news.ycombinator.com/item?id=50976255",
+      "https://news.ycombinator.com/item?id=50945257",
+      "https://news.ycombinator.com/item?id=50952276",
+      "https://news.ycombinator.com/item?id=50980867"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108548309",
       "108548391",
       "108548645",
       "108548701",
@@ -3138,7 +3137,8 @@
       "108575009",
       "108574110",
       "108575213",
-      "108575217"
+      "108575217",
+      "108575247"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3665,8 +3665,6 @@
       "https://mittechreview.com.br/?p=295791"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1383367",
-      "https://olhardigital.com.br/?p=1383379",
       "https://olhardigital.com.br/?p=1383378",
       "https://olhardigital.com.br/?p=1383434",
       "https://olhardigital.com.br/?p=1382557",
@@ -3964,7 +3962,9 @@
       "https://olhardigital.com.br/?p=1399980",
       "https://olhardigital.com.br/?p=1399986",
       "https://olhardigital.com.br/?p=1399994",
-      "https://olhardigital.com.br/?p=1399998"
+      "https://olhardigital.com.br/?p=1399998",
+      "https://olhardigital.com.br/?p=1400004",
+      "https://olhardigital.com.br/?p=1400010"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=920114",
@@ -5516,68 +5516,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "meta",
-      "muse",
-      "voice",
-      "wants",
-      "your"
-    ],
-    [
-      "android",
-      "apps",
-      "code",
-      "lets",
-      "lovable",
-      "native",
-      "vibe"
-    ],
-    [
-      "china",
-      "dominance",
-      "mistral",
-      "models",
-      "open",
-      "takes"
-    ],
-    [
-      "autofac",
-      "automate",
-      "business",
-      "could",
-      "pipes",
-      "small"
-    ],
-    [
-      "brick",
-      "china",
-      "chips",
-      "gpus",
-      "into",
-      "lutnick",
-      "require",
-      "smuggled",
-      "tech",
-      "will"
-    ],
-    [
-      "apps",
-      "claude",
-      "dictate",
-      "other",
-      "text",
-      "websites"
-    ],
-    [
-      "astra",
-      "going",
-      "into",
-      "machine",
-      "people",
-      "surveillance",
-      "turning",
-      "viral"
-    ],
     [
       "amid",
       "april",
@@ -7323,6 +7261,62 @@
       "melhor",
       "pessoal",
       "qual"
+    ],
+    [
+      "apps",
+      "astrology",
+      "boost",
+      "dating",
+      "have",
+      "india",
+      "overtaken"
+    ],
+    [
+      "memorise",
+      "need",
+      "still"
+    ],
+    [
+      "architecture",
+      "mistral",
+      "notes"
+    ],
+    [
+      "chat",
+      "everyone",
+      "feed",
+      "gemini",
+      "live",
+      "titles"
+    ],
+    [
+      "after",
+      "agents",
+      "create",
+      "daughter",
+      "down",
+      "experimental",
+      "model",
+      "openai",
+      "organize",
+      "shuts",
+      "wedding"
+    ],
+    [
+      "aprova",
+      "chips",
+      "exportacao",
+      "projeto",
+      "restringe",
+      "senado"
+    ],
+    [
+      "agua",
+      "aplicar",
+      "apple",
+      "editadas",
+      "fotos",
+      "marca"
     ]
   ]
 }
