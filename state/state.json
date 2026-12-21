@@ -1063,7 +1063,6 @@
       "https://techcrunch.com/?p=3201732"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1020410",
       "https://www.theverge.com/?p=1018676",
       "https://www.theverge.com/?p=1020596",
       "https://www.theverge.com/?p=1020769",
@@ -1362,7 +1361,8 @@
       "https://www.theverge.com/?p=1059462",
       "https://www.theverge.com/?p=1059453",
       "https://www.theverge.com/?p=1059120",
-      "https://www.theverge.com/?p=1059950"
+      "https://www.theverge.com/?p=1059950",
+      "https://www.theverge.com/?p=1060034"
     ],
     "the_decoder": [
       "https://the-decoder.com/?p=42793",
@@ -2535,9 +2535,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49775499",
-      "https://news.ycombinator.com/item?id=49776699",
-      "https://news.ycombinator.com/item?id=49776729",
       "https://news.ycombinator.com/item?id=49788838",
       "https://news.ycombinator.com/item?id=49801324",
       "https://news.ycombinator.com/item?id=49803892",
@@ -2834,12 +2831,14 @@
       "https://news.ycombinator.com/item?id=50976255",
       "https://news.ycombinator.com/item?id=50945257",
       "https://news.ycombinator.com/item?id=50952276",
-      "https://news.ycombinator.com/item?id=50980867"
+      "https://news.ycombinator.com/item?id=50980867",
+      "https://news.ycombinator.com/item?id=50983207",
+      "https://news.ycombinator.com/item?id=50983734",
+      "https://news.ycombinator.com/item?id=50984048"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108548391",
       "108548645",
       "108548701",
       "108548766",
@@ -3138,7 +3137,8 @@
       "108574110",
       "108575213",
       "108575217",
-      "108575247"
+      "108575247",
+      "108575257"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -4571,8 +4571,6 @@
       "https://canaltech.com.br/inteligencia-artificial/claude-duet-vs-chatgpt-dots-qual-agente-pessoal-ia-e-melhor/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/11/alerta-sobre-conversas-de-adolescente-com-ia-vai-para-ex-funcionaria.ghtm",
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/11/alterar-seis-neuronios-de-ia-pode-abrir-porta-para-ataque.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/11/alexa-com-ia-generativa-chega-aos-navegadores-de-internet-no-brasil.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/11/mais-de-35-mil-apps-criados-com-grok-ficam-abertos-ha-senhas-expostas.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/11/amazon-lanca-drone-e-robo-de-seguranca-da-ring-controlados-por-ia.ghtm",
@@ -4870,7 +4868,9 @@
       "https://www.uol.com.br/flash/?c=6b257492415fd39d4a72904b",
       "https://www.uol.com.br/tilt/colunas/iagora/2026/12/20/metade-das-pequenas-empresas-diz-que-trocou-gente-por-ia-veja-6-pesquisas.htm",
       "https://www.uol.com.br/tilt/ultimas-noticias/deutschewelle/2026/12/20/superpoderes-de-novo-modelo-da-openai-geram-alvoroco-na-internet.htm",
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/20/openai-resolve-problema-matematico-de-us-1-milhao-com-ia.ghtm"
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/20/openai-resolve-problema-matematico-de-us-1-milhao-com-ia.ghtm",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/21/ia-feita-no-brasil-ja-ajuda-a-prender-de-assassinos-a-ladroes-de-celular.ghtm",
+      "https://tilt.uol.com.br/colunas/iagora/2026/12/21/descoberta-do-ano-como-a-ia-aprendeu-e-revolucionou-a-matematica.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5516,66 +5516,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "amid",
-      "april",
-      "chain",
-      "donut",
-      "issues",
-      "march",
-      "openai",
-      "reportedly",
-      "shaped",
-      "slips",
-      "speaker",
-      "supply"
-    ],
-    [
-      "about",
-      "answers",
-      "finance",
-      "google",
-      "iphone",
-      "lands",
-      "portfolio",
-      "your"
-    ],
-    [
-      "agents",
-      "anthropic",
-      "industry",
-      "robotics",
-      "standard",
-      "want"
-    ],
-    [
-      "anthropic",
-      "biology",
-      "generated",
-      "hundreds",
-      "hypotheses",
-      "publishes"
-    ],
-    [
-      "continue",
-      "cyberattacks",
-      "government",
-      "powered",
-      "private",
-      "sector",
-      "suspected"
-    ],
-    [
-      "almost",
-      "claude",
-      "desktop",
-      "dictate",
-      "feature",
-      "into",
-      "lets",
-      "quick",
-      "write"
-    ],
     [
       "2027",
       "announces",
@@ -7317,6 +7257,54 @@
       "editadas",
       "fotos",
       "marca"
+    ],
+    [
+      "daughter",
+      "experimental",
+      "model",
+      "openai",
+      "poetry",
+      "trained",
+      "unexpectedly",
+      "wrote"
+    ],
+    [
+      "anthropic",
+      "goodbye"
+    ],
+    [
+      "anthropic",
+      "backlash",
+      "broken",
+      "developer",
+      "github",
+      "officially",
+      "record"
+    ],
+    [
+      "action",
+      "could",
+      "customer",
+      "face",
+      "further",
+      "megaspeed",
+      "nvidia",
+      "singapore"
+    ],
+    [
+      "ajuda",
+      "assassinos",
+      "brasil",
+      "celular",
+      "feita",
+      "ladroes",
+      "prender"
+    ],
+    [
+      "aprendeu",
+      "descoberta",
+      "matematica",
+      "revolucionou"
     ]
   ]
 }
