@@ -1,7 +1,6 @@
 {
   "labs": {
     "openai_news": [
-      "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
       "https://openai.com/index/jalapeno-first-results",
       "https://openai.com/index/the-full-stack-behind-abundant-intelligence",
       "https://openai.com/index/introducing-admin-plugin",
@@ -300,7 +299,8 @@
       "https://openai.com/index/next-generation-game-development",
       "https://openai.com/index/gpt-ada-physics",
       "https://openai.com/index/voyager",
-      "https://openai.com/index/introducing-gpt-6-2-cyber"
+      "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
     ],
     "anthropic_news": [
       "https://www.anthropic.com/news/donation-public-first-action",
@@ -1065,7 +1065,6 @@
       "https://techcrunch.com/?p=3201977"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1021143",
       "https://www.theverge.com/?p=1021339",
       "https://www.theverge.com/?p=1021405",
       "https://www.theverge.com/?p=1021644",
@@ -1364,7 +1363,8 @@
       "https://www.theverge.com/?p=1056947",
       "https://www.theverge.com/?p=1060096",
       "https://www.theverge.com/?p=1059554",
-      "https://www.theverge.com/?p=1060317"
+      "https://www.theverge.com/?p=1060317",
+      "https://www.theverge.com/?p=1060680"
     ],
     "the_decoder": [
       "https://the-decoder.com/?p=42841",
@@ -2542,9 +2542,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49814947",
-      "https://news.ycombinator.com/item?id=49820134",
-      "https://news.ycombinator.com/item?id=49817615",
       "https://news.ycombinator.com/item?id=49823582",
       "https://news.ycombinator.com/item?id=49827794",
       "https://news.ycombinator.com/item?id=49845977",
@@ -2841,12 +2838,14 @@
       "https://news.ycombinator.com/item?id=50990663",
       "https://news.ycombinator.com/item?id=50995718",
       "https://news.ycombinator.com/item?id=50996047",
-      "https://news.ycombinator.com/item?id=50999227"
+      "https://news.ycombinator.com/item?id=50999227",
+      "https://news.ycombinator.com/item?id=50999634",
+      "https://news.ycombinator.com/item?id=51000756",
+      "https://news.ycombinator.com/item?id=51000839"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108549274",
       "108548785",
       "108549607",
       "108549554",
@@ -3145,7 +3144,8 @@
       "108575545",
       "108575558",
       "108575520",
-      "108575673"
+      "108575673",
+      "108575571"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3673,7 +3673,6 @@
       "https://mittechreview.com.br/?p=295791"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1382558",
       "https://olhardigital.com.br/?p=1383873",
       "https://olhardigital.com.br/?p=1383893",
       "https://olhardigital.com.br/?p=1384024",
@@ -3972,7 +3971,8 @@
       "https://olhardigital.com.br/?p=1400171",
       "https://olhardigital.com.br/?p=1400176",
       "https://olhardigital.com.br/?p=1400198",
-      "https://olhardigital.com.br/?p=1400200"
+      "https://olhardigital.com.br/?p=1400200",
+      "https://olhardigital.com.br/?p=1398817"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=920432",
@@ -5531,70 +5531,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "agent",
-      "human",
-      "loop",
-      "measuring",
-      "mediated",
-      "oversight",
-      "research",
-      "staying"
-    ],
-    [
-      "acceleration",
-      "anthropic",
-      "betting",
-      "development",
-      "pace",
-      "street",
-      "wall",
-      "wants"
-    ],
-    [
-      "chatgpt",
-      "hear",
-      "lets",
-      "live",
-      "same",
-      "speak",
-      "time"
-    ],
-    [
-      "2027",
-      "citing",
-      "deadline",
-      "encryption",
-      "microsoft",
-      "moves",
-      "quantum",
-      "risks",
-      "safe"
-    ],
-    [
-      "comms",
-      "dolphins",
-      "drone",
-      "hide",
-      "hunting",
-      "like",
-      "military",
-      "subs",
-      "swarm",
-      "talks",
-      "while"
-    ],
-    [
-      "benchmarks",
-      "damned",
-      "lies"
-    ],
-    [
-      "duplex",
-      "full",
-      "live",
-      "video"
-    ],
     [
       "anthropic",
       "language",
@@ -7304,6 +7240,61 @@
       "marco",
       "sera",
       "votado"
+    ],
+    [
+      "answer",
+      "fewer",
+      "gets",
+      "hebbia",
+      "right",
+      "steps"
+    ],
+    [
+      "chip",
+      "congress",
+      "crack",
+      "down",
+      "exports",
+      "nvidia",
+      "propels",
+      "scandal"
+    ],
+    [
+      "anthropic",
+      "claude",
+      "opus",
+      "provided",
+      "sonnet",
+      "them",
+      "will",
+      "work"
+    ],
+    [
+      "flash",
+      "kimi"
+    ],
+    [
+      "anthropic",
+      "causing",
+      "deepseek",
+      "government",
+      "influence",
+      "prices",
+      "regulations"
+    ],
+    [
+      "catchup",
+      "looks",
+      "pigment",
+      "play",
+      "purchase"
+    ],
+    [
+      "2026",
+      "avancos",
+      "entre",
+      "mudou",
+      "tropecos"
     ]
   ]
 }
