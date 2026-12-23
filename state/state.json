@@ -2195,7 +2195,6 @@
       "https://www.technologyreview.com/?p=1151371"
     ],
     "wired_ai": [
-      "6aa2ae4185a64f1534d84791",
       "6a9585f1b479cd2d026f6fc0",
       "6aa2cc3ca59cde6c55448869",
       "6aa7ba5ebd1baa3b3b2e94a7",
@@ -2494,7 +2493,8 @@
       "6b1b09b9c334233a99274b40",
       "6b29684d38c23f333067acca",
       "6b1af789c334233a99274305",
-      "6b256733d011319caec61ee3"
+      "6b256733d011319caec61ee3",
+      "6b23b674937e836bbabb557b"
     ],
     "platformer": [
       "6a43ccef91f68700015b8c17",
@@ -2546,8 +2546,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49881850",
-      "https://news.ycombinator.com/item?id=49883471",
       "https://news.ycombinator.com/item?id=49890226",
       "https://news.ycombinator.com/item?id=49896050",
       "https://news.ycombinator.com/item?id=49896586",
@@ -2845,13 +2843,13 @@
       "https://news.ycombinator.com/item?id=51008586",
       "https://news.ycombinator.com/item?id=51009951",
       "https://news.ycombinator.com/item?id=51010756",
-      "https://news.ycombinator.com/item?id=51012951"
+      "https://news.ycombinator.com/item?id=51012951",
+      "https://news.ycombinator.com/item?id=51012173",
+      "https://news.ycombinator.com/item?id=51016411"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108549799",
-      "108549801",
       "108549815",
       "108549510",
       "108549561",
@@ -3149,7 +3147,9 @@
       "108575934",
       "108575668",
       "108576503",
-      "108576532"
+      "108576532",
+      "108576543",
+      "108575340"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3677,7 +3677,6 @@
       "https://mittechreview.com.br/?p=295791"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1383684",
       "https://olhardigital.com.br/?p=1384152",
       "https://olhardigital.com.br/?p=1384167",
       "https://olhardigital.com.br/?p=1383976",
@@ -3976,7 +3975,8 @@
       "https://olhardigital.com.br/?p=1400330",
       "https://olhardigital.com.br/?p=1400378",
       "https://olhardigital.com.br/?p=1400414",
-      "https://olhardigital.com.br/?p=1400440"
+      "https://olhardigital.com.br/?p=1400440",
+      "https://olhardigital.com.br/?p=1400424"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=921376",
@@ -5537,66 +5537,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "autoral",
-      "biometria",
-      "camara",
-      "corre",
-      "direito",
-      "novas",
-      "regras",
-      "votar"
-    ],
-    [
-      "adota",
-      "camara",
-      "corre",
-      "lema",
-      "silicio",
-      "vale",
-      "votar"
-    ],
-    [
-      "artigo",
-      "attention",
-      "need",
-      "obscuro",
-      "pariu"
-    ],
-    [
-      "another",
-      "claims",
-      "have",
-      "mathematics",
-      "millennium",
-      "openai",
-      "prestigious",
-      "prize",
-      "problem",
-      "solved"
-    ],
-    [
-      "agents",
-      "analysis",
-      "bugs",
-      "complex",
-      "detecting",
-      "logic",
-      "outperform",
-      "simple",
-      "software",
-      "tools"
-    ],
-    [
-      "begins",
-      "china",
-      "cooperation",
-      "officially",
-      "operations",
-      "organization",
-      "shanghai",
-      "world"
-    ],
     [
       "another",
       "claims",
@@ -7312,6 +7252,63 @@
       "seus",
       "sites",
       "volta"
+    ],
+    [
+      "crypto",
+      "hawk",
+      "meet",
+      "place",
+      "putin",
+      "russia",
+      "target",
+      "wants"
+    ],
+    [
+      "back",
+      "frontier",
+      "gemini",
+      "google"
+    ],
+    [
+      "cloudflare",
+      "data",
+      "llms",
+      "page",
+      "responsible",
+      "saying",
+      "stops",
+      "they",
+      "train",
+      "your"
+    ],
+    [
+      "experts",
+      "humanizing",
+      "openai",
+      "report",
+      "risks",
+      "shows",
+      "wedding"
+    ],
+    [
+      "2026",
+      "billion",
+      "chipmaker",
+      "companies",
+      "deepens",
+      "investment",
+      "nvidia",
+      "reliance",
+      "spree"
+    ],
+    [
+      "artificial",
+      "ataques",
+      "fala",
+      "feitos",
+      "hackers",
+      "inteligencia",
+      "proteger"
     ]
   ]
 }
