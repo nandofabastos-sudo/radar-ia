@@ -1067,7 +1067,6 @@
       "https://techcrunch.com/?p=3202787"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?post_type=vm_custom_story&p=1016650",
       "https://www.theverge.com/?p=1021476",
       "https://www.theverge.com/?p=1021322",
       "https://www.theverge.com/?p=1022193",
@@ -1366,7 +1365,8 @@
       "https://www.theverge.com/?p=1060680",
       "https://www.theverge.com/?p=1060822",
       "https://www.theverge.com/?p=1060907",
-      "https://www.theverge.com/?p=1061344"
+      "https://www.theverge.com/?p=1061344",
+      "https://www.theverge.com/?p=1061790"
     ],
     "the_decoder": [
       "https://the-decoder.com/?p=42896",
@@ -2546,7 +2546,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49872723",
       "https://news.ycombinator.com/item?id=49881850",
       "https://news.ycombinator.com/item?id=49883471",
       "https://news.ycombinator.com/item?id=49890226",
@@ -2845,13 +2844,12 @@
       "https://news.ycombinator.com/item?id=51004044",
       "https://news.ycombinator.com/item?id=51008586",
       "https://news.ycombinator.com/item?id=51009951",
-      "https://news.ycombinator.com/item?id=51010756"
+      "https://news.ycombinator.com/item?id=51010756",
+      "https://news.ycombinator.com/item?id=51012951"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108549554",
-      "108549771",
       "108549799",
       "108549801",
       "108549815",
@@ -3149,7 +3147,9 @@
       "108575673",
       "108575571",
       "108575934",
-      "108575668"
+      "108575668",
+      "108576503",
+      "108576532"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3677,7 +3677,6 @@
       "https://mittechreview.com.br/?p=295791"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1384005",
       "https://olhardigital.com.br/?p=1383684",
       "https://olhardigital.com.br/?p=1384152",
       "https://olhardigital.com.br/?p=1384167",
@@ -3976,10 +3975,10 @@
       "https://olhardigital.com.br/?p=1398817",
       "https://olhardigital.com.br/?p=1400330",
       "https://olhardigital.com.br/?p=1400378",
-      "https://olhardigital.com.br/?p=1400414"
+      "https://olhardigital.com.br/?p=1400414",
+      "https://olhardigital.com.br/?p=1400440"
     ],
     "tecnoblog": [
-      "https://tecnoblog.net/?post_type=noticias&p=921363",
       "https://tecnoblog.net/?post_type=noticias&p=921376",
       "https://tecnoblog.net/?post_type=noticias&p=921537",
       "https://tecnoblog.net/?post_type=noticias&p=921671",
@@ -4278,7 +4277,8 @@
       "https://tecnoblog.net/?post_type=noticias&p=964270",
       "https://tecnoblog.net/?post_type=noticias&p=964281",
       "https://tecnoblog.net/?post_type=noticias&p=964352",
-      "https://tecnoblog.net/?post_type=noticias&p=964325"
+      "https://tecnoblog.net/?post_type=noticias&p=964325",
+      "https://tecnoblog.net/?post_type=noticias&p=964669"
     ],
     "canaltech": [
       "https://canaltech.com.br/mercado/uber-aposta-tudo-em-ia-e-forca-todos-os-seus-30-mil-funcionarios-a-usarem-chatgpt-work/",
@@ -5537,53 +5537,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "alem",
-      "argo",
-      "brasil",
-      "familia",
-      "muito",
-      "saiba"
-    ],
-    [
-      "anthropic",
-      "competitors",
-      "kneecap",
-      "research",
-      "restricting",
-      "safety"
-    ],
-    [
-      "confused",
-      "controllers",
-      "frustrated",
-      "leaving",
-      "rollout",
-      "traffic",
-      "whistleblower"
-    ],
-    [
-      "claude",
-      "rates"
-    ],
-    [
-      "1214",
-      "cheapest",
-      "deepseek",
-      "fastest",
-      "flash",
-      "token",
-      "uncensored"
-    ],
-    [
-      "empresas",
-      "gente",
-      "metade",
-      "pequenas",
-      "pesquisas",
-      "trocou",
-      "veja"
-    ],
     [
       "autoral",
       "biometria",
@@ -7299,6 +7252,66 @@
       "independente",
       "mentiram",
       "trapacearam"
+    ],
+    [
+      "authors",
+      "expert",
+      "feature",
+      "grammarly",
+      "lawsuit",
+      "over",
+      "review",
+      "settles"
+    ],
+    [
+      "introduces",
+      "openrouter",
+      "verified"
+    ],
+    [
+      "bill",
+      "chip",
+      "control",
+      "export",
+      "leaves",
+      "open",
+      "sign",
+      "trump",
+      "whether"
+    ],
+    [
+      "after",
+      "anthropic",
+      "appears",
+      "bitcoin",
+      "jitters",
+      "quantum",
+      "rallies",
+      "research",
+      "temper"
+    ],
+    [
+      "assumir",
+      "caso",
+      "comando",
+      "cria",
+      "emergencia",
+      "equipe",
+      "huang",
+      "jensen",
+      "nvidia"
+    ],
+    [
+      "admite",
+      "atras",
+      "audiencia",
+      "derrubam",
+      "finalmente",
+      "google",
+      "resumos",
+      "seus",
+      "sites",
+      "volta"
     ]
   ]
 }
