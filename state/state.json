@@ -1,7 +1,6 @@
 {
   "labs": {
     "openai_news": [
-      "https://openai.com/index/learning-never-stops",
       "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
       "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
       "https://openai.com/index/expanding-our-presence-in-brazil",
@@ -300,7 +299,8 @@
       "https://openai.com/index/opening-an-openai-office-in-canada",
       "https://openai.com/index/openai-safety-cases-update",
       "https://openai.com/index/chatgpt-financial-services-updates",
-      "https://openai.com/index/animating-worlds"
+      "https://openai.com/index/animating-worlds",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1"
     ],
     "anthropic_news": [
       "https://www.anthropic.com/news/donation-public-first-action",
@@ -765,7 +765,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3188899",
       "https://techcrunch.com/?p=3188900",
       "https://techcrunch.com/?p=3188907",
       "https://techcrunch.com/?p=3188489",
@@ -1064,7 +1063,8 @@
       "https://techcrunch.com/?p=3202787",
       "https://techcrunch.com/?p=3203042",
       "https://techcrunch.com/?p=3203045",
-      "https://techcrunch.com/?p=3203388"
+      "https://techcrunch.com/?p=3203388",
+      "https://techcrunch.com/?p=3203112"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1021080",
@@ -2550,8 +2550,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49929489",
-      "https://news.ycombinator.com/item?id=49925974",
       "https://news.ycombinator.com/item?id=49927747",
       "https://news.ycombinator.com/item?id=49929391",
       "https://news.ycombinator.com/item?id=49936575",
@@ -2849,13 +2847,13 @@
       "https://news.ycombinator.com/item?id=51020354",
       "https://news.ycombinator.com/item?id=50999769",
       "https://news.ycombinator.com/item?id=51026332",
-      "https://news.ycombinator.com/item?id=51027707"
+      "https://news.ycombinator.com/item?id=51027707",
+      "https://news.ycombinator.com/item?id=51030851",
+      "https://news.ycombinator.com/item?id=51032133"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108549502",
-      "108550469",
       "108550446",
       "108550609",
       "108550737",
@@ -3153,7 +3151,9 @@
       "108576411",
       "108576915",
       "108577012",
-      "108575960"
+      "108575960",
+      "108559930",
+      "108572830"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -5544,48 +5544,6 @@
   },
   "_titulos_recentes": [
     [
-      "eventually",
-      "huawei",
-      "just",
-      "machine",
-      "might",
-      "nvidia",
-      "taking",
-      "wacky",
-      "work"
-    ],
-    [
-      "2026",
-      "fire",
-      "year"
-    ],
-    [
-      "around",
-      "centers",
-      "data",
-      "hate",
-      "people",
-      "time"
-    ],
-    [
-      "drift",
-      "during",
-      "goal",
-      "internal",
-      "model",
-      "unexpected"
-    ],
-    [
-      "openai",
-      "voyager"
-    ],
-    [
-      "anthropic",
-      "bring",
-      "hope",
-      "luck"
-    ],
-    [
       "against",
       "businesses",
       "could",
@@ -7288,6 +7246,53 @@
       "abraca",
       "conectividade",
       "inteligencia"
+    ],
+    [
+      "another",
+      "machine",
+      "sonnet"
+    ],
+    [
+      "acquire",
+      "alto",
+      "networks",
+      "palo",
+      "security",
+      "tackle",
+      "terra",
+      "threats"
+    ],
+    [
+      "benchmarks",
+      "measured",
+      "neon",
+      "opus",
+      "tell",
+      "what"
+    ],
+    [
+      "another",
+      "machine",
+      "sonnet"
+    ],
+    [
+      "2026",
+      "boom",
+      "korea",
+      "kospi",
+      "reshaped",
+      "south",
+      "technology"
+    ],
+    [
+      "2027",
+      "accelerating",
+      "cyberattacks",
+      "damage",
+      "even",
+      "experts",
+      "more",
+      "warn"
     ]
   ]
 }
