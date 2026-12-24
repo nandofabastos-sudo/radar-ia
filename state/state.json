@@ -765,7 +765,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3188528",
       "https://techcrunch.com/?p=3188899",
       "https://techcrunch.com/?p=3188900",
       "https://techcrunch.com/?p=3188907",
@@ -1064,7 +1063,8 @@
       "https://techcrunch.com/?p=3202768",
       "https://techcrunch.com/?p=3202787",
       "https://techcrunch.com/?p=3203042",
-      "https://techcrunch.com/?p=3203045"
+      "https://techcrunch.com/?p=3203045",
+      "https://techcrunch.com/?p=3203388"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1021080",
@@ -2550,9 +2550,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49896604",
-      "https://news.ycombinator.com/item?id=49913571",
-      "https://news.ycombinator.com/item?id=49927760",
       "https://news.ycombinator.com/item?id=49929489",
       "https://news.ycombinator.com/item?id=49925974",
       "https://news.ycombinator.com/item?id=49927747",
@@ -2849,13 +2846,14 @@
       "https://news.ycombinator.com/item?id=51016411",
       "https://news.ycombinator.com/item?id=51019176",
       "https://news.ycombinator.com/item?id=51019938",
-      "https://news.ycombinator.com/item?id=51020354"
+      "https://news.ycombinator.com/item?id=51020354",
+      "https://news.ycombinator.com/item?id=50999769",
+      "https://news.ycombinator.com/item?id=51026332",
+      "https://news.ycombinator.com/item?id=51027707"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108550136",
-      "108549396",
       "108549502",
       "108550469",
       "108550446",
@@ -3153,7 +3151,9 @@
       "108576670",
       "108576362",
       "108576411",
-      "108576915"
+      "108576915",
+      "108577012",
+      "108575960"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3683,7 +3683,6 @@
       "https://mittechreview.com.br/?p=297537"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1384215",
       "https://olhardigital.com.br/?p=1384219",
       "https://olhardigital.com.br/?p=1384222",
       "https://olhardigital.com.br/?p=1384232",
@@ -3982,10 +3981,10 @@
       "https://olhardigital.com.br/?p=1400424",
       "https://olhardigital.com.br/?p=1400573",
       "https://olhardigital.com.br/?p=1400584",
-      "https://olhardigital.com.br/?p=1400610"
+      "https://olhardigital.com.br/?p=1400610",
+      "https://olhardigital.com.br/?p=1400651"
     ],
     "tecnoblog": [
-      "https://tecnoblog.net/?post_type=noticias&p=921671",
       "https://tecnoblog.net/?post_type=noticias&p=921694",
       "https://tecnoblog.net/?post_type=noticias&p=921753",
       "https://tecnoblog.net/?post_type=noticias&p=921692",
@@ -4284,11 +4283,10 @@
       "https://tecnoblog.net/?post_type=noticias&p=964325",
       "https://tecnoblog.net/?post_type=noticias&p=964669",
       "https://tecnoblog.net/?post_type=noticias&p=964865",
-      "https://tecnoblog.net/?post_type=noticias&p=965002"
+      "https://tecnoblog.net/?post_type=noticias&p=965002",
+      "https://tecnoblog.net/?post_type=achados&p=965221"
     ],
     "canaltech": [
-      "https://canaltech.com.br/inteligencia-artificial/gemini-agora-permite-publicar-miniaplicativos-direto-no-google-sites/",
-      "https://canaltech.com.br/hardware/o-que-sao-os-tops-dos-chips-de-ia/",
       "https://canaltech.com.br/inteligencia-artificial/como-compartilhar-perfil-chatgpt/",
       "https://canaltech.com.br/seguranca/como-se-proteger-de-golpes-feitos-com-ia/",
       "https://canaltech.com.br/inteligencia-artificial/o-que-acontece-quando-envio-uma-foto-minha-para-uma-ia/",
@@ -4586,7 +4584,9 @@
       "https://canaltech.com.br/internet-e-redes-sociais/google-admite-que-ia-reduz-acessos-a-sites-e-depois-apaga-post/",
       "https://canaltech.com.br/inteligencia-artificial/o-que-e-o-google-antigravity-saiba-o-que-a-plataforma-de-agentes-de-ia-consegue-fazer/",
       "https://canaltech.com.br/carros/nao-sabe-qual-carro-comprar-ia-gratuita-ajuda-na-escolha/",
-      "https://canaltech.com.br/inteligencia-artificial/claude-vai-lembrar-informacoes-de-login-entenda-possiveis-riscos/"
+      "https://canaltech.com.br/inteligencia-artificial/claude-vai-lembrar-informacoes-de-login-entenda-possiveis-riscos/",
+      "https://canaltech.com.br/software/microsoft-quer-que-voce-compartilhe-senhas-e-historico-do-edge-com-o-copilot/",
+      "https://canaltech.com.br/inteligencia-artificial/da-conectividade-a-inteligencia-wi-fi-abraca-a-ia/"
     ],
     "tilt_uol": [
       "https://www.uol.com.br/tilt/noticias/afp/2026/11/12/industria-da-ia-reavalia-futuro-sem-jensen-huang-a-frente-da-nvidia.htm",
@@ -5543,114 +5543,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "look",
-      "ourselves",
-      "when"
-    ],
-    [
-      "access",
-      "agent",
-      "amazon",
-      "first",
-      "given",
-      "instinct",
-      "listings"
-    ],
-    [
-      "about",
-      "answers",
-      "bill",
-      "elon",
-      "gates",
-      "musk",
-      "nilay",
-      "patel",
-      "questions",
-      "your"
-    ],
-    [
-      "admits",
-      "answers",
-      "breaking",
-      "contract",
-      "deleted",
-      "google",
-      "post",
-      "search",
-      "year"
-    ],
-    [
-      "after",
-      "agents",
-      "chip",
-      "ditched",
-      "down",
-      "group",
-      "internal",
-      "model",
-      "openai",
-      "optimization",
-      "research",
-      "shut",
-      "virtual",
-      "wedding"
-    ],
-    [
-      "development",
-      "experimental",
-      "game",
-      "model",
-      "openai",
-      "speed",
-      "unveils",
-      "video"
-    ],
-    [
-      "model",
-      "openai",
-      "partners",
-      "research",
-      "restricting",
-      "select",
-      "voyager"
-    ],
-    [
-      "data",
-      "developers",
-      "disclose",
-      "models",
-      "requires",
-      "their",
-      "they",
-      "train",
-      "what",
-      "york"
-    ],
-    [
-      "blocking",
-      "chatbot",
-      "companies",
-      "finds",
-      "health",
-      "independent",
-      "mental",
-      "risks",
-      "study",
-      "tests"
-    ],
-    [
-      "after",
-      "against",
-      "americans",
-      "answer",
-      "centers",
-      "comes",
-      "data",
-      "next",
-      "voted",
-      "what"
-    ],
     [
       "eventually",
       "huawei",
@@ -7307,6 +7199,95 @@
       "manipulacao",
       "radar",
       "vicio"
+    ],
+    [
+      "agency",
+      "altman",
+      "attention",
+      "federal",
+      "government",
+      "proposes",
+      "requires",
+      "safety"
+    ],
+    [
+      "entering",
+      "singularity",
+      "software"
+    ],
+    [
+      "labs",
+      "models",
+      "sentiment",
+      "show",
+      "their",
+      "tracking"
+    ],
+    [
+      "daybreak",
+      "even",
+      "models",
+      "nerfing",
+      "openai",
+      "tell",
+      "their"
+    ],
+    [
+      "bill",
+      "china",
+      "chip",
+      "export",
+      "extend",
+      "months",
+      "trade",
+      "truce",
+      "trump",
+      "weighs"
+    ],
+    [
+      "biggest",
+      "children",
+      "curb",
+      "digital",
+      "india",
+      "inside",
+      "markets",
+      "media",
+      "moves",
+      "newsletter",
+      "social",
+      "world"
+    ],
+    [
+      "agencia",
+      "altman",
+      "artificial",
+      "inteligencia",
+      "quer",
+      "regular"
+    ],
+    [
+      "beneficio",
+      "custo",
+      "melhor",
+      "meli",
+      "preco",
+      "soundbar"
+    ],
+    [
+      "compartilhe",
+      "copilot",
+      "edge",
+      "historico",
+      "microsoft",
+      "quer",
+      "senhas",
+      "voce"
+    ],
+    [
+      "abraca",
+      "conectividade",
+      "inteligencia"
     ]
   ]
 }
