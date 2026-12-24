@@ -765,7 +765,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3188907",
       "https://techcrunch.com/?p=3188489",
       "https://techcrunch.com/?p=3188985",
       "https://techcrunch.com/?p=3188848",
@@ -1064,10 +1063,10 @@
       "https://techcrunch.com/?p=3203045",
       "https://techcrunch.com/?p=3203388",
       "https://techcrunch.com/?p=3203112",
-      "https://techcrunch.com/?p=3203144"
+      "https://techcrunch.com/?p=3203144",
+      "https://techcrunch.com/?p=3203041"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1023188",
       "https://www.theverge.com/?p=1023440",
       "https://www.theverge.com/?p=1023528",
       "https://www.theverge.com/?p=1023763",
@@ -1366,7 +1365,8 @@
       "https://www.theverge.com/?p=1062107",
       "https://www.theverge.com/?p=1062640",
       "https://www.theverge.com/?p=1058124",
-      "https://www.theverge.com/?p=1062683"
+      "https://www.theverge.com/?p=1062683",
+      "https://www.theverge.com/?p=1062692"
     ],
     "the_decoder": [
       "https://the-decoder.com/?p=42964",
@@ -2551,7 +2551,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49929391",
       "https://news.ycombinator.com/item?id=49936575",
       "https://news.ycombinator.com/item?id=49944227",
       "https://news.ycombinator.com/item?id=49946228",
@@ -2850,12 +2849,12 @@
       "https://news.ycombinator.com/item?id=51027707",
       "https://news.ycombinator.com/item?id=51030851",
       "https://news.ycombinator.com/item?id=51032133",
-      "https://news.ycombinator.com/item?id=51036170"
+      "https://news.ycombinator.com/item?id=51036170",
+      "https://news.ycombinator.com/item?id=51027595"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108550446",
       "108550609",
       "108550737",
       "108550439",
@@ -3154,7 +3153,8 @@
       "108577012",
       "108575960",
       "108559930",
-      "108572830"
+      "108572830",
+      "108577023"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3684,9 +3684,6 @@
       "https://mittechreview.com.br/?p=297537"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1384219",
-      "https://olhardigital.com.br/?p=1384222",
-      "https://olhardigital.com.br/?p=1384232",
       "https://olhardigital.com.br/?p=1384295",
       "https://olhardigital.com.br/?p=1384307",
       "https://olhardigital.com.br/?p=1384408",
@@ -3983,7 +3980,10 @@
       "https://olhardigital.com.br/?p=1400573",
       "https://olhardigital.com.br/?p=1400584",
       "https://olhardigital.com.br/?p=1400610",
-      "https://olhardigital.com.br/?p=1400651"
+      "https://olhardigital.com.br/?p=1400651",
+      "https://olhardigital.com.br/?p=1400773",
+      "https://olhardigital.com.br/?p=1400779",
+      "https://olhardigital.com.br/?p=1400816"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=921753",
@@ -4288,7 +4288,6 @@
       "https://tecnoblog.net/?post_type=noticias&p=965463"
     ],
     "canaltech": [
-      "https://canaltech.com.br/inteligencia-artificial/como-compartilhar-perfil-chatgpt/",
       "https://canaltech.com.br/seguranca/como-se-proteger-de-golpes-feitos-com-ia/",
       "https://canaltech.com.br/inteligencia-artificial/o-que-acontece-quando-envio-uma-foto-minha-para-uma-ia/",
       "https://canaltech.com.br/carros/riva-da-byd-apresenta-novos-suvs-hibridos-com-ia-e-foco-off-road/",
@@ -4587,11 +4586,10 @@
       "https://canaltech.com.br/carros/nao-sabe-qual-carro-comprar-ia-gratuita-ajuda-na-escolha/",
       "https://canaltech.com.br/inteligencia-artificial/claude-vai-lembrar-informacoes-de-login-entenda-possiveis-riscos/",
       "https://canaltech.com.br/software/microsoft-quer-que-voce-compartilhe-senhas-e-historico-do-edge-com-o-copilot/",
-      "https://canaltech.com.br/inteligencia-artificial/da-conectividade-a-inteligencia-wi-fi-abraca-a-ia/"
+      "https://canaltech.com.br/inteligencia-artificial/da-conectividade-a-inteligencia-wi-fi-abraca-a-ia/",
+      "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/flash/?c=6af376391c2b096f27b605f9",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/11/13/acesso-da-china-a-alguns-chips-da-nvidia-fica-em-duvida-com-restricoes-ganhando-forca-no-congresso-dos-eua.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/busca-do-google-recebe-ia-para-responder-a-perguntas-complexas.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/saida-de-huang-da-nvidia-ameaca-ia-de-codigo-aberto-e-mobiliza-setor.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/claude-sofre-instabilidade-e-afeta-site-api-e-autenticacao-de-usuarios.ghtm",
@@ -4889,7 +4887,9 @@
       "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/23/como-a-inteligencia-artificial-impulsionou-as-fake-news-em-2026.htm",
       "https://economia.uol.com.br/colunas/joao-piccioni/2026/12/24/a-hora-e-a-vez-dos-agentes-de-ia-minhas-tres-apostas-para-2027.htm",
       "https://www.uol.com.br/flash/?c=6b2bfa5b29697d02265bc6a6",
-      "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/china-ameaca-reagir-a-restricoes-dos-eua-a-chips-de-ia.ghtm"
+      "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/china-ameaca-reagir-a-restricoes-dos-eua-a-chips-de-ia.ghtm",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/24/ia-recua-de-conselho-medico-seguro-quando-paciente-contesta-diz-estudo.ghtm",
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/24/cingapura-apresentara-acusacoes-contra-megaspeed-empresa-de-computacao-em-nuvem-no-centro-do-escandalo-de-contrabando-de-chips-da-nvidia.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5544,84 +5544,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "adia",
-      "camara",
-      "fevereiro",
-      "projeto",
-      "regula",
-      "votacao"
-    ],
-    [
-      "acesso",
-      "agentes",
-      "internos",
-      "modelos",
-      "openai",
-      "pausar",
-      "rebeldes"
-    ],
-    [
-      "amazon",
-      "anuncios",
-      "exibir",
-      "fecha",
-      "instinct",
-      "parceria"
-    ],
-    [
-      "artificial",
-      "desafios",
-      "digitais",
-      "humana",
-      "inteligencia",
-      "riscos"
-    ],
-    [
-      "diagnostico",
-      "empresas",
-      "imposto",
-      "microsoft",
-      "permanente"
-    ],
-    [
-      "acaba",
-      "atrair",
-      "cria",
-      "essa",
-      "google",
-      "personas",
-      "sinteticas",
-      "startup"
-    ],
-    [
-      "2027",
-      "dono",
-      "financeira",
-      "gestao",
-      "orcamento",
-      "passa"
-    ],
-    [
-      "adia",
-      "camara",
-      "fevereiro",
-      "votacao"
-    ],
-    [
-      "critical",
-      "cyber",
-      "daybreak",
-      "introducing",
-      "models"
-    ],
-    [
-      "improvement",
-      "limit",
-      "piloting",
-      "self",
-      "speed"
-    ],
     [
       "anthropic",
       "enhanced",
@@ -7294,6 +7216,95 @@
       "descoberta",
       "matematica",
       "revolucionou"
+    ],
+    [
+      "feel",
+      "insane",
+      "made",
+      "tech",
+      "year"
+    ],
+    [
+      "gets",
+      "overhaul",
+      "rabbit",
+      "rebirth",
+      "software"
+    ],
+    [
+      "backers",
+      "fight",
+      "open",
+      "organizing",
+      "source",
+      "washington"
+    ],
+    [
+      "2027",
+      "airbnb",
+      "cybersecurity",
+      "early",
+      "heitzmann",
+      "investor",
+      "makes",
+      "play",
+      "rick",
+      "weaponized"
+    ],
+    [
+      "ameaca",
+      "china",
+      "chips",
+      "exportacao",
+      "restringirem",
+      "retaliar"
+    ],
+    [
+      "1968",
+      "apollo",
+      "china",
+      "foto",
+      "identifica",
+      "missao",
+      "nuclear",
+      "teste"
+    ],
+    [
+      "china",
+      "chips",
+      "exportacao",
+      "restringe",
+      "sancionar",
+      "trump"
+    ],
+    [
+      "companion",
+      "vision"
+    ],
+    [
+      "conselho",
+      "contesta",
+      "estudo",
+      "medico",
+      "paciente",
+      "quando",
+      "recua",
+      "seguro"
+    ],
+    [
+      "acusacoes",
+      "apresentara",
+      "centro",
+      "chips",
+      "cingapura",
+      "computacao",
+      "contra",
+      "contrabando",
+      "empresa",
+      "escandalo",
+      "megaspeed",
+      "nuvem",
+      "nvidia"
     ]
   ]
 }
