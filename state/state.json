@@ -1369,7 +1369,6 @@
       "https://www.theverge.com/?p=1062692"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42964",
       "https://the-decoder.com/?p=42982",
       "https://the-decoder.com/?p=42999",
       "https://the-decoder.com/?p=43003",
@@ -1668,7 +1667,8 @@
       "https://the-decoder.com/?p=44709",
       "https://the-decoder.com/?p=44720",
       "https://the-decoder.com/?p=44728",
-      "https://the-decoder.com/?p=44769"
+      "https://the-decoder.com/?p=44769",
+      "https://the-decoder.com/?p=44740"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/security/2026/07/ai-scammers-outperform-humans-when-it-comes-to-building-trust/",
@@ -3684,8 +3684,6 @@
       "https://mittechreview.com.br/?p=297537"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1384295",
-      "https://olhardigital.com.br/?p=1384307",
       "https://olhardigital.com.br/?p=1384408",
       "https://olhardigital.com.br/?p=1384413",
       "https://olhardigital.com.br/?p=1384548",
@@ -3983,7 +3981,9 @@
       "https://olhardigital.com.br/?p=1400651",
       "https://olhardigital.com.br/?p=1400773",
       "https://olhardigital.com.br/?p=1400779",
-      "https://olhardigital.com.br/?p=1400816"
+      "https://olhardigital.com.br/?p=1400816",
+      "https://olhardigital.com.br/?p=1399441",
+      "https://olhardigital.com.br/?p=1400822"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=921753",
@@ -4590,7 +4590,6 @@
       "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/busca-do-google-recebe-ia-para-responder-a-perguntas-complexas.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/saida-de-huang-da-nvidia-ameaca-ia-de-codigo-aberto-e-mobiliza-setor.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/claude-sofre-instabilidade-e-afeta-site-api-e-autenticacao-de-usuarios.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/alertas-e-praticas-da-anthropic-provocam-reacao-no-setor-de-ia.ghtm",
@@ -4889,7 +4888,8 @@
       "https://www.uol.com.br/flash/?c=6b2bfa5b29697d02265bc6a6",
       "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/china-ameaca-reagir-a-restricoes-dos-eua-a-chips-de-ia.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/24/ia-recua-de-conselho-medico-seguro-quando-paciente-contesta-diz-estudo.ghtm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/24/cingapura-apresentara-acusacoes-contra-megaspeed-empresa-de-computacao-em-nuvem-no-centro-do-escandalo-de-contrabando-de-chips-da-nvidia.htm"
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/24/cingapura-apresentara-acusacoes-contra-megaspeed-empresa-de-computacao-em-nuvem-no-centro-do-escandalo-de-contrabando-de-chips-da-nvidia.htm",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/25/chatgpt-da-energia-como-ia-esta-melhorando-manutencao-da-rede-eletrica.ghtm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5544,41 +5544,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "cybersecurity",
-      "loosening",
-      "models",
-      "openai",
-      "pros",
-      "restrictions"
-    ],
-    [
-      "blasts",
-      "cashing",
-      "creating",
-      "crisis",
-      "cybersecurity",
-      "labs",
-      "microsoft",
-      "then"
-    ],
-    [
-      "anthropic",
-      "controversial",
-      "debuts",
-      "models",
-      "research",
-      "restrictions"
-    ],
-    [
-      "expert",
-      "openai",
-      "problem",
-      "research",
-      "solves",
-      "stumped",
-      "years"
-    ],
     [
       "access",
       "anthropic",
@@ -7300,6 +7265,47 @@
       "mistakes",
       "ready",
       "tech"
+    ],
+    [
+      "agents",
+      "benchmark",
+      "deepmind",
+      "even",
+      "everyday",
+      "finds",
+      "google",
+      "miss",
+      "nearly",
+      "still",
+      "tasks",
+      "third"
+    ],
+    [
+      "2026",
+      "avanco",
+      "cambalhota",
+      "maior",
+      "robos",
+      "tiktok",
+      "voce"
+    ],
+    [
+      "2026",
+      "avancam",
+      "chips",
+      "mira",
+      "resumo",
+      "robos",
+      "trump"
+    ],
+    [
+      "chatgpt",
+      "eletrica",
+      "energia",
+      "esta",
+      "manutencao",
+      "melhorando",
+      "rede"
     ]
   ]
 }
