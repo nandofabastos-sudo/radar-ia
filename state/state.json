@@ -765,7 +765,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3188489",
       "https://techcrunch.com/?p=3188985",
       "https://techcrunch.com/?p=3188848",
       "https://techcrunch.com/?p=3188979",
@@ -1064,7 +1063,8 @@
       "https://techcrunch.com/?p=3203388",
       "https://techcrunch.com/?p=3203112",
       "https://techcrunch.com/?p=3203144",
-      "https://techcrunch.com/?p=3203041"
+      "https://techcrunch.com/?p=3203041",
+      "https://techcrunch.com/?p=3203542"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1023440",
@@ -2855,7 +2855,6 @@
   },
   "mercado": {
     "cnbc_tech": [
-      "108550609",
       "108550737",
       "108550439",
       "108550709",
@@ -3154,7 +3153,8 @@
       "108575960",
       "108559930",
       "108572830",
-      "108577023"
+      "108577023",
+      "108577143"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -5545,27 +5545,6 @@
   },
   "_titulos_recentes": [
     [
-      "anthropic",
-      "enhanced",
-      "models",
-      "opus",
-      "releases",
-      "skills",
-      "sonnet"
-    ],
-    [
-      "blames",
-      "blog",
-      "declines",
-      "deleted",
-      "editorial",
-      "google",
-      "lapse",
-      "post",
-      "search",
-      "traffic"
-    ],
-    [
       "cybersecurity",
       "loosening",
       "models",
@@ -7305,6 +7284,22 @@
       "megaspeed",
       "nuvem",
       "nvidia"
+    ],
+    [
+      "agents",
+      "anti",
+      "capitalist",
+      "defense",
+      "openai",
+      "poet"
+    ],
+    [
+      "caught",
+      "explain",
+      "interview",
+      "mistakes",
+      "ready",
+      "tech"
     ]
   ]
 }
