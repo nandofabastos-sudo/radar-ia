@@ -1067,7 +1067,6 @@
       "https://techcrunch.com/?p=3203542"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1023440",
       "https://www.theverge.com/?p=1023528",
       "https://www.theverge.com/?p=1023763",
       "https://www.theverge.com/?p=1023820",
@@ -1366,13 +1365,10 @@
       "https://www.theverge.com/?p=1062640",
       "https://www.theverge.com/?p=1058124",
       "https://www.theverge.com/?p=1062683",
-      "https://www.theverge.com/?p=1062692"
+      "https://www.theverge.com/?p=1062692",
+      "https://www.theverge.com/?p=1057707"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42982",
-      "https://the-decoder.com/?p=42999",
-      "https://the-decoder.com/?p=43003",
-      "https://the-decoder.com/?p=43004",
       "https://the-decoder.com/?p=43006",
       "https://the-decoder.com/?p=43007",
       "https://the-decoder.com/?p=42992",
@@ -1668,7 +1664,11 @@
       "https://the-decoder.com/?p=44720",
       "https://the-decoder.com/?p=44728",
       "https://the-decoder.com/?p=44769",
-      "https://the-decoder.com/?p=44740"
+      "https://the-decoder.com/?p=44740",
+      "https://the-decoder.com/?p=44733",
+      "https://the-decoder.com/?p=44755",
+      "https://the-decoder.com/?p=44776",
+      "https://the-decoder.com/?p=44779"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/security/2026/07/ai-scammers-outperform-humans-when-it-comes-to-building-trust/",
@@ -2855,7 +2855,6 @@
   },
   "mercado": {
     "cnbc_tech": [
-      "108550737",
       "108550439",
       "108550709",
       "108550802",
@@ -3154,7 +3153,8 @@
       "108559930",
       "108572830",
       "108577023",
-      "108577143"
+      "108577143",
+      "108577286"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3684,8 +3684,6 @@
       "https://mittechreview.com.br/?p=297537"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1384408",
-      "https://olhardigital.com.br/?p=1384413",
       "https://olhardigital.com.br/?p=1384548",
       "https://olhardigital.com.br/?p=1384590",
       "https://olhardigital.com.br/?p=1384622",
@@ -3983,10 +3981,11 @@
       "https://olhardigital.com.br/?p=1400779",
       "https://olhardigital.com.br/?p=1400816",
       "https://olhardigital.com.br/?p=1399441",
-      "https://olhardigital.com.br/?p=1400822"
+      "https://olhardigital.com.br/?p=1400822",
+      "https://olhardigital.com.br/?p=1400880",
+      "https://olhardigital.com.br/?p=1400886"
     ],
     "tecnoblog": [
-      "https://tecnoblog.net/?post_type=noticias&p=921753",
       "https://tecnoblog.net/?post_type=noticias&p=921692",
       "https://tecnoblog.net/?post_type=noticias&p=922311",
       "https://tecnoblog.net/?post_type=noticias&p=922476",
@@ -4285,7 +4284,8 @@
       "https://tecnoblog.net/?post_type=noticias&p=964865",
       "https://tecnoblog.net/?post_type=noticias&p=965002",
       "https://tecnoblog.net/?post_type=achados&p=965221",
-      "https://tecnoblog.net/?post_type=noticias&p=965463"
+      "https://tecnoblog.net/?post_type=noticias&p=965463",
+      "https://tecnoblog.net/?post_type=noticias&p=965566"
     ],
     "canaltech": [
       "https://canaltech.com.br/seguranca/como-se-proteger-de-golpes-feitos-com-ia/",
@@ -4590,7 +4590,6 @@
       "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/saida-de-huang-da-nvidia-ameaca-ia-de-codigo-aberto-e-mobiliza-setor.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/claude-sofre-instabilidade-e-afeta-site-api-e-autenticacao-de-usuarios.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/alertas-e-praticas-da-anthropic-provocam-reacao-no-setor-de-ia.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/chatgpt-lanca-carteira-para-agentes-de-ia-comprarem-com-aval-do-usuario.ghtm",
@@ -4889,7 +4888,8 @@
       "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/china-ameaca-reagir-a-restricoes-dos-eua-a-chips-de-ia.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/24/ia-recua-de-conselho-medico-seguro-quando-paciente-contesta-diz-estudo.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/24/cingapura-apresentara-acusacoes-contra-megaspeed-empresa-de-computacao-em-nuvem-no-centro-do-escandalo-de-contrabando-de-chips-da-nvidia.htm",
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/25/chatgpt-da-energia-como-ia-esta-melhorando-manutencao-da-rede-eletrica.ghtm"
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/25/chatgpt-da-energia-como-ia-esta-melhorando-manutencao-da-rede-eletrica.ghtm",
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-com-ia-expos-dados-de-860-mil-viajantes.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5544,89 +5544,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "access",
-      "anthropic",
-      "deals",
-      "exclusive",
-      "figure",
-      "float",
-      "models",
-      "nine",
-      "openai",
-      "reportedly",
-      "unreleased"
-    ],
-    [
-      "anthropic",
-      "claude",
-      "computer",
-      "improved",
-      "launches",
-      "opus",
-      "reasoning",
-      "sonnet",
-      "spatial"
-    ],
-    [
-      "build",
-      "faces",
-      "farms",
-      "growth",
-      "labor",
-      "power",
-      "robots",
-      "shortage",
-      "solar"
-    ],
-    [
-      "humans",
-      "makes",
-      "outthink",
-      "special",
-      "still",
-      "what",
-      "when"
-    ],
-    [
-      "coders",
-      "paywall",
-      "sport",
-      "strava",
-      "take",
-      "vibe",
-      "year"
-    ],
-    [
-      "ahead",
-      "biologists",
-      "reckoning",
-      "sense"
-    ],
-    [
-      "against",
-      "china",
-      "chip",
-      "congress",
-      "hands",
-      "into",
-      "just",
-      "took"
-    ],
-    [
-      "opus",
-      "sonnet"
-    ],
-    [
-      "accelerate",
-      "agent",
-      "logs",
-      "open",
-      "research",
-      "source",
-      "upload",
-      "your"
-    ],
     [
       "opus",
       "tokenizer",
@@ -7306,6 +7223,86 @@
       "manutencao",
       "melhorando",
       "rede"
+    ],
+    [
+      "dark",
+      "founder",
+      "huang",
+      "jensen",
+      "myth",
+      "side"
+    ],
+    [
+      "detectors",
+      "fool",
+      "human",
+      "into",
+      "models",
+      "text",
+      "thinking",
+      "wrote"
+    ],
+    [
+      "agents",
+      "edits",
+      "file",
+      "finished",
+      "into",
+      "meeting",
+      "shows",
+      "still",
+      "struggle",
+      "study",
+      "turn",
+      "videos"
+    ],
+    [
+      "chatgpt",
+      "data",
+      "explains",
+      "finds",
+      "openai",
+      "personal",
+      "shapes",
+      "what",
+      "your"
+    ],
+    [
+      "accelerating",
+      "cyberattacks",
+      "familiar",
+      "looks",
+      "playbook"
+    ],
+    [
+      "agentes",
+      "casamento",
+      "criaram",
+      "openai",
+      "virtual"
+    ],
+    [
+      "apple",
+      "gastos",
+      "mantendo",
+      "minimos",
+      "rivais",
+      "supera",
+      "turbulento"
+    ],
+    [
+      "criador",
+      "gears",
+      "ozempic",
+      "videogames"
+    ],
+    [
+      "ataque",
+      "coreia",
+      "dados",
+      "expos",
+      "suposto",
+      "viajantes"
     ]
   ]
 }
