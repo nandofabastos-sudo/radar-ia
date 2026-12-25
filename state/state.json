@@ -1369,8 +1369,6 @@
       "https://www.theverge.com/?p=1057707"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=43006",
-      "https://the-decoder.com/?p=43007",
       "https://the-decoder.com/?p=42992",
       "https://the-decoder.com/?p=43024",
       "https://the-decoder.com/?p=43027",
@@ -1668,7 +1666,9 @@
       "https://the-decoder.com/?p=44733",
       "https://the-decoder.com/?p=44755",
       "https://the-decoder.com/?p=44776",
-      "https://the-decoder.com/?p=44779"
+      "https://the-decoder.com/?p=44779",
+      "https://the-decoder.com/?p=44789",
+      "https://the-decoder.com/?p=44795"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/security/2026/07/ai-scammers-outperform-humans-when-it-comes-to-building-trust/",
@@ -3684,7 +3684,6 @@
       "https://mittechreview.com.br/?p=297537"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1384548",
       "https://olhardigital.com.br/?p=1384590",
       "https://olhardigital.com.br/?p=1384622",
       "https://olhardigital.com.br/?p=1384625",
@@ -3983,7 +3982,8 @@
       "https://olhardigital.com.br/?p=1399441",
       "https://olhardigital.com.br/?p=1400822",
       "https://olhardigital.com.br/?p=1400880",
-      "https://olhardigital.com.br/?p=1400886"
+      "https://olhardigital.com.br/?p=1400886",
+      "https://olhardigital.com.br/?p=1400918"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=921692",
@@ -5544,34 +5544,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "opus",
-      "tokenizer",
-      "write"
-    ],
-    [
-      "announce",
-      "anthropic",
-      "debate",
-      "intensifies",
-      "models",
-      "openai",
-      "safety"
-    ],
-    [
-      "employees",
-      "here",
-      "holiday",
-      "huang",
-      "jensen",
-      "letter",
-      "nvidia",
-      "regain",
-      "tirelessly",
-      "trust",
-      "vows",
-      "work"
-    ],
     [
       "alexa",
       "amazon",
@@ -7303,6 +7275,38 @@
       "expos",
       "suposto",
       "viajantes"
+    ],
+    [
+      "agent",
+      "code",
+      "code2video",
+      "editable",
+      "into",
+      "nano",
+      "nvidia",
+      "open",
+      "scenes",
+      "source",
+      "turns"
+    ],
+    [
+      "alternative",
+      "computer",
+      "fast",
+      "flashcua",
+      "open",
+      "openai",
+      "skydive",
+      "source"
+    ],
+    [
+      "alerta",
+      "artificial",
+      "charles",
+      "humanas",
+      "inteligencia",
+      "ofusque",
+      "qualidades"
     ]
   ]
 }
