@@ -765,7 +765,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3188848",
       "https://techcrunch.com/?p=3188979",
       "https://techcrunch.com/?p=3189053",
       "https://techcrunch.com/?p=3189047",
@@ -1064,7 +1063,8 @@
       "https://techcrunch.com/?p=3203144",
       "https://techcrunch.com/?p=3203041",
       "https://techcrunch.com/?p=3203542",
-      "https://techcrunch.com/?p=3203654"
+      "https://techcrunch.com/?p=3203654",
+      "https://techcrunch.com/?p=3203703"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1023528",
@@ -1369,7 +1369,6 @@
       "https://www.theverge.com/?p=1057707"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=43058",
       "https://the-decoder.com/?p=43064",
       "https://the-decoder.com/?p=43072",
       "https://the-decoder.com/?p=43077",
@@ -1668,7 +1667,8 @@
       "https://the-decoder.com/?p=44825",
       "https://the-decoder.com/?p=44828",
       "https://the-decoder.com/?p=44765",
-      "https://the-decoder.com/?p=44832"
+      "https://the-decoder.com/?p=44832",
+      "https://the-decoder.com/?p=44846"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/security/2026/07/ai-scammers-outperform-humans-when-it-comes-to-building-trust/",
@@ -2551,8 +2551,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49946228",
-      "https://news.ycombinator.com/item?id=49957068",
       "https://news.ycombinator.com/item?id=49961057",
       "https://news.ycombinator.com/item?id=49969183",
       "https://news.ycombinator.com/item?id=49970667",
@@ -2850,7 +2848,9 @@
       "https://news.ycombinator.com/item?id=51036170",
       "https://news.ycombinator.com/item?id=51027595",
       "https://news.ycombinator.com/item?id=51050528",
-      "https://news.ycombinator.com/item?id=51053188"
+      "https://news.ycombinator.com/item?id=51053188",
+      "https://news.ycombinator.com/item?id=51062162",
+      "https://news.ycombinator.com/item?id=51062875"
     ]
   },
   "mercado": {
@@ -4288,7 +4288,6 @@
       "https://tecnoblog.net/?post_type=noticias&p=965566"
     ],
     "canaltech": [
-      "https://canaltech.com.br/inteligencia-artificial/o-que-acontece-quando-envio-uma-foto-minha-para-uma-ia/",
       "https://canaltech.com.br/carros/riva-da-byd-apresenta-novos-suvs-hibridos-com-ia-e-foco-off-road/",
       "https://canaltech.com.br/inteligencia-artificial/elvis-vs-ia-donos-dos-direitos-do-rei-do-rock-processam-dona-do-claude-entenda-motivo/",
       "https://canaltech.com.br/hardware/exploit-quebra-trava-da-nvidia-e-libera-poder-total-de-ia-em-placas-geforce-rtx/",
@@ -4587,11 +4586,10 @@
       "https://canaltech.com.br/software/microsoft-quer-que-voce-compartilhe-senhas-e-historico-do-edge-com-o-copilot/",
       "https://canaltech.com.br/inteligencia-artificial/da-conectividade-a-inteligencia-wi-fi-abraca-a-ia/",
       "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/",
-      "https://canaltech.com.br/inteligencia-artificial/como-tirar-muse-do-instagram-whatsapp/"
+      "https://canaltech.com.br/inteligencia-artificial/como-tirar-muse-do-instagram-whatsapp/",
+      "https://canaltech.com.br/inteligencia-artificial/lancamentos-mais-marcantes-ia-em-2026/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/chatgpt-lanca-carteira-para-agentes-de-ia-comprarem-com-aval-do-usuario.ghtm",
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/saida-de-jensen-huang-da-nvidia-expoe-5-riscos-para-a-industria-de-ia.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/11/13/ex-presidente-da-nvidia-recorre-a-escritorio-de-advocacia-paul-weiss-que-fez-acordo-com-trump.htm",
       "https://www.uol.com.br/tilt/ultimas-noticias/deutschewelle/2026/11/13/muitos-gastos-lucros-dificeis-a-bolha-da-ia-esta-proxima-de-estourar.htm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/11/13/investidores-fazem-fila-por-ipo-da-anthropic-mas-tem-duvidas-sobre-lideranca-em-ia.htm",
@@ -4889,7 +4887,9 @@
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/25/chatgpt-da-energia-como-ia-esta-melhorando-manutencao-da-rede-eletrica.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-com-ia-expos-dados-de-860-mil-viajantes.htm",
       "https://www.uol.com.br/flash/?c=6b2bfc3229697d200f5bc6de",
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/26/ia-encontra-possivel-1-foto-de-teste-nuclear-vista-do-espaco-em-missao-apollo-8.ghtm"
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/26/ia-encontra-possivel-1-foto-de-teste-nuclear-vista-do-espaco-em-missao-apollo-8.ghtm",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/26/processo-revela-valores-de-acordos-da-meta-para-usar-conteudo-jornalistico-em-ia.ghtm",
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/26/coreia-do-sul-diz-que-suposto-ataque-com-ia-expos-dados-de-860-mil-viajantes.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5544,49 +5544,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "2026",
-      "avancos",
-      "entre",
-      "mudou",
-      "tropecos"
-    ],
-    [
-      "canada",
-      "office",
-      "openai",
-      "opening"
-    ],
-    [
-      "agents",
-      "bringing",
-      "oversight",
-      "real",
-      "security",
-      "time"
-    ],
-    [
-      "mistral"
-    ],
-    [
-      "allowed",
-      "asks",
-      "assistants",
-      "block",
-      "competition",
-      "indian",
-      "muse",
-      "nonprofit",
-      "regulator",
-      "rival",
-      "unless",
-      "whatsapp"
-    ],
-    [
-      "crypto",
-      "middle",
-      "next"
-    ],
     [
       "each",
       "meta",
@@ -7339,6 +7296,64 @@
       "suspende",
       "terem",
       "virtual"
+    ],
+    [
+      "abandon",
+      "advice",
+      "back",
+      "chatbots",
+      "finds",
+      "medical",
+      "push",
+      "safe",
+      "study",
+      "users",
+      "when"
+    ],
+    [
+      "anthropic",
+      "complex",
+      "internal",
+      "model",
+      "problems",
+      "showing",
+      "solve",
+      "without",
+      "work"
+    ],
+    [
+      "check",
+      "different",
+      "opus",
+      "projects",
+      "provider",
+      "skills",
+      "using",
+      "your"
+    ],
+    [
+      "approximately",
+      "arrives",
+      "frontier",
+      "laptop",
+      "later",
+      "models",
+      "months",
+      "open",
+      "sized"
+    ],
+    [
+      "2026",
+      "lancamentos",
+      "marcantes"
+    ],
+    [
+      "alimentar",
+      "expoe",
+      "gastos",
+      "meta",
+      "noticias",
+      "processo"
     ]
   ]
 }
