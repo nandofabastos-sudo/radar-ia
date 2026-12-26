@@ -1369,12 +1369,6 @@
       "https://www.theverge.com/?p=1057707"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=43027",
-      "https://the-decoder.com/?p=43028",
-      "https://the-decoder.com/?p=43036",
-      "https://the-decoder.com/?p=43037",
-      "https://the-decoder.com/?p=43050",
-      "https://the-decoder.com/?p=43053",
       "https://the-decoder.com/?p=43058",
       "https://the-decoder.com/?p=43064",
       "https://the-decoder.com/?p=43072",
@@ -1668,7 +1662,13 @@
       "https://the-decoder.com/?p=44789",
       "https://the-decoder.com/?p=44795",
       "https://the-decoder.com/?p=44608",
-      "https://the-decoder.com/?p=44803"
+      "https://the-decoder.com/?p=44803",
+      "https://the-decoder.com/?p=44819",
+      "https://the-decoder.com/?p=44815",
+      "https://the-decoder.com/?p=44825",
+      "https://the-decoder.com/?p=44828",
+      "https://the-decoder.com/?p=44765",
+      "https://the-decoder.com/?p=44832"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/security/2026/07/ai-scammers-outperform-humans-when-it-comes-to-building-trust/",
@@ -2200,8 +2200,6 @@
       "https://www.technologyreview.com/?p=1151655"
     ],
     "wired_ai": [
-      "6aa7fa05ee6aa1b9c0aa69d0",
-      "6aa43111edca0293d40e617f",
       "6aa82f6b6d59a577994203c4",
       "6aa83c39069d012d55fe6d81",
       "6aa7f834acf46bff2d9b3648",
@@ -2499,7 +2497,9 @@
       "6b23b674937e836bbabb557b",
       "6b256a99de91bf915b2366ae",
       "6b1b0b2a4246e5f8c5c454db",
-      "6b1b0787c5c4c89e6fbbf499"
+      "6b1b0787c5c4c89e6fbbf499",
+      "6b1ae0ceb6f3bcdfc936334a",
+      "6b2079662b4f72f4b90bcb23"
     ],
     "platformer": [
       "6a43ccef91f68700015b8c17",
@@ -4288,7 +4288,6 @@
       "https://tecnoblog.net/?post_type=noticias&p=965566"
     ],
     "canaltech": [
-      "https://canaltech.com.br/seguranca/como-se-proteger-de-golpes-feitos-com-ia/",
       "https://canaltech.com.br/inteligencia-artificial/o-que-acontece-quando-envio-uma-foto-minha-para-uma-ia/",
       "https://canaltech.com.br/carros/riva-da-byd-apresenta-novos-suvs-hibridos-com-ia-e-foco-off-road/",
       "https://canaltech.com.br/inteligencia-artificial/elvis-vs-ia-donos-dos-direitos-do-rei-do-rock-processam-dona-do-claude-entenda-motivo/",
@@ -4587,11 +4586,10 @@
       "https://canaltech.com.br/inteligencia-artificial/claude-vai-lembrar-informacoes-de-login-entenda-possiveis-riscos/",
       "https://canaltech.com.br/software/microsoft-quer-que-voce-compartilhe-senhas-e-historico-do-edge-com-o-copilot/",
       "https://canaltech.com.br/inteligencia-artificial/da-conectividade-a-inteligencia-wi-fi-abraca-a-ia/",
-      "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/"
+      "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/",
+      "https://canaltech.com.br/inteligencia-artificial/como-tirar-muse-do-instagram-whatsapp/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/claude-sofre-instabilidade-e-afeta-site-api-e-autenticacao-de-usuarios.ghtm",
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/alertas-e-praticas-da-anthropic-provocam-reacao-no-setor-de-ia.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/chatgpt-lanca-carteira-para-agentes-de-ia-comprarem-com-aval-do-usuario.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/saida-de-jensen-huang-da-nvidia-expoe-5-riscos-para-a-industria-de-ia.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/11/13/ex-presidente-da-nvidia-recorre-a-escritorio-de-advocacia-paul-weiss-que-fez-acordo-com-trump.htm",
@@ -4889,7 +4887,9 @@
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/24/ia-recua-de-conselho-medico-seguro-quando-paciente-contesta-diz-estudo.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/24/cingapura-apresentara-acusacoes-contra-megaspeed-empresa-de-computacao-em-nuvem-no-centro-do-escandalo-de-contrabando-de-chips-da-nvidia.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/25/chatgpt-da-energia-como-ia-esta-melhorando-manutencao-da-rede-eletrica.ghtm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-com-ia-expos-dados-de-860-mil-viajantes.htm"
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-com-ia-expos-dados-de-860-mil-viajantes.htm",
+      "https://www.uol.com.br/flash/?c=6b2bfc3229697d200f5bc6de",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/26/ia-encontra-possivel-1-foto-de-teste-nuclear-vista-do-espaco-em-missao-apollo-8.ghtm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5544,84 +5544,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "deixa",
-      "google",
-      "menos",
-      "outro",
-      "pesquisador",
-      "riscos",
-      "temendo"
-    ],
-    [
-      "consegue",
-      "dados",
-      "escalar",
-      "integracao"
-    ],
-    [
-      "elimina",
-      "papel",
-      "professor",
-      "redefine",
-      "revolucao"
-    ],
-    [
-      "2027",
-      "fevereiro",
-      "legal",
-      "marco",
-      "sera",
-      "votado"
-    ],
-    [
-      "answer",
-      "fewer",
-      "gets",
-      "hebbia",
-      "right",
-      "steps"
-    ],
-    [
-      "chip",
-      "congress",
-      "crack",
-      "down",
-      "exports",
-      "nvidia",
-      "propels",
-      "scandal"
-    ],
-    [
-      "anthropic",
-      "claude",
-      "opus",
-      "provided",
-      "sonnet",
-      "them",
-      "will",
-      "work"
-    ],
-    [
-      "flash",
-      "kimi"
-    ],
-    [
-      "anthropic",
-      "causing",
-      "deepseek",
-      "government",
-      "influence",
-      "prices",
-      "regulations"
-    ],
-    [
-      "catchup",
-      "looks",
-      "pigment",
-      "play",
-      "purchase"
-    ],
     [
       "2026",
       "avancos",
@@ -7313,6 +7235,110 @@
       "opus",
       "paranoia",
       "rules"
+    ],
+    [
+      "after",
+      "agent",
+      "coding",
+      "jumps",
+      "mistral",
+      "nano",
+      "points",
+      "test",
+      "update",
+      "vibe"
+    ],
+    [
+      "claude",
+      "data",
+      "deletes",
+      "following",
+      "opus",
+      "research",
+      "rule",
+      "silently",
+      "takes"
+    ],
+    [
+      "claims",
+      "deepseek",
+      "flash",
+      "less",
+      "matches",
+      "nearly",
+      "office",
+      "tencent",
+      "work"
+    ],
+    [
+      "accent",
+      "alibaba",
+      "copy",
+      "happyshrimp",
+      "model",
+      "music",
+      "singer",
+      "voice"
+    ],
+    [
+      "citations",
+      "fake",
+      "generated",
+      "half",
+      "last",
+      "missed",
+      "more",
+      "nearly",
+      "papers",
+      "peer",
+      "review",
+      "scientific",
+      "than",
+      "year"
+    ],
+    [
+      "advice",
+      "chatbots",
+      "chatgpt",
+      "hard",
+      "medical",
+      "other",
+      "push",
+      "study",
+      "warns"
+    ],
+    [
+      "more",
+      "need",
+      "often",
+      "phone",
+      "update",
+      "your"
+    ],
+    [
+      "becoming",
+      "everyone",
+      "free",
+      "gemini",
+      "gems",
+      "google",
+      "skills",
+      "they"
+    ],
+    [
+      "instagram",
+      "muse",
+      "tirar",
+      "whatsapp"
+    ],
+    [
+      "casarem",
+      "filha",
+      "modelo",
+      "openai",
+      "suspende",
+      "terem",
+      "virtual"
     ]
   ]
 }
