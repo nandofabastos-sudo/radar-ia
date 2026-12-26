@@ -1369,8 +1369,6 @@
       "https://www.theverge.com/?p=1057707"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=42992",
-      "https://the-decoder.com/?p=43024",
       "https://the-decoder.com/?p=43027",
       "https://the-decoder.com/?p=43028",
       "https://the-decoder.com/?p=43036",
@@ -1668,7 +1666,9 @@
       "https://the-decoder.com/?p=44776",
       "https://the-decoder.com/?p=44779",
       "https://the-decoder.com/?p=44789",
-      "https://the-decoder.com/?p=44795"
+      "https://the-decoder.com/?p=44795",
+      "https://the-decoder.com/?p=44608",
+      "https://the-decoder.com/?p=44803"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/security/2026/07/ai-scammers-outperform-humans-when-it-comes-to-building-trust/",
@@ -2551,8 +2551,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49936575",
-      "https://news.ycombinator.com/item?id=49944227",
       "https://news.ycombinator.com/item?id=49946228",
       "https://news.ycombinator.com/item?id=49957068",
       "https://news.ycombinator.com/item?id=49961057",
@@ -2850,7 +2848,9 @@
       "https://news.ycombinator.com/item?id=51030851",
       "https://news.ycombinator.com/item?id=51032133",
       "https://news.ycombinator.com/item?id=51036170",
-      "https://news.ycombinator.com/item?id=51027595"
+      "https://news.ycombinator.com/item?id=51027595",
+      "https://news.ycombinator.com/item?id=51050528",
+      "https://news.ycombinator.com/item?id=51053188"
     ]
   },
   "mercado": {
@@ -5545,40 +5545,6 @@
   },
   "_titulos_recentes": [
     [
-      "acesso",
-      "antecipado",
-      "centenas",
-      "milhoes",
-      "modelos",
-      "openai",
-      "site",
-      "vende"
-    ],
-    [
-      "ainda",
-      "consegue",
-      "deepfakes",
-      "feito",
-      "identificar",
-      "video",
-      "voce"
-    ],
-    [
-      "celulares",
-      "claude",
-      "code",
-      "google",
-      "lanca",
-      "rival"
-    ],
-    [
-      "agentes",
-      "agora",
-      "fofinhas",
-      "mascotes",
-      "todos"
-    ],
-    [
       "deixa",
       "google",
       "menos",
@@ -7303,6 +7269,50 @@
       "openai",
       "oracle",
       "recuperar"
+    ],
+    [
+      "alibaba",
+      "core",
+      "find",
+      "intact",
+      "model",
+      "neurons",
+      "qwen",
+      "reasoning",
+      "researchers",
+      "still",
+      "strip"
+    ],
+    [
+      "agents",
+      "cloning",
+      "code",
+      "open",
+      "popular",
+      "researchers",
+      "software",
+      "source",
+      "test",
+      "without"
+    ],
+    [
+      "anthropic",
+      "build",
+      "claude",
+      "does",
+      "environments",
+      "opted",
+      "traces"
+    ],
+    [
+      "about",
+      "anthropic",
+      "confirms",
+      "employee",
+      "guardrails",
+      "opus",
+      "paranoia",
+      "rules"
     ]
   ]
 }
