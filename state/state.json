@@ -765,7 +765,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3188979",
       "https://techcrunch.com/?p=3189053",
       "https://techcrunch.com/?p=3189047",
       "https://techcrunch.com/?p=3189115",
@@ -1064,7 +1063,8 @@
       "https://techcrunch.com/?p=3203041",
       "https://techcrunch.com/?p=3203542",
       "https://techcrunch.com/?p=3203654",
-      "https://techcrunch.com/?p=3203703"
+      "https://techcrunch.com/?p=3203703",
+      "https://techcrunch.com/?p=3203707"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1023528",
@@ -5545,13 +5545,6 @@
   },
   "_titulos_recentes": [
     [
-      "each",
-      "meta",
-      "muses",
-      "other",
-      "talk"
-    ],
-    [
       "admits",
       "fewer",
       "google",
@@ -7354,6 +7347,16 @@
       "meta",
       "noticias",
       "processo"
+    ],
+    [
+      "crypto",
+      "engineering",
+      "hacks",
+      "korean",
+      "north",
+      "powered",
+      "reportedly",
+      "social"
     ]
   ]
 }
