@@ -765,7 +765,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3188985",
       "https://techcrunch.com/?p=3188848",
       "https://techcrunch.com/?p=3188979",
       "https://techcrunch.com/?p=3189053",
@@ -1064,7 +1063,8 @@
       "https://techcrunch.com/?p=3203112",
       "https://techcrunch.com/?p=3203144",
       "https://techcrunch.com/?p=3203041",
-      "https://techcrunch.com/?p=3203542"
+      "https://techcrunch.com/?p=3203542",
+      "https://techcrunch.com/?p=3203654"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1023528",
@@ -3684,8 +3684,6 @@
       "https://mittechreview.com.br/?p=297537"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1384590",
-      "https://olhardigital.com.br/?p=1384622",
       "https://olhardigital.com.br/?p=1384625",
       "https://olhardigital.com.br/?p=1384740",
       "https://olhardigital.com.br/?p=1384751",
@@ -3983,7 +3981,9 @@
       "https://olhardigital.com.br/?p=1400822",
       "https://olhardigital.com.br/?p=1400880",
       "https://olhardigital.com.br/?p=1400886",
-      "https://olhardigital.com.br/?p=1400918"
+      "https://olhardigital.com.br/?p=1400918",
+      "https://olhardigital.com.br/?p=1400930",
+      "https://olhardigital.com.br/?p=1400936"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=921692",
@@ -5544,34 +5544,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "alexa",
-      "amazon",
-      "compras",
-      "ficam",
-      "libera",
-      "recomendacoes"
-    ],
-    [
-      "fazer",
-      "huang",
-      "jensen",
-      "muito",
-      "nvidia",
-      "promete",
-      "reforcar",
-      "seguranca"
-    ],
-    [
-      "aplicativos",
-      "contas",
-      "facebook",
-      "falsos",
-      "meta",
-      "muse",
-      "roubam",
-      "store"
-    ],
     [
       "acesso",
       "antecipado",
@@ -7307,6 +7279,30 @@
       "inteligencia",
       "ofusque",
       "qualidades"
+    ],
+    [
+      "2026",
+      "became",
+      "pace",
+      "quitting",
+      "thing",
+      "year"
+    ],
+    [
+      "acervos",
+      "acesso",
+      "dificultam",
+      "robos",
+      "sites",
+      "sobrecarregam"
+    ],
+    [
+      "bilhoes",
+      "depende",
+      "investidos",
+      "openai",
+      "oracle",
+      "recuperar"
     ]
   ]
 }
