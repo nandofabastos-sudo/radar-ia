@@ -422,7 +422,8 @@
       "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "https://deepmind.google/blog/introducing-gemini-helium/",
-      "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     ],
     "google_ai_blog": [
       "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-may-2026/",
@@ -1369,10 +1370,6 @@
       "https://www.theverge.com/?p=1057707"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=43072",
-      "https://the-decoder.com/?p=43077",
-      "https://the-decoder.com/?p=43081",
-      "https://the-decoder.com/?p=43092",
       "https://the-decoder.com/?p=43100",
       "https://the-decoder.com/?p=43108",
       "https://the-decoder.com/?p=43111",
@@ -1668,7 +1665,11 @@
       "https://the-decoder.com/?p=44765",
       "https://the-decoder.com/?p=44832",
       "https://the-decoder.com/?p=44846",
-      "https://the-decoder.com/?p=44855"
+      "https://the-decoder.com/?p=44855",
+      "https://the-decoder.com/?p=44861",
+      "https://the-decoder.com/?p=44867",
+      "https://the-decoder.com/?p=44872",
+      "https://the-decoder.com/?p=44880"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/security/2026/07/ai-scammers-outperform-humans-when-it-comes-to-building-trust/",
@@ -2200,8 +2201,6 @@
       "https://www.technologyreview.com/?p=1151655"
     ],
     "wired_ai": [
-      "6aa82f6b6d59a577994203c4",
-      "6aa83c39069d012d55fe6d81",
       "6aa7f834acf46bff2d9b3648",
       "6aaadab9f7b6740fa1cfa011",
       "6aaae0665ca28e1671fc4400",
@@ -2499,7 +2498,9 @@
       "6b1b0b2a4246e5f8c5c454db",
       "6b1b0787c5c4c89e6fbbf499",
       "6b1ae0ceb6f3bcdfc936334a",
-      "6b2079662b4f72f4b90bcb23"
+      "6b2079662b4f72f4b90bcb23",
+      "6b217797bfb402530cb905f5",
+      "6b1b175a8bedcbea2e92cce5"
     ],
     "platformer": [
       "6a43ccef91f68700015b8c17",
@@ -2551,7 +2552,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49961057",
       "https://news.ycombinator.com/item?id=49969183",
       "https://news.ycombinator.com/item?id=49970667",
       "https://news.ycombinator.com/item?id=49971846",
@@ -2850,7 +2850,8 @@
       "https://news.ycombinator.com/item?id=51050528",
       "https://news.ycombinator.com/item?id=51053188",
       "https://news.ycombinator.com/item?id=51062162",
-      "https://news.ycombinator.com/item?id=51062875"
+      "https://news.ycombinator.com/item?id=51062875",
+      "https://news.ycombinator.com/item?id=51072023"
     ]
   },
   "mercado": {
@@ -5545,78 +5546,6 @@
   },
   "_titulos_recentes": [
     [
-      "arrived",
-      "boris",
-      "cherny",
-      "claude",
-      "code",
-      "creator",
-      "singularity",
-      "software"
-    ],
-    [
-      "according",
-      "anthropic",
-      "claude",
-      "guide",
-      "opus",
-      "prompt"
-    ],
-    [
-      "benchmarks",
-      "burns",
-      "flash",
-      "kimi",
-      "matches",
-      "moonshot",
-      "more",
-      "through",
-      "tokens"
-    ],
-    [
-      "amazon",
-      "assistant",
-      "catalog",
-      "instinct",
-      "opens",
-      "product"
-    ],
-    [
-      "against",
-      "anthropic",
-      "claude",
-      "company",
-      "could",
-      "data",
-      "filters",
-      "select",
-      "training",
-      "turn"
-    ],
-    [
-      "answered",
-      "existential",
-      "questions",
-      "science"
-    ],
-    [
-      "audiences",
-      "hollywood",
-      "listen",
-      "should",
-      "them",
-      "want"
-    ],
-    [
-      "access",
-      "audit",
-      "claude",
-      "defense",
-      "finish",
-      "website",
-      "without"
-    ],
-    [
       "claude",
       "code",
       "move",
@@ -7350,6 +7279,70 @@
       "pode",
       "sentido",
       "vida"
+    ],
+    [
+      "cryptanalysis",
+      "dedicated",
+      "gemini",
+      "safeguards"
+    ],
+    [
+      "editable",
+      "images",
+      "into",
+      "tencent",
+      "text",
+      "turns",
+      "world",
+      "worlds"
+    ],
+    [
+      "millennium",
+      "openai",
+      "prize",
+      "problem",
+      "solved",
+      "stronger",
+      "version"
+    ],
+    [
+      "backdoors",
+      "lets",
+      "models",
+      "plant",
+      "poisoning",
+      "poisonless",
+      "prompts",
+      "researchers",
+      "tiny",
+      "training",
+      "tweaks"
+    ],
+    [
+      "astra",
+      "hilarious",
+      "humans",
+      "models",
+      "think"
+    ],
+    [
+      "official",
+      "widget"
+    ],
+    [
+      "future",
+      "manufacturing",
+      "printing",
+      "vibe"
+    ],
+    [
+      "gyurareru",
+      "japan",
+      "losing",
+      "term",
+      "word",
+      "year",
+      "your"
     ]
   ]
 }
