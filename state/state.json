@@ -1369,7 +1369,6 @@
       "https://www.theverge.com/?p=1057707"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=43064",
       "https://the-decoder.com/?p=43072",
       "https://the-decoder.com/?p=43077",
       "https://the-decoder.com/?p=43081",
@@ -1668,7 +1667,8 @@
       "https://the-decoder.com/?p=44828",
       "https://the-decoder.com/?p=44765",
       "https://the-decoder.com/?p=44832",
-      "https://the-decoder.com/?p=44846"
+      "https://the-decoder.com/?p=44846",
+      "https://the-decoder.com/?p=44855"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/security/2026/07/ai-scammers-outperform-humans-when-it-comes-to-building-trust/",
@@ -4590,9 +4590,6 @@
       "https://canaltech.com.br/inteligencia-artificial/lancamentos-mais-marcantes-ia-em-2026/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/11/13/ex-presidente-da-nvidia-recorre-a-escritorio-de-advocacia-paul-weiss-que-fez-acordo-com-trump.htm",
-      "https://www.uol.com.br/tilt/ultimas-noticias/deutschewelle/2026/11/13/muitos-gastos-lucros-dificeis-a-bolha-da-ia-esta-proxima-de-estourar.htm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/11/13/investidores-fazem-fila-por-ipo-da-anthropic-mas-tem-duvidas-sobre-lideranca-em-ia.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/eua-suspendem-voos-dias-apos-ampliar-ferramenta-de-ia-para-trafego-aereo.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/o-que-e-o-smart-sistema-de-ia-para-trafego-aereo-anunciado-esta-semana-nos-eua.ghtm",
       "https://www.uol.com.br/flash/?c=6af7271a6f0594164b7214d7",
@@ -4889,7 +4886,10 @@
       "https://www.uol.com.br/flash/?c=6b2bfc3229697d200f5bc6de",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/26/ia-encontra-possivel-1-foto-de-teste-nuclear-vista-do-espaco-em-missao-apollo-8.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/26/processo-revela-valores-de-acordos-da-meta-para-usar-conteudo-jornalistico-em-ia.ghtm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/26/coreia-do-sul-diz-que-suposto-ataque-com-ia-expos-dados-de-860-mil-viajantes.htm"
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/26/coreia-do-sul-diz-que-suposto-ataque-com-ia-expos-dados-de-860-mil-viajantes.htm",
+      "https://www.uol.com.br/flash/?c=6b2bf8b53d1a9795f6ae88b4",
+      "https://www.uol.com.br/flash/?c=6b2bf3d7b1decb9702f94945",
+      "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/12/27/constituicao-do-claude-uma-ia-pode-descobrir-o-sentido-da-vida.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5544,38 +5544,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "admits",
-      "fewer",
-      "google",
-      "making",
-      "people",
-      "search",
-      "visit",
-      "websites"
-    ],
-    [
-      "agent",
-      "agents",
-      "directly",
-      "friends",
-      "meta",
-      "muse",
-      "plans",
-      "sort",
-      "talk",
-      "your"
-    ],
-    [
-      "agents",
-      "around",
-      "installing",
-      "into",
-      "malicious",
-      "malware",
-      "skills",
-      "trick"
-    ],
     [
       "arrived",
       "boris",
@@ -7357,6 +7325,31 @@
       "powered",
       "reportedly",
       "social"
+    ],
+    [
+      "detector",
+      "nearly",
+      "pangram",
+      "people",
+      "shows",
+      "some",
+      "testing",
+      "think",
+      "trustworthy"
+    ],
+    [
+      "anthropic",
+      "claude",
+      "constituicao",
+      "entenda"
+    ],
+    [
+      "claude",
+      "constituicao",
+      "descobrir",
+      "pode",
+      "sentido",
+      "vida"
     ]
   ]
 }
