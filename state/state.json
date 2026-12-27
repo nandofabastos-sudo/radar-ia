@@ -766,8 +766,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3189053",
-      "https://techcrunch.com/?p=3189047",
       "https://techcrunch.com/?p=3189115",
       "https://techcrunch.com/?p=3189019",
       "https://techcrunch.com/?p=3189297",
@@ -1065,7 +1063,9 @@
       "https://techcrunch.com/?p=3203542",
       "https://techcrunch.com/?p=3203654",
       "https://techcrunch.com/?p=3203703",
-      "https://techcrunch.com/?p=3203707"
+      "https://techcrunch.com/?p=3203707",
+      "https://techcrunch.com/?p=3203711",
+      "https://techcrunch.com/?p=3203724"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1023528",
@@ -1370,7 +1370,6 @@
       "https://www.theverge.com/?p=1057707"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=43100",
       "https://the-decoder.com/?p=43108",
       "https://the-decoder.com/?p=43111",
       "https://the-decoder.com/?p=43118",
@@ -1669,7 +1668,8 @@
       "https://the-decoder.com/?p=44861",
       "https://the-decoder.com/?p=44867",
       "https://the-decoder.com/?p=44872",
-      "https://the-decoder.com/?p=44880"
+      "https://the-decoder.com/?p=44880",
+      "https://the-decoder.com/?p=44892"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/security/2026/07/ai-scammers-outperform-humans-when-it-comes-to-building-trust/",
@@ -3685,9 +3685,6 @@
       "https://mittechreview.com.br/?p=297537"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1384625",
-      "https://olhardigital.com.br/?p=1384740",
-      "https://olhardigital.com.br/?p=1384751",
       "https://olhardigital.com.br/?p=1384871",
       "https://olhardigital.com.br/?p=1384861",
       "https://olhardigital.com.br/?p=1384932",
@@ -3984,7 +3981,10 @@
       "https://olhardigital.com.br/?p=1400886",
       "https://olhardigital.com.br/?p=1400918",
       "https://olhardigital.com.br/?p=1400930",
-      "https://olhardigital.com.br/?p=1400936"
+      "https://olhardigital.com.br/?p=1400936",
+      "https://olhardigital.com.br/?p=1401107",
+      "https://olhardigital.com.br/?p=1401111",
+      "https://olhardigital.com.br/?p=1401130"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=921692",
@@ -5545,57 +5545,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "claude",
-      "code",
-      "move",
-      "where"
-    ],
-    [
-      "anthropic",
-      "canceling",
-      "subscription"
-    ],
-    [
-      "additional",
-      "could",
-      "frontpage",
-      "have"
-    ],
-    [
-      "after",
-      "bill",
-      "chip",
-      "controls",
-      "export",
-      "fall",
-      "house",
-      "passes",
-      "stocks",
-      "tightening"
-    ],
-    [
-      "2027",
-      "anthropic",
-      "chaotic",
-      "dizzying",
-      "model",
-      "number",
-      "openai",
-      "rollouts",
-      "setting",
-      "stage",
-      "year"
-    ],
-    [
-      "chines",
-      "chips",
-      "intel",
-      "mercado",
-      "mira",
-      "nvidia",
-      "suspensao"
-    ],
     [
       "ajuda",
       "editar",
@@ -7343,6 +7292,62 @@
       "word",
       "year",
       "your"
+    ],
+    [
+      "2026",
+      "alert",
+      "asia",
+      "cyber",
+      "ends",
+      "high",
+      "pacific"
+    ],
+    [
+      "adding",
+      "cryptography",
+      "gemini",
+      "google",
+      "guardrails",
+      "prevent",
+      "weakening"
+    ],
+    [
+      "break",
+      "deepmind",
+      "encryption",
+      "gemini",
+      "google",
+      "helping",
+      "rolls",
+      "safeguards",
+      "stop"
+    ],
+    [
+      "chatgpt",
+      "coreia",
+      "criptomoedas",
+      "gemini",
+      "golpes",
+      "hackers",
+      "norte",
+      "usaram"
+    ],
+    [
+      "adiou",
+      "apple",
+      "dois",
+      "privacidade",
+      "recursos",
+      "watch"
+    ],
+    [
+      "bloqueios",
+      "contra",
+      "criptografia",
+      "ganha",
+      "gemini",
+      "quebrar",
+      "tentativas"
     ]
   ]
 }
