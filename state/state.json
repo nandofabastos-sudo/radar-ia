@@ -2552,8 +2552,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49970667",
-      "https://news.ycombinator.com/item?id=49971846",
       "https://news.ycombinator.com/item?id=49977979",
       "https://news.ycombinator.com/item?id=49978116",
       "https://news.ycombinator.com/item?id=49984923",
@@ -2851,12 +2849,13 @@
       "https://news.ycombinator.com/item?id=51062162",
       "https://news.ycombinator.com/item?id=51062875",
       "https://news.ycombinator.com/item?id=51072023",
-      "https://news.ycombinator.com/item?id=51073598"
+      "https://news.ycombinator.com/item?id=51073598",
+      "https://news.ycombinator.com/item?id=51079241",
+      "https://news.ycombinator.com/item?id=51080837"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108550439",
       "108550709",
       "108550802",
       "108550855",
@@ -3155,7 +3154,8 @@
       "108572830",
       "108577023",
       "108577143",
-      "108577286"
+      "108577286",
+      "108577554"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -4591,7 +4591,6 @@
       "https://canaltech.com.br/inteligencia-artificial/lancamentos-mais-marcantes-ia-em-2026/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/eua-suspendem-voos-dias-apos-ampliar-ferramenta-de-ia-para-trafego-aereo.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/13/o-que-e-o-smart-sistema-de-ia-para-trafego-aereo-anunciado-esta-semana-nos-eua.ghtm",
       "https://www.uol.com.br/flash/?c=6af7271a6f0594164b7214d7",
       "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/11/15/queda-do-ceo-da-nvidia-expoe-o-lado-humano-da-revolucao-da-ia.htm",
@@ -4890,7 +4889,8 @@
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/26/coreia-do-sul-diz-que-suposto-ataque-com-ia-expos-dados-de-860-mil-viajantes.htm",
       "https://www.uol.com.br/flash/?c=6b2bf8b53d1a9795f6ae88b4",
       "https://www.uol.com.br/flash/?c=6b2bf3d7b1decb9702f94945",
-      "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/12/27/constituicao-do-claude-uma-ia-pode-descobrir-o-sentido-da-vida.htm"
+      "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/12/27/constituicao-do-claude-uma-ia-pode-descobrir-o-sentido-da-vida.htm",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/28/boletim-de-ocorrencia-pelo-whatsapp-como-funciona-atendimento-por-ia-no-pi.ghtm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5545,42 +5545,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "anthropic",
-      "claude",
-      "entendem",
-      "imagens",
-      "melhor",
-      "modelos",
-      "turbina"
-    ],
-    [
-      "ameaca",
-      "chatgpt",
-      "copiar",
-      "deixar",
-      "indie",
-      "industria",
-      "jogo",
-      "minutos"
-    ],
-    [
-      "atualizada",
-      "claude",
-      "constituicao",
-      "deve",
-      "humanos",
-      "modelo",
-      "servir"
-    ],
-    [
-      "corporativa",
-      "devops",
-      "esteira",
-      "milagre",
-      "mlops",
-      "precisa"
-    ],
     [
       "botao",
       "deezer",
@@ -7352,6 +7316,46 @@
       "chips",
       "nvidia",
       "world"
+    ],
+    [
+      "allowed",
+      "anthropic",
+      "circumstances",
+      "claude",
+      "engineer",
+      "kill",
+      "should",
+      "some"
+    ],
+    [
+      "anthropic",
+      "claude",
+      "confirms",
+      "desktop",
+      "engineer",
+      "putting",
+      "trojan"
+    ],
+    [
+      "alleged",
+      "charges",
+      "criminal",
+      "customer",
+      "former",
+      "megaspeed",
+      "million",
+      "nvidia",
+      "over",
+      "proceeds",
+      "singapore"
+    ],
+    [
+      "atendimento",
+      "boletim",
+      "funciona",
+      "ocorrencia",
+      "pelo",
+      "whatsapp"
     ]
   ]
 }
