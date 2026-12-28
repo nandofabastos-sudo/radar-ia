@@ -766,7 +766,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3189115",
       "https://techcrunch.com/?p=3189019",
       "https://techcrunch.com/?p=3189297",
       "https://techcrunch.com/?p=3189442",
@@ -1065,7 +1064,8 @@
       "https://techcrunch.com/?p=3203703",
       "https://techcrunch.com/?p=3203707",
       "https://techcrunch.com/?p=3203711",
-      "https://techcrunch.com/?p=3203724"
+      "https://techcrunch.com/?p=3203724",
+      "https://techcrunch.com/?p=3203733"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1023528",
@@ -2552,7 +2552,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49969183",
       "https://news.ycombinator.com/item?id=49970667",
       "https://news.ycombinator.com/item?id=49971846",
       "https://news.ycombinator.com/item?id=49977979",
@@ -2851,7 +2850,8 @@
       "https://news.ycombinator.com/item?id=51053188",
       "https://news.ycombinator.com/item?id=51062162",
       "https://news.ycombinator.com/item?id=51062875",
-      "https://news.ycombinator.com/item?id=51072023"
+      "https://news.ycombinator.com/item?id=51072023",
+      "https://news.ycombinator.com/item?id=51073598"
     ]
   },
   "mercado": {
@@ -5546,22 +5546,6 @@
   },
   "_titulos_recentes": [
     [
-      "ajuda",
-      "editar",
-      "imagens",
-      "revisar",
-      "textos"
-    ],
-    [
-      "agentes",
-      "agora",
-      "conversar",
-      "muse",
-      "outras",
-      "pessoas",
-      "pode"
-    ],
-    [
       "anthropic",
       "claude",
       "entendem",
@@ -7348,6 +7332,26 @@
       "gemini",
       "quebrar",
       "tentativas"
+    ],
+    [
+      "attack",
+      "bill",
+      "chip",
+      "export",
+      "inevitable",
+      "make",
+      "republicans",
+      "taiwan",
+      "trump",
+      "warns",
+      "would"
+    ],
+    [
+      "2023",
+      "capacity",
+      "chips",
+      "nvidia",
+      "world"
     ]
   ]
 }
