@@ -1370,9 +1370,6 @@
       "https://www.theverge.com/?p=1062867"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=43124",
-      "https://the-decoder.com/?p=43142",
-      "https://the-decoder.com/?p=43145",
       "https://the-decoder.com/?p=43153",
       "https://the-decoder.com/?p=43149",
       "https://the-decoder.com/?p=43157",
@@ -1669,7 +1666,10 @@
       "https://the-decoder.com/?p=44907",
       "https://the-decoder.com/?p=44917",
       "https://the-decoder.com/?p=44923",
-      "https://the-decoder.com/?p=44927"
+      "https://the-decoder.com/?p=44927",
+      "https://the-decoder.com/?p=44934",
+      "https://the-decoder.com/?p=44945",
+      "https://the-decoder.com/?p=44936"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/high-school-defends-staying-silent-while-boys-made-ai-nudes-of-59-classmates/",
@@ -2201,7 +2201,6 @@
       "https://www.technologyreview.com/?p=1151655"
     ],
     "wired_ai": [
-      "6aaae0665ca28e1671fc4400",
       "6aaaac63b59fdcc43578b89d",
       "6aaafc193814031c9547cb9e",
       "6aa832d28fc669b965aa43c5",
@@ -2500,7 +2499,8 @@
       "6b217797bfb402530cb905f5",
       "6b1b175a8bedcbea2e92cce5",
       "6b203cf817f14b95d31373c4",
-      "6b1b1afe577dd7383d27bbc6"
+      "6b1b1afe577dd7383d27bbc6",
+      "6b2052cdb5d925f0d7235a48"
     ],
     "platformer": [
       "6a43ccef91f68700015b8c17",
@@ -2552,7 +2552,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49996437",
       "https://news.ycombinator.com/item?id=49996425",
       "https://news.ycombinator.com/item?id=50000488",
       "https://news.ycombinator.com/item?id=50002650",
@@ -2851,7 +2850,8 @@
       "https://news.ycombinator.com/item?id=51093131",
       "https://news.ycombinator.com/item?id=51093837",
       "https://news.ycombinator.com/item?id=51093851",
-      "https://news.ycombinator.com/item?id=51093899"
+      "https://news.ycombinator.com/item?id=51093899",
+      "https://news.ycombinator.com/item?id=51097445"
     ]
   },
   "mercado": {
@@ -3686,7 +3686,6 @@
       "https://mittechreview.com.br/?p=297537"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1384913",
       "https://olhardigital.com.br/?p=1384973",
       "https://olhardigital.com.br/?p=1384982",
       "https://olhardigital.com.br/?p=1385211",
@@ -3985,7 +3984,8 @@
       "https://olhardigital.com.br/?p=1401288",
       "https://olhardigital.com.br/?p=1401294",
       "https://olhardigital.com.br/?p=1401307",
-      "https://olhardigital.com.br/?p=1401323"
+      "https://olhardigital.com.br/?p=1401323",
+      "https://olhardigital.com.br/?p=1401346"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=922476",
@@ -4592,7 +4592,6 @@
       "https://canaltech.com.br/games/seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos-de-ia/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/11/15/queda-do-ceo-da-nvidia-expoe-o-lado-humano-da-revolucao-da-ia.htm",
       "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/11/15/primeiro-colocado-em-exame-na-coreia-do-sul-admite-fraude-com-ia.ghtm",
       "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/11/15/dos-algoritmos-ao-aroma-como-a-ia-esta-mudando-a-criacao-de-perfumes.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/15/secretario-dos-eua-questiona-vendas-da-nvidia-a-china-e-quer-ceo-de-fora.ghtm",
@@ -4891,7 +4890,8 @@
       "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/12/27/constituicao-do-claude-uma-ia-pode-descobrir-o-sentido-da-vida.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/28/boletim-de-ocorrencia-pelo-whatsapp-como-funciona-atendimento-por-ia-no-pi.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/28/google-implementa-salvaguardas-no-gemini-para-reduzir-riscos-a-criptografia.htm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/28/ex-pesquisadores-de-openai-e-anthropic-detalham-esforcos-para-reducao-de-padroes-de-seguranca.htm"
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/28/ex-pesquisadores-de-openai-e-anthropic-detalham-esforcos-para-reducao-de-padroes-de-seguranca.htm",
+      "https://www.uol.com.br/tilt/noticias/redacao/2026/12/29/inteligencia-artificial-chega-a-relacionamentos-ate-onde-vale-a-pena-usar.ghtm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5548,77 +5548,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "after",
-      "anthropic",
-      "appears",
-      "bitcoin",
-      "jitters",
-      "quantum",
-      "rallies",
-      "research",
-      "temper"
-    ],
-    [
-      "assumir",
-      "caso",
-      "comando",
-      "cria",
-      "emergencia",
-      "equipe",
-      "huang",
-      "jensen",
-      "nvidia"
-    ],
-    [
-      "admite",
-      "atras",
-      "audiencia",
-      "derrubam",
-      "finalmente",
-      "google",
-      "resumos",
-      "seus",
-      "sites",
-      "volta"
-    ],
-    [
-      "crypto",
-      "hawk",
-      "meet",
-      "place",
-      "putin",
-      "russia",
-      "target",
-      "wants"
-    ],
-    [
-      "back",
-      "frontier",
-      "gemini",
-      "google"
-    ],
-    [
-      "cloudflare",
-      "data",
-      "llms",
-      "page",
-      "responsible",
-      "saying",
-      "stops",
-      "they",
-      "train",
-      "your"
-    ],
-    [
-      "experts",
-      "humanizing",
-      "openai",
-      "report",
-      "risks",
-      "shows",
-      "wedding"
-    ],
     [
       "2026",
       "billion",
@@ -7364,6 +7293,72 @@
       "nvidia",
       "servidores",
       "singapura"
+    ],
+    [
+      "apps",
+      "brings",
+      "browser",
+      "cloud",
+      "codex",
+      "ipad",
+      "iphone",
+      "live",
+      "openai",
+      "previews",
+      "your"
+    ],
+    [
+      "amazon",
+      "code",
+      "flaws",
+      "health",
+      "points",
+      "potential",
+      "security"
+    ],
+    [
+      "agents",
+      "better",
+      "boss",
+      "cheaper",
+      "coding",
+      "fire",
+      "microsoft",
+      "suggest",
+      "tests",
+      "their",
+      "when",
+      "work"
+    ],
+    [
+      "2026",
+      "hacks",
+      "worst"
+    ],
+    [
+      "claude",
+      "fraud",
+      "prevention",
+      "removing",
+      "test"
+    ],
+    [
+      "atacam",
+      "cuba",
+      "desvenda",
+      "misterio",
+      "resumo",
+      "seguranca"
+    ],
+    [
+      "artificial",
+      "chega",
+      "inteligencia",
+      "onde",
+      "pena",
+      "relacionamentos",
+      "usar",
+      "vale"
     ]
   ]
 }
