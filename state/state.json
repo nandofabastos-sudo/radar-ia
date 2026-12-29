@@ -766,8 +766,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3189019",
-      "https://techcrunch.com/?p=3189297",
       "https://techcrunch.com/?p=3189442",
       "https://techcrunch.com/?p=3189451",
       "https://techcrunch.com/?p=3189440",
@@ -1065,7 +1063,9 @@
       "https://techcrunch.com/?p=3203707",
       "https://techcrunch.com/?p=3203711",
       "https://techcrunch.com/?p=3203724",
-      "https://techcrunch.com/?p=3203733"
+      "https://techcrunch.com/?p=3203733",
+      "https://techcrunch.com/?p=3202321",
+      "https://techcrunch.com/?p=3203814"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1013375",
@@ -2552,10 +2552,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=49984923",
-      "https://news.ycombinator.com/item?id=49980487",
-      "https://news.ycombinator.com/item?id=49980715",
-      "https://news.ycombinator.com/item?id=49984025",
       "https://news.ycombinator.com/item?id=49996437",
       "https://news.ycombinator.com/item?id=49996425",
       "https://news.ycombinator.com/item?id=50000488",
@@ -2851,12 +2847,15 @@
       "https://news.ycombinator.com/item?id=51079241",
       "https://news.ycombinator.com/item?id=51080837",
       "https://news.ycombinator.com/item?id=51086611",
-      "https://news.ycombinator.com/item?id=51086663"
+      "https://news.ycombinator.com/item?id=51086663",
+      "https://news.ycombinator.com/item?id=51093131",
+      "https://news.ycombinator.com/item?id=51093837",
+      "https://news.ycombinator.com/item?id=51093851",
+      "https://news.ycombinator.com/item?id=51093899"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108550709",
       "108550802",
       "108550855",
       "108550864",
@@ -3155,7 +3154,8 @@
       "108577023",
       "108577143",
       "108577286",
-      "108577554"
+      "108577554",
+      "108577889"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3352,7 +3352,8 @@
       "https://techcrunch.com/?p=3198486",
       "https://techcrunch.com/?p=3199281",
       "https://techcrunch.com/?p=3198563",
-      "https://techcrunch.com/?p=3199837"
+      "https://techcrunch.com/?p=3199837",
+      "https://techcrunch.com/?p=3202321"
     ],
     "crunchbase_news": [
       "https://news.crunchbase.com/?p=93880",
@@ -3685,8 +3686,6 @@
       "https://mittechreview.com.br/?p=297537"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1384932",
-      "https://olhardigital.com.br/?p=1384935",
       "https://olhardigital.com.br/?p=1384913",
       "https://olhardigital.com.br/?p=1384973",
       "https://olhardigital.com.br/?p=1384982",
@@ -3984,7 +3983,9 @@
       "https://olhardigital.com.br/?p=1401111",
       "https://olhardigital.com.br/?p=1401130",
       "https://olhardigital.com.br/?p=1401288",
-      "https://olhardigital.com.br/?p=1401294"
+      "https://olhardigital.com.br/?p=1401294",
+      "https://olhardigital.com.br/?p=1401307",
+      "https://olhardigital.com.br/?p=1401323"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=922476",
@@ -5547,82 +5548,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "agente",
-      "conectar",
-      "cria",
-      "meta",
-      "muse",
-      "outra",
-      "pessoa",
-      "rede"
-    ],
-    [
-      "clonar",
-      "gemini"
-    ],
-    [
-      "confianca",
-      "detalha",
-      "nvidia",
-      "plano",
-      "reconstruir",
-      "reformulacao"
-    ],
-    [
-      "admite",
-      "apaga",
-      "busca",
-      "cliques",
-      "google",
-      "post",
-      "queda"
-    ],
-    [
-      "acidentes",
-      "cansaco",
-      "detectar",
-      "ouve",
-      "pilotos",
-      "pode",
-      "prevenir"
-    ],
-    [
-      "agentes",
-      "anthropic",
-      "avaliador",
-      "empresa",
-      "imaginava",
-      "independente",
-      "mentiram",
-      "trapacearam"
-    ],
-    [
-      "authors",
-      "expert",
-      "feature",
-      "grammarly",
-      "lawsuit",
-      "over",
-      "review",
-      "settles"
-    ],
-    [
-      "introduces",
-      "openrouter",
-      "verified"
-    ],
-    [
-      "bill",
-      "chip",
-      "control",
-      "export",
-      "leaves",
-      "open",
-      "sign",
-      "trump",
-      "whether"
-    ],
     [
       "after",
       "anthropic",
@@ -7369,6 +7294,76 @@
       "pacientes",
       "quando",
       "seguro"
+    ],
+    [
+      "2027",
+      "founders",
+      "lessons",
+      "openai",
+      "roadmap",
+      "ships",
+      "when",
+      "your"
+    ],
+    [
+      "2027",
+      "could",
+      "gift",
+      "holes",
+      "more",
+      "patch",
+      "security",
+      "workers"
+    ],
+    [
+      "deepseek",
+      "engineer",
+      "mind"
+    ],
+    [
+      "declaude",
+      "time"
+    ],
+    [
+      "check",
+      "claude",
+      "computer",
+      "desktop",
+      "device",
+      "hidden",
+      "your"
+    ],
+    [
+      "anthropic",
+      "fraude",
+      "shame",
+      "wall"
+    ],
+    [
+      "anthropic",
+      "case",
+      "double",
+      "investment",
+      "plus",
+      "stocks",
+      "whammy"
+    ],
+    [
+      "abrangente",
+      "avanca",
+      "china",
+      "criar",
+      "nacional",
+      "primeira"
+    ],
+    [
+      "acusa",
+      "chips",
+      "desvio",
+      "megaspeed",
+      "nvidia",
+      "servidores",
+      "singapura"
     ]
   ]
 }
