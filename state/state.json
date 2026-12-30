@@ -767,9 +767,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3189440",
-      "https://techcrunch.com/?p=3188450",
-      "https://techcrunch.com/?p=3189498",
       "https://techcrunch.com/?p=3189502",
       "https://techcrunch.com/?p=3189496",
       "https://techcrunch.com/?p=3189535",
@@ -1066,10 +1063,12 @@
       "https://techcrunch.com/?p=3202321",
       "https://techcrunch.com/?p=3203814",
       "https://techcrunch.com/?p=3202869",
-      "https://techcrunch.com/?p=2942343"
+      "https://techcrunch.com/?p=2942343",
+      "https://techcrunch.com/?p=3202350",
+      "https://techcrunch.com/?p=3203609",
+      "https://techcrunch.com/?p=3203884"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1025242",
       "https://www.theverge.com/?p=1025245",
       "https://www.theverge.com/?post_type=vm_stream&p=1020640",
       "https://www.theverge.com/?p=1025411",
@@ -1368,10 +1367,10 @@
       "https://www.theverge.com/?p=1063167",
       "https://www.theverge.com/?p=1062287",
       "https://www.theverge.com/?p=1058674",
-      "https://www.theverge.com/?p=1063188"
+      "https://www.theverge.com/?p=1063188",
+      "https://www.theverge.com/?p=1063402"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=43162",
       "https://the-decoder.com/?p=43166",
       "https://the-decoder.com/?p=43171",
       "https://the-decoder.com/?p=43130",
@@ -1670,7 +1669,8 @@
       "https://the-decoder.com/?p=44936",
       "https://the-decoder.com/?p=44950",
       "https://the-decoder.com/?p=44953",
-      "https://the-decoder.com/?p=44968"
+      "https://the-decoder.com/?p=44968",
+      "https://the-decoder.com/?p=44971"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/tech-policy/2026/07/high-school-defends-staying-silent-while-boys-made-ai-nudes-of-59-classmates/",
@@ -2553,7 +2553,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=50018350",
       "https://news.ycombinator.com/item?id=50023450",
       "https://news.ycombinator.com/item?id=50031614",
       "https://news.ycombinator.com/item?id=50040547",
@@ -2852,7 +2851,8 @@
       "https://news.ycombinator.com/item?id=51101985",
       "https://news.ycombinator.com/item?id=51102198",
       "https://news.ycombinator.com/item?id=51104011",
-      "https://news.ycombinator.com/item?id=51104148"
+      "https://news.ycombinator.com/item?id=51104148",
+      "https://news.ycombinator.com/item?id=51105330"
     ]
   },
   "mercado": {
@@ -3690,10 +3690,6 @@
       "https://mittechreview.com.br/?p=298787"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1385274",
-      "https://olhardigital.com.br/?p=1385285",
-      "https://olhardigital.com.br/?p=1385298",
-      "https://olhardigital.com.br/?p=1385386",
       "https://olhardigital.com.br/?p=1385420",
       "https://olhardigital.com.br/?p=1385501",
       "https://olhardigital.com.br/?p=1385515",
@@ -3989,11 +3985,13 @@
       "https://olhardigital.com.br/?p=1401346",
       "https://olhardigital.com.br/?p=1401413",
       "https://olhardigital.com.br/?p=1401428",
-      "https://olhardigital.com.br/?p=1401432"
+      "https://olhardigital.com.br/?p=1401432",
+      "https://olhardigital.com.br/?p=1401463",
+      "https://olhardigital.com.br/?p=1401476",
+      "https://olhardigital.com.br/?p=1401505",
+      "https://olhardigital.com.br/?p=1401508"
     ],
     "tecnoblog": [
-      "https://tecnoblog.net/?post_type=noticias&p=922682",
-      "https://tecnoblog.net/?post_type=noticias&p=922848",
       "https://tecnoblog.net/?post_type=noticias&p=922988",
       "https://tecnoblog.net/?post_type=noticias&p=923125",
       "https://tecnoblog.net/?post_type=noticias&p=923184",
@@ -4291,10 +4289,11 @@
       "https://tecnoblog.net/?post_type=noticias&p=966105",
       "https://tecnoblog.net/?post_type=noticias&p=966135",
       "https://tecnoblog.net/?post_type=noticias&p=966635",
-      "https://tecnoblog.net/?post_type=noticias&p=966694"
+      "https://tecnoblog.net/?post_type=noticias&p=966694",
+      "https://tecnoblog.net/?post_type=noticias&p=966801",
+      "https://tecnoblog.net/?post_type=noticias&p=966541"
     ],
     "canaltech": [
-      "https://canaltech.com.br/inteligencia-artificial/faxina-no-gemini-google-testa-exclusao-de-varias-conversas-ao-mesmo-tempo/",
       "https://canaltech.com.br/inteligencia-artificial/openai-lanca-gpt-61-terra-mais-rapido-50-mais-barato-e-focado-em-controlar-pcs/",
       "https://canaltech.com.br/mercado/itau-anuncia-compra-de-startup-brasileira-de-ia-por-r-29-bilhoes/",
       "https://canaltech.com.br/produtos/xiaomi-cria-mao-robotica-que-imita-movimentos-humanos-e-consegue-segurar-objetos/",
@@ -4593,7 +4592,8 @@
       "https://canaltech.com.br/games/seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos-de-ia/",
       "https://canaltech.com.br/inteligencia-artificial/a-ia-ja-preve-o-clima-extremo/",
       "https://canaltech.com.br/inteligencia-artificial/app-do-claude-tinha-ferramenta-oculta-que-coletava-dados-do-pc-dos-usuarios/",
-      "https://canaltech.com.br/apps/chatgpt-pode-ganhar-player-do-spotify-para-tocar-musicas-inteiras-na-conversa/"
+      "https://canaltech.com.br/apps/chatgpt-pode-ganhar-player-do-spotify-para-tocar-musicas-inteiras-na-conversa/",
+      "https://canaltech.com.br/inteligencia-artificial/google-testa-modo-offline-no-gemini-para-conversar-com-ia-sem-internet/"
     ],
     "tilt_uol": [
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/16/filhos-de-ex-chefe-da-nvidia-ocupam-cargos-na-empresa-do-pai.ghtm",
@@ -5029,7 +5029,8 @@
       "https://neofeed.com.br/?p=251994",
       "https://neofeed.com.br/?p=252253",
       "https://neofeed.com.br/?p=252284",
-      "https://neofeed.com.br/?p=252603"
+      "https://neofeed.com.br/?p=252603",
+      "https://neofeed.com.br/?p=252933"
     ],
     "brazil_journal": [
       "https://braziljournal.com/?p=101004",
@@ -5098,7 +5099,8 @@
       "/ceJOGKcUMk at https://braziljournal.com",
       "/ceKFpyVsDp at https://braziljournal.com",
       "/ceXCGcWIux at https://braziljournal.com",
-      "/ceR2uWAZOJ at https://braziljournal.com"
+      "/ceR2uWAZOJ at https://braziljournal.com",
+      "/ce53goFVRD at https://braziljournal.com"
     ],
     "startups_com_br": [
       "https://startups.com.br/?p=339318",
@@ -5312,7 +5314,8 @@
       "https://startups.com.br/?p=345375",
       "https://startups.com.br/?p=345383",
       "https://startups.com.br/?p=345407",
-      "https://startups.com.br/?p=345409"
+      "https://startups.com.br/?p=345409",
+      "https://startups.com.br/?p=345371"
     ],
     "mobile_time": [
       "https://www.mobiletime.com.br/?p=860203",
@@ -5555,151 +5558,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "agents",
-      "anthropic",
-      "catch",
-      "humans",
-      "inside",
-      "show"
-    ],
-    [
-      "anthropic",
-      "better",
-      "could",
-      "evading",
-      "models",
-      "oversight",
-      "researchers",
-      "safety",
-      "warn"
-    ],
-    [
-      "agents",
-      "anthropic",
-      "company",
-      "could",
-      "future",
-      "just",
-      "shadow",
-      "shows",
-      "weird",
-      "work"
-    ],
-    [
-      "actions",
-      "lack",
-      "principles",
-      "regulations"
-    ],
-    [
-      "americanisms",
-      "avoid",
-      "better",
-      "complaints",
-      "drowning",
-      "judge",
-      "prompts",
-      "suggests"
-    ],
-    [
-      "about",
-      "border",
-      "could",
-      "deaths",
-      "federal",
-      "investigators",
-      "local",
-      "reveal",
-      "surveillance",
-      "truth",
-      "video"
-    ],
-    [
-      "behind",
-      "border",
-      "data",
-      "deaths",
-      "investigation"
-    ],
-    [
-      "against",
-      "asml",
-      "bill",
-      "chip",
-      "lobbying",
-      "nvidia",
-      "plans",
-      "push",
-      "targeted"
-    ],
-    [
-      "after",
-      "altimeter",
-      "back",
-      "buying",
-      "cheap",
-      "coreweave",
-      "gerstner",
-      "ignore",
-      "into",
-      "nvidia",
-      "stocks"
-    ],
-    [
-      "avancados",
-      "chips",
-      "enfrentam",
-      "nvidia",
-      "obstaculos",
-      "restricoes"
-    ],
-    [
-      "antecipar",
-      "comandos",
-      "playstation",
-      "pode",
-      "sony",
-      "usar"
-    ],
-    [
-      "agentes",
-      "antigravity",
-      "consegue",
-      "fazer",
-      "google",
-      "plataforma",
-      "saiba"
-    ],
-    [
-      "ajuda",
-      "carro",
-      "comprar",
-      "escolha",
-      "gratuita",
-      "qual",
-      "sabe"
-    ],
-    [
-      "claude",
-      "entenda",
-      "informacoes",
-      "lembrar",
-      "login",
-      "possiveis",
-      "riscos"
-    ],
-    [
-      "adverte",
-      "contra",
-      "denunciantes",
-      "google",
-      "meta",
-      "openai",
-      "retaliacoes",
-      "senador",
-      "spacex"
-    ],
     [
       "2027",
       "anpd",
@@ -7384,6 +7242,144 @@
       "startups",
       "usam",
       "vender"
+    ],
+    [
+      "become",
+      "cars",
+      "could",
+      "humanoid",
+      "more",
+      "profitable",
+      "robots",
+      "than",
+      "xpeng"
+    ],
+    [
+      "2026",
+      "favorite",
+      "pestered",
+      "published",
+      "scoops"
+    ],
+    [
+      "about",
+      "been",
+      "chief",
+      "different",
+      "meta",
+      "officer",
+      "painted",
+      "picture",
+      "private",
+      "selling",
+      "story",
+      "sunny"
+    ],
+    [
+      "called",
+      "chief",
+      "humans",
+      "meta",
+      "post",
+      "predicted",
+      "society",
+      "stupid",
+      "where",
+      "work"
+    ],
+    [
+      "grand",
+      "have",
+      "mathematics",
+      "part",
+      "proved",
+      "someone",
+      "theory",
+      "unified"
+    ],
+    [
+      "115t",
+      "beating",
+      "gemma",
+      "marlin",
+      "mistral",
+      "model"
+    ],
+    [
+      "contratarem",
+      "libera",
+      "mensais",
+      "senado",
+      "senadores",
+      "servicos"
+    ],
+    [
+      "alternativas",
+      "buscarem",
+      "chips",
+      "clientes",
+      "concorrencia",
+      "enfrenta",
+      "maior",
+      "nvidia",
+      "seus"
+    ],
+    [
+      "chefe",
+      "humanos",
+      "meta",
+      "obsoletos",
+      "tecnologia",
+      "tornar"
+    ],
+    [
+      "afinal",
+      "arte",
+      "calor",
+      "coisa",
+      "onda",
+      "outra"
+    ],
+    [
+      "adotam",
+      "anthropic",
+      "china",
+      "claude",
+      "contra",
+      "laboratorios",
+      "posicionam"
+    ],
+    [
+      "conversar",
+      "gemini",
+      "google",
+      "internet",
+      "modo",
+      "offline",
+      "testa"
+    ],
+    [
+      "alvo",
+      "criacao",
+      "dados",
+      "gemini",
+      "google",
+      "plataforma",
+      "propria",
+      "roubo",
+      "vitima"
+    ],
+    [
+      "acesso",
+      "agentes",
+      "concorrentes",
+      "google",
+      "restringe"
+    ],
+    [
+      "construi",
+      "proprio",
+      "trello"
     ]
   ]
 }
