@@ -2857,8 +2857,6 @@
   },
   "mercado": {
     "cnbc_tech": [
-      "108549798",
-      "108549823",
       "108550706",
       "108549585",
       "108551327",
@@ -3156,7 +3154,9 @@
       "108578368",
       "108578730",
       "108578744",
-      "108578749"
+      "108578749",
+      "108578940",
+      "108578969"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -5559,26 +5559,6 @@
   },
   "_titulos_recentes": [
     [
-      "2027",
-      "anpd",
-      "chatbots",
-      "digital",
-      "entram",
-      "manipulacao",
-      "radar",
-      "vicio"
-    ],
-    [
-      "agency",
-      "altman",
-      "attention",
-      "federal",
-      "government",
-      "proposes",
-      "requires",
-      "safety"
-    ],
-    [
       "entering",
       "singularity",
       "software"
@@ -7380,6 +7360,25 @@
       "construi",
       "proprio",
       "trello"
+    ],
+    [
+      "anthropic",
+      "backlash",
+      "claude",
+      "desktop",
+      "pitch",
+      "privacy",
+      "safety",
+      "tests"
+    ],
+    [
+      "billion",
+      "broadcom",
+      "chips",
+      "lines",
+      "openai",
+      "oracle",
+      "report"
     ]
   ]
 }
