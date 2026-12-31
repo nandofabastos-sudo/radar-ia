@@ -3694,7 +3694,6 @@
       "https://mittechreview.com.br/?p=299349"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1384950",
       "https://olhardigital.com.br/?p=1385718",
       "https://olhardigital.com.br/?p=1385807",
       "https://olhardigital.com.br/?p=1385824",
@@ -3993,10 +3992,10 @@
       "https://olhardigital.com.br/?p=1401620",
       "https://olhardigital.com.br/?p=1401624",
       "https://olhardigital.com.br/?p=1401676",
-      "https://olhardigital.com.br/?p=1401690"
+      "https://olhardigital.com.br/?p=1401690",
+      "https://olhardigital.com.br/?p=1401438"
     ],
     "tecnoblog": [
-      "https://tecnoblog.net/?post_type=noticias&p=923535",
       "https://tecnoblog.net/?post_type=noticias&p=923982",
       "https://tecnoblog.net/?post_type=noticias&p=923973",
       "https://tecnoblog.net/?post_type=noticias&p=924385",
@@ -4295,7 +4294,8 @@
       "https://tecnoblog.net/?post_type=noticias&p=967188",
       "https://tecnoblog.net/?post_type=noticias&p=965997",
       "https://tecnoblog.net/?post_type=noticias&p=967266",
-      "https://tecnoblog.net/?post_type=noticias&p=967463"
+      "https://tecnoblog.net/?post_type=noticias&p=967463",
+      "https://tecnoblog.net/?post_type=noticias&p=967604"
     ],
     "canaltech": [
       "https://canaltech.com.br/produtos/xiaomi-cria-mao-robotica-que-imita-movimentos-humanos-e-consegue-segurar-objetos/",
@@ -4600,7 +4600,6 @@
       "https://canaltech.com.br/hardware/moore-threads-lanca-mtagr-rival-chines-do-dlss-com-upscaling-por-ia-e-geracao-de-quadros/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/16/hackers-usam-ia-para-explorar-falhas-corrigidas-diz-google.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/16/chatgpt-tera-suspensao-de-24-horas-por-pedidos-de-abuso-infantil.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/16/fbi-alerta-para-ferramenta-de-ia-que-invade-redes-em-menos-de-3-horas.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/11/17/china-recorre-a-modelos-de-ia-dos-eua-para-treinar-concorrentes-nacionais.htm",
@@ -4899,7 +4898,8 @@
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/30/diretor-de-ia-da-meta-pede-desculpas-por-chamar-humanos-de-retardados.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/30/juiz-dos-eua-nao-impedira-demissoes-na-meta-supostamente-baseadas-em-ferramentas-de-ia.htm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/30/chefe-de-ia-da-microsoft-preve-grande-incidente-com-ia-fora-de-controle-e-avancos-medicos-em-2027.htm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/30/anthropic-detectou-e-impediu-tentativas-de-invasao-semelhantes-as-divulgadas-pelo-google-diz-fonte.htm"
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/30/anthropic-detectou-e-impediu-tentativas-de-invasao-semelhantes-as-divulgadas-pelo-google-diz-fonte.htm",
+      "https://www.uol.com.br/flash/?c=6b32985d29697d88905bd328"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5564,39 +5564,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "conselho",
-      "contesta",
-      "estudo",
-      "medico",
-      "paciente",
-      "quando",
-      "recua",
-      "seguro"
-    ],
-    [
-      "acusacoes",
-      "apresentara",
-      "centro",
-      "chips",
-      "cingapura",
-      "computacao",
-      "contra",
-      "contrabando",
-      "empresa",
-      "escandalo",
-      "megaspeed",
-      "nuvem",
-      "nvidia"
-    ],
-    [
-      "agents",
-      "anti",
-      "capitalist",
-      "defense",
-      "openai",
-      "poet"
-    ],
     [
       "caught",
       "explain",
@@ -7402,6 +7369,31 @@
       "google",
       "invasao",
       "tentativas"
+    ],
+    [
+      "2026",
+      "2027",
+      "ainda",
+      "internet",
+      "mudou"
+    ],
+    [
+      "anthropic",
+      "grok",
+      "indevidamente",
+      "sido",
+      "teria",
+      "treinado"
+    ],
+    [
+      "celular",
+      "meta",
+      "muse",
+      "passo",
+      "quer",
+      "remover",
+      "tirar",
+      "veja"
     ]
   ]
 }
