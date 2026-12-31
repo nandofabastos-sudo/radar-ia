@@ -3694,8 +3694,6 @@
       "https://mittechreview.com.br/?p=299349"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1385613",
-      "https://olhardigital.com.br/?p=1385686",
       "https://olhardigital.com.br/?p=1384950",
       "https://olhardigital.com.br/?p=1385718",
       "https://olhardigital.com.br/?p=1385807",
@@ -3993,7 +3991,9 @@
       "https://olhardigital.com.br/?p=1401609",
       "https://olhardigital.com.br/?p=1401611",
       "https://olhardigital.com.br/?p=1401620",
-      "https://olhardigital.com.br/?p=1401624"
+      "https://olhardigital.com.br/?p=1401624",
+      "https://olhardigital.com.br/?p=1401676",
+      "https://olhardigital.com.br/?p=1401690"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=923535",
@@ -4600,7 +4600,6 @@
       "https://canaltech.com.br/hardware/moore-threads-lanca-mtagr-rival-chines-do-dlss-com-upscaling-por-ia-e-geracao-de-quadros/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/11/16/tensoes-sobre-chips-pairam-sobre-cupula-entre-trump-e-xi-enquanto-eua-e-china-promovem-medidas-de-seguranca-em-ia.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/16/hackers-usam-ia-para-explorar-falhas-corrigidas-diz-google.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/16/chatgpt-tera-suspensao-de-24-horas-por-pedidos-de-abuso-infantil.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/16/fbi-alerta-para-ferramenta-de-ia-que-invade-redes-em-menos-de-3-horas.ghtm",
@@ -4899,7 +4898,8 @@
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/30/spacex-utilizou-secretamente-ia-da-anthropic-para-treinar-grok-diz-new-york-times.htm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/12/30/diretor-de-ia-da-meta-pede-desculpas-por-chamar-humanos-de-retardados.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2026/12/30/juiz-dos-eua-nao-impedira-demissoes-na-meta-supostamente-baseadas-em-ferramentas-de-ia.htm",
-      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/30/chefe-de-ia-da-microsoft-preve-grande-incidente-com-ia-fora-de-controle-e-avancos-medicos-em-2027.htm"
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/30/chefe-de-ia-da-microsoft-preve-grande-incidente-com-ia-fora-de-controle-e-avancos-medicos-em-2027.htm",
+      "https://www.uol.com.br/tilt/noticias/reuters/2026/12/30/anthropic-detectou-e-impediu-tentativas-de-invasao-semelhantes-as-divulgadas-pelo-google-diz-fonte.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5564,10 +5564,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "companion",
-      "vision"
-    ],
     [
       "conselho",
       "contesta",
@@ -7398,6 +7394,14 @@
       "lideranca",
       "pessoas",
       "proxima"
+    ],
+    [
+      "anthropic",
+      "ataque",
+      "barra",
+      "google",
+      "invasao",
+      "tentativas"
     ]
   ]
 }
