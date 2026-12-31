@@ -727,7 +727,8 @@
       "https://x.ai/news/grok-3",
       "https://x.ai/news/grok-2",
       "https://x.ai/news/grok-1",
-      "https://x.ai/news/grok-os"
+      "https://x.ai/news/grok-os",
+      "https://x.ai/news/grok-5"
     ],
     "mistral_news": [
       "https://mistral.ai/news/vibe-agent",
@@ -767,8 +768,6 @@
   },
   "imprensa": {
     "techcrunch_ai": [
-      "https://techcrunch.com/?p=3189496",
-      "https://techcrunch.com/?p=3189535",
       "https://techcrunch.com/?p=3189612",
       "https://techcrunch.com/?p=3189001",
       "https://techcrunch.com/?p=3189652",
@@ -1066,7 +1065,9 @@
       "https://techcrunch.com/?p=3202350",
       "https://techcrunch.com/?p=3203609",
       "https://techcrunch.com/?p=3203884",
-      "https://techcrunch.com/?p=3134048"
+      "https://techcrunch.com/?p=3134048",
+      "https://techcrunch.com/?p=3162590",
+      "https://techcrunch.com/?p=3203975"
     ],
     "the_verge_ai": [
       "https://www.theverge.com/?p=1025482",
@@ -2553,9 +2554,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=50058507",
-      "https://news.ycombinator.com/item?id=50059115",
-      "https://news.ycombinator.com/item?id=50060694",
       "https://news.ycombinator.com/item?id=50063427",
       "https://news.ycombinator.com/item?id=50073879",
       "https://news.ycombinator.com/item?id=50073633",
@@ -2852,12 +2850,14 @@
       "https://news.ycombinator.com/item?id=51120884",
       "https://news.ycombinator.com/item?id=51130170",
       "https://news.ycombinator.com/item?id=51130327",
-      "https://news.ycombinator.com/item?id=51133672"
+      "https://news.ycombinator.com/item?id=51133672",
+      "https://news.ycombinator.com/item?id=51134890",
+      "https://news.ycombinator.com/item?id=51136885",
+      "https://news.ycombinator.com/item?id=51138528"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108551327",
       "108550434",
       "108551030",
       "108546778",
@@ -3156,7 +3156,8 @@
       "108578940",
       "108578969",
       "108578987",
-      "108579565"
+      "108579565",
+      "108573435"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -5566,74 +5567,6 @@
   },
   "_titulos_recentes": [
     [
-      "alternative",
-      "computer",
-      "fast",
-      "flashcua",
-      "open",
-      "openai",
-      "skydive",
-      "source"
-    ],
-    [
-      "alerta",
-      "artificial",
-      "charles",
-      "humanas",
-      "inteligencia",
-      "ofusque",
-      "qualidades"
-    ],
-    [
-      "2026",
-      "became",
-      "pace",
-      "quitting",
-      "thing",
-      "year"
-    ],
-    [
-      "acervos",
-      "acesso",
-      "dificultam",
-      "robos",
-      "sites",
-      "sobrecarregam"
-    ],
-    [
-      "bilhoes",
-      "depende",
-      "investidos",
-      "openai",
-      "oracle",
-      "recuperar"
-    ],
-    [
-      "alibaba",
-      "core",
-      "find",
-      "intact",
-      "model",
-      "neurons",
-      "qwen",
-      "reasoning",
-      "researchers",
-      "still",
-      "strip"
-    ],
-    [
-      "agents",
-      "cloning",
-      "code",
-      "open",
-      "popular",
-      "researchers",
-      "software",
-      "source",
-      "test",
-      "without"
-    ],
-    [
       "anthropic",
       "build",
       "claude",
@@ -7392,6 +7325,55 @@
       "inteligencia",
       "mensagem",
       "microsoft"
+    ],
+    [
+      "grok"
+    ],
+    [
+      "didn",
+      "graveyard",
+      "list",
+      "make",
+      "projects",
+      "running",
+      "startups"
+    ],
+    [
+      "coming",
+      "even",
+      "experts",
+      "find",
+      "math",
+      "strange"
+    ],
+    [
+      "beacon",
+      "claude",
+      "evidence",
+      "sift"
+    ],
+    [
+      "base",
+      "model",
+      "open",
+      "parameter",
+      "river",
+      "weight"
+    ],
+    [
+      "grok"
+    ],
+    [
+      "access",
+      "agents",
+      "before",
+      "data",
+      "giving",
+      "know",
+      "money",
+      "personal",
+      "what",
+      "your"
     ]
   ]
 }
