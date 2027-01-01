@@ -1372,8 +1372,6 @@
       "https://www.theverge.com/?p=1057753"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=43228",
-      "https://the-decoder.com/?p=43216",
       "https://the-decoder.com/?p=43234",
       "https://the-decoder.com/?p=43237",
       "https://the-decoder.com/?p=43242",
@@ -1671,10 +1669,11 @@
       "https://the-decoder.com/?p=45055",
       "https://the-decoder.com/?p=45060",
       "https://the-decoder.com/?p=44690",
-      "https://the-decoder.com/?p=44781"
+      "https://the-decoder.com/?p=44781",
+      "https://the-decoder.com/?p=45078",
+      "https://the-decoder.com/?p=45084"
     ],
     "ars_technica_ai": [
-      "https://arstechnica.com/tech-policy/2026/07/high-school-defends-staying-silent-while-boys-made-ai-nudes-of-59-classmates/",
       "https://arstechnica.com/culture/2026/07/ai-startup-admits-tattoo-for-interview-stunt-was-reckless/",
       "https://arstechnica.com/ai/2026/07/google-earth-releases-swiftly-retracts-ai-feature-to-make-fake-satellite-images/",
       "https://arstechnica.com/security/2026/07/likely-illegally-claude-gained-access-to-3-networks-will-anthropic-be-held-to-account/",
@@ -1973,7 +1972,8 @@
       "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
       "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
       "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+      "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
     ],
     "venturebeat": [
       "17KltwQMK9J0fSG39y2Ztu",
@@ -2554,8 +2554,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=50063427",
-      "https://news.ycombinator.com/item?id=50073879",
       "https://news.ycombinator.com/item?id=50073633",
       "https://news.ycombinator.com/item?id=50078141",
       "https://news.ycombinator.com/item?id=50091788",
@@ -2853,12 +2851,13 @@
       "https://news.ycombinator.com/item?id=51133672",
       "https://news.ycombinator.com/item?id=51134890",
       "https://news.ycombinator.com/item?id=51136885",
-      "https://news.ycombinator.com/item?id=51138528"
+      "https://news.ycombinator.com/item?id=51138528",
+      "https://news.ycombinator.com/item?id=51139409",
+      "https://news.ycombinator.com/item?id=51143884"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108550434",
       "108551030",
       "108546778",
       "108551582",
@@ -3157,7 +3156,8 @@
       "108578969",
       "108578987",
       "108579565",
-      "108573435"
+      "108573435",
+      "108579728"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3695,7 +3695,6 @@
       "https://mittechreview.com.br/?p=299349"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1385807",
       "https://olhardigital.com.br/?p=1385824",
       "https://olhardigital.com.br/?p=1385845",
       "https://olhardigital.com.br/?p=1385952",
@@ -3994,7 +3993,8 @@
       "https://olhardigital.com.br/?p=1401676",
       "https://olhardigital.com.br/?p=1401690",
       "https://olhardigital.com.br/?p=1401438",
-      "https://olhardigital.com.br/?p=1401748"
+      "https://olhardigital.com.br/?p=1401748",
+      "https://olhardigital.com.br/?p=1401792"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=923982",
@@ -5566,85 +5566,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "anthropic",
-      "build",
-      "claude",
-      "does",
-      "environments",
-      "opted",
-      "traces"
-    ],
-    [
-      "about",
-      "anthropic",
-      "confirms",
-      "employee",
-      "guardrails",
-      "opus",
-      "paranoia",
-      "rules"
-    ],
-    [
-      "after",
-      "agent",
-      "coding",
-      "jumps",
-      "mistral",
-      "nano",
-      "points",
-      "test",
-      "update",
-      "vibe"
-    ],
-    [
-      "claude",
-      "data",
-      "deletes",
-      "following",
-      "opus",
-      "research",
-      "rule",
-      "silently",
-      "takes"
-    ],
-    [
-      "claims",
-      "deepseek",
-      "flash",
-      "less",
-      "matches",
-      "nearly",
-      "office",
-      "tencent",
-      "work"
-    ],
-    [
-      "accent",
-      "alibaba",
-      "copy",
-      "happyshrimp",
-      "model",
-      "music",
-      "singer",
-      "voice"
-    ],
-    [
-      "citations",
-      "fake",
-      "generated",
-      "half",
-      "last",
-      "missed",
-      "more",
-      "nearly",
-      "papers",
-      "peer",
-      "review",
-      "scientific",
-      "than",
-      "year"
-    ],
     [
       "advice",
       "chatbots",
@@ -7374,6 +7295,78 @@
       "personal",
       "what",
       "your"
+    ],
+    [
+      "anthropic",
+      "claude",
+      "data",
+      "detection",
+      "discloses",
+      "fraud",
+      "involving",
+      "leak",
+      "second",
+      "sift",
+      "vendor"
+    ],
+    [
+      "code",
+      "desktop",
+      "despite",
+      "kept",
+      "local",
+      "openai",
+      "outs",
+      "privacy",
+      "sending",
+      "servers"
+    ],
+    [
+      "came",
+      "physical",
+      "possible",
+      "signs",
+      "slowdown",
+      "warning",
+      "year"
+    ],
+    [
+      "alternatives",
+      "claude",
+      "good"
+    ],
+    [
+      "analytics",
+      "codex",
+      "desktop",
+      "diffs",
+      "disabled",
+      "sends"
+    ],
+    [
+      "anthropic",
+      "companies",
+      "effect",
+      "goes",
+      "google",
+      "into",
+      "meta",
+      "openai",
+      "other",
+      "raise",
+      "regulated",
+      "under",
+      "which",
+      "will",
+      "york"
+    ],
+    [
+      "alzheimer",
+      "analisa",
+      "estudo",
+      "fala",
+      "precisao",
+      "preve"
     ]
   ]
 }
