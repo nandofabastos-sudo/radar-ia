@@ -2554,8 +2554,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=50091788",
-      "https://news.ycombinator.com/item?id=50094694",
       "https://news.ycombinator.com/item?id=50107379",
       "https://news.ycombinator.com/item?id=50105648",
       "https://news.ycombinator.com/item?id=50121179",
@@ -2853,12 +2851,13 @@
       "https://news.ycombinator.com/item?id=51139409",
       "https://news.ycombinator.com/item?id=51143884",
       "https://news.ycombinator.com/item?id=51147543",
-      "https://news.ycombinator.com/item?id=51146328"
+      "https://news.ycombinator.com/item?id=51146328",
+      "https://news.ycombinator.com/item?id=51147014",
+      "https://news.ycombinator.com/item?id=51147905"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108551030",
       "108546778",
       "108551582",
       "108551165",
@@ -3157,7 +3156,8 @@
       "108578987",
       "108579565",
       "108573435",
-      "108579728"
+      "108579728",
+      "108579831"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -5567,25 +5567,6 @@
   },
   "_titulos_recentes": [
     [
-      "official",
-      "widget"
-    ],
-    [
-      "future",
-      "manufacturing",
-      "printing",
-      "vibe"
-    ],
-    [
-      "gyurareru",
-      "japan",
-      "losing",
-      "term",
-      "word",
-      "year",
-      "your"
-    ],
-    [
       "2026",
       "alert",
       "asia",
@@ -7376,6 +7357,27 @@
       "dados",
       "localizacao",
       "usuarios"
+    ],
+    [
+      "avoid",
+      "lock",
+      "tools",
+      "using",
+      "what"
+    ],
+    [
+      "frustrations",
+      "show"
+    ],
+    [
+      "domain",
+      "dream",
+      "experience",
+      "experts",
+      "help",
+      "industry",
+      "land",
+      "your"
     ]
   ]
 }
