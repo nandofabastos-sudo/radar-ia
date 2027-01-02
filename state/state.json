@@ -1070,7 +1070,6 @@
       "https://techcrunch.com/?p=3133770"
     ],
     "the_verge_ai": [
-      "https://www.theverge.com/?p=1025694",
       "https://www.theverge.com/?p=1025745",
       "https://www.theverge.com/?p=1025826",
       "https://www.theverge.com/?p=1026085",
@@ -1369,7 +1368,8 @@
       "https://www.theverge.com/?p=1063534",
       "https://www.theverge.com/?p=1057753",
       "https://www.theverge.com/?p=1062472",
-      "https://www.theverge.com/?p=1063985"
+      "https://www.theverge.com/?p=1063985",
+      "https://www.theverge.com/?p=1064085"
     ],
     "the_decoder": [
       "https://the-decoder.com/?p=43253",
@@ -2554,7 +2554,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=50078141",
       "https://news.ycombinator.com/item?id=50091788",
       "https://news.ycombinator.com/item?id=50094694",
       "https://news.ycombinator.com/item?id=50107379",
@@ -2853,7 +2852,8 @@
       "https://news.ycombinator.com/item?id=51138528",
       "https://news.ycombinator.com/item?id=51139409",
       "https://news.ycombinator.com/item?id=51143884",
-      "https://news.ycombinator.com/item?id=51147543"
+      "https://news.ycombinator.com/item?id=51147543",
+      "https://news.ycombinator.com/item?id=51146328"
     ]
   },
   "mercado": {
@@ -3695,8 +3695,6 @@
       "https://mittechreview.com.br/?p=299349"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1386088",
-      "https://olhardigital.com.br/?p=1386165",
       "https://olhardigital.com.br/?p=1386175",
       "https://olhardigital.com.br/?p=1386355",
       "https://olhardigital.com.br/?p=1386617",
@@ -3994,7 +3992,9 @@
       "https://olhardigital.com.br/?p=1401868",
       "https://olhardigital.com.br/?p=1401881",
       "https://olhardigital.com.br/?p=1401885",
-      "https://olhardigital.com.br/?p=1401888"
+      "https://olhardigital.com.br/?p=1401888",
+      "https://olhardigital.com.br/?p=1401907",
+      "https://olhardigital.com.br/?p=1401913"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=923982",
@@ -5566,45 +5566,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "editable",
-      "images",
-      "into",
-      "tencent",
-      "text",
-      "turns",
-      "world",
-      "worlds"
-    ],
-    [
-      "millennium",
-      "openai",
-      "prize",
-      "problem",
-      "solved",
-      "stronger",
-      "version"
-    ],
-    [
-      "backdoors",
-      "lets",
-      "models",
-      "plant",
-      "poisoning",
-      "poisonless",
-      "prompts",
-      "researchers",
-      "tiny",
-      "training",
-      "tweaks"
-    ],
-    [
-      "astra",
-      "hilarious",
-      "humans",
-      "models",
-      "think"
-    ],
     [
       "official",
       "widget"
@@ -7375,6 +7336,46 @@
       "mulher",
       "openai",
       "risco"
+    ],
+    [
+      "accessed",
+      "conversations",
+      "hacker",
+      "have",
+      "plaud",
+      "private",
+      "recordings",
+      "your"
+    ],
+    [
+      "career",
+      "developers",
+      "replaces",
+      "switch",
+      "what",
+      "when",
+      "will"
+    ],
+    [
+      "alerta",
+      "ameaca",
+      "chatgpt",
+      "homem",
+      "investigar",
+      "leva",
+      "mulher",
+      "policia",
+      "possivel"
+    ],
+    [
+      "admite",
+      "anthropic",
+      "claude",
+      "compartilhou",
+      "conversas",
+      "dados",
+      "localizacao",
+      "usuarios"
     ]
   ]
 }
