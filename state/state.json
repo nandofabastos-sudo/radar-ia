@@ -1372,12 +1372,6 @@
       "https://www.theverge.com/?p=1064085"
     ],
     "the_decoder": [
-      "https://the-decoder.com/?p=43253",
-      "https://the-decoder.com/?p=43251",
-      "https://the-decoder.com/?p=43263",
-      "https://the-decoder.com/?p=43264",
-      "https://the-decoder.com/?p=43274",
-      "https://the-decoder.com/?p=43270",
       "https://the-decoder.com/?p=43279",
       "https://the-decoder.com/?p=43286",
       "https://the-decoder.com/?p=42829",
@@ -1671,7 +1665,13 @@
       "https://the-decoder.com/?p=45084",
       "https://the-decoder.com/?p=45097",
       "https://the-decoder.com/?p=45087",
-      "https://the-decoder.com/?p=45107"
+      "https://the-decoder.com/?p=45107",
+      "https://the-decoder.com/?p=45113",
+      "https://the-decoder.com/?p=45119",
+      "https://the-decoder.com/?p=45124",
+      "https://the-decoder.com/?p=45137",
+      "https://the-decoder.com/?p=45140",
+      "https://the-decoder.com/?p=45143"
     ],
     "ars_technica_ai": [
       "https://arstechnica.com/culture/2026/07/ai-startup-admits-tattoo-for-interview-stunt-was-reckless/",
@@ -2554,8 +2554,6 @@
       "6b2487885712af00014f611f"
     ],
     "hacker_news_top": [
-      "https://news.ycombinator.com/item?id=50107379",
-      "https://news.ycombinator.com/item?id=50105648",
       "https://news.ycombinator.com/item?id=50121179",
       "https://news.ycombinator.com/item?id=50122800",
       "https://news.ycombinator.com/item?id=50122878",
@@ -2853,12 +2851,13 @@
       "https://news.ycombinator.com/item?id=51147543",
       "https://news.ycombinator.com/item?id=51146328",
       "https://news.ycombinator.com/item?id=51147014",
-      "https://news.ycombinator.com/item?id=51147905"
+      "https://news.ycombinator.com/item?id=51147905",
+      "https://news.ycombinator.com/item?id=51152617",
+      "https://news.ycombinator.com/item?id=51154827"
     ]
   },
   "mercado": {
     "cnbc_tech": [
-      "108546778",
       "108551582",
       "108551165",
       "108551621",
@@ -3157,7 +3156,8 @@
       "108579565",
       "108573435",
       "108579728",
-      "108579831"
+      "108579831",
+      "108573700"
     ],
     "techcrunch_startups": [
       "https://techcrunch.com/?p=3147747",
@@ -3695,7 +3695,6 @@
       "https://mittechreview.com.br/?p=299349"
     ],
     "olhar_digital": [
-      "https://olhardigital.com.br/?p=1386175",
       "https://olhardigital.com.br/?p=1386355",
       "https://olhardigital.com.br/?p=1386617",
       "https://olhardigital.com.br/?p=1386627",
@@ -3994,7 +3993,8 @@
       "https://olhardigital.com.br/?p=1401885",
       "https://olhardigital.com.br/?p=1401888",
       "https://olhardigital.com.br/?p=1401907",
-      "https://olhardigital.com.br/?p=1401913"
+      "https://olhardigital.com.br/?p=1401913",
+      "https://olhardigital.com.br/?p=1401959"
     ],
     "tecnoblog": [
       "https://tecnoblog.net/?post_type=noticias&p=923982",
@@ -4299,8 +4299,6 @@
       "https://tecnoblog.net/?post_type=noticias&p=967604"
     ],
     "canaltech": [
-      "https://canaltech.com.br/hardware/intel-raptor-lake-vem-ai-novamente-com-4-novos-cpus-de-ate-20-nucleos/",
-      "https://canaltech.com.br/inteligencia-artificial/prompt-do-claude-code-usa-notebook-para-encontrar-espioes-em-hoteis-e-airbnb/",
       "https://canaltech.com.br/inteligencia-artificial/gemini-live-simplifica-envio-de-imagens-por-voz-sem-reiniciar-o-chat/",
       "https://canaltech.com.br/inteligencia-artificial/cuidado-excluir-historico-de-ia-nao-apaga-rastros-em-celulares-android/",
       "https://canaltech.com.br/inteligencia-artificial/o-que-esta-acontecendo-chatgpt-inunda-e-mails-com-pedidos-de-usuarios-em-apuros/",
@@ -4598,11 +4596,11 @@
       "https://canaltech.com.br/inteligencia-artificial/hackers-invadem-google-no-natal-e-roubam-codigo-de-modelos-do-gemini/",
       "https://canaltech.com.br/hardware/moore-threads-lanca-mtagr-rival-chines-do-dlss-com-upscaling-por-ia-e-geracao-de-quadros/",
       "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
-      "https://canaltech.com.br/inteligencia-artificial/o-que-muse-pode-fazer-whatsapp/"
+      "https://canaltech.com.br/inteligencia-artificial/o-que-muse-pode-fazer-whatsapp/",
+      "https://canaltech.com.br/apps/fiz-um-app-com-ia-como-coloca-lo-no-ar/",
+      "https://canaltech.com.br/inteligencia-artificial/motivos-para-nao-usar-muse/"
     ],
     "tilt_uol": [
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/17/tres-varejistas-retiram-gato-com-ia-apos-relatos-de-violencia-sexual.ghtm",
-      "https://www.uol.com.br/tilt/noticias/redacao/2026/11/17/california-acusa-openai-de-ignorar-alertas-antes-de-ataque-com-ia.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/17/gemini-libera-tarefas-gratis-em-6-paises-e-novidades-nos-eua.ghtm",
       "https://economia.uol.com.br/noticias/redacao/2026/11/17/amazon-e-google-terao-quase-um-terco-da-anthropic-apos-ipo.ghtm",
       "https://www.uol.com.br/tilt/noticias/redacao/2026/11/17/openai-lanca-dois-modelos-de-ia-com-precos-menores-e-mais-restricoes.ghtm",
@@ -4900,7 +4898,9 @@
       "https://www.uol.com.br/flash/?c=6b32985d29697d88905bd328",
       "https://www.uol.com.br/tilt/noticias/redacao/2027/01/01/ia-contra-golpe-digital-ferramenta-gratis-no-whatsapp-alerta-contra-fraude.ghtm",
       "https://www.uol.com.br/tilt/noticias/reuters/2027/01/01/empresa-italiana-de-energia-a2a-diz-que-dados-de-clientes-foram-roubados-em-ataque-hacker-com-uso-de-ia.htm",
-      "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/homem-e-investigado-apos-alerta-da-openai-sobre-risco-a-mulher-em-mt.ghtm"
+      "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/homem-e-investigado-apos-alerta-da-openai-sobre-risco-a-mulher-em-mt.ghtm",
+      "https://www.uol.com.br/tilt/noticias/redacao/2027/01/02/ia-no-combate-ao-cancer-reduz-para-60-minutos-definicao-de-tratamento.ghtm",
+      "https://www.uol.com.br/tilt/noticias/reuters/2027/01/02/eua-restringem-acesso-da-china-a-chips-de-ia-apos-escandalo-envolvendo-nvidia.htm"
     ],
     "neofeed": [
       "https://neofeed.com.br/?p=232222",
@@ -5566,133 +5566,6 @@
     ]
   },
   "_titulos_recentes": [
-    [
-      "2026",
-      "alert",
-      "asia",
-      "cyber",
-      "ends",
-      "high",
-      "pacific"
-    ],
-    [
-      "adding",
-      "cryptography",
-      "gemini",
-      "google",
-      "guardrails",
-      "prevent",
-      "weakening"
-    ],
-    [
-      "break",
-      "deepmind",
-      "encryption",
-      "gemini",
-      "google",
-      "helping",
-      "rolls",
-      "safeguards",
-      "stop"
-    ],
-    [
-      "chatgpt",
-      "coreia",
-      "criptomoedas",
-      "gemini",
-      "golpes",
-      "hackers",
-      "norte",
-      "usaram"
-    ],
-    [
-      "adiou",
-      "apple",
-      "dois",
-      "privacidade",
-      "recursos",
-      "watch"
-    ],
-    [
-      "bloqueios",
-      "contra",
-      "criptografia",
-      "ganha",
-      "gemini",
-      "quebrar",
-      "tentativas"
-    ],
-    [
-      "attack",
-      "bill",
-      "chip",
-      "export",
-      "inevitable",
-      "make",
-      "republicans",
-      "taiwan",
-      "trump",
-      "warns",
-      "would"
-    ],
-    [
-      "2023",
-      "capacity",
-      "chips",
-      "nvidia",
-      "world"
-    ],
-    [
-      "allowed",
-      "anthropic",
-      "circumstances",
-      "claude",
-      "engineer",
-      "kill",
-      "should",
-      "some"
-    ],
-    [
-      "anthropic",
-      "claude",
-      "confirms",
-      "desktop",
-      "engineer",
-      "putting",
-      "trojan"
-    ],
-    [
-      "alleged",
-      "charges",
-      "criminal",
-      "customer",
-      "former",
-      "megaspeed",
-      "million",
-      "nvidia",
-      "over",
-      "proceeds",
-      "singapore"
-    ],
-    [
-      "atendimento",
-      "boletim",
-      "funciona",
-      "ocorrencia",
-      "pelo",
-      "whatsapp"
-    ],
-    [
-      "race",
-      "where"
-    ],
-    [
-      "broke",
-      "faith",
-      "world",
-      "written",
-      "year"
-    ],
     [
       "hand",
       "inbox",
@@ -7378,6 +7251,128 @@
       "industry",
       "land",
       "your"
+    ],
+    [
+      "according",
+      "deepmind",
+      "google",
+      "over",
+      "researcher",
+      "take",
+      "world"
+    ],
+    [
+      "china",
+      "developers",
+      "liability",
+      "open",
+      "proposed",
+      "protect",
+      "source",
+      "would"
+    ],
+    [
+      "agents",
+      "automating",
+      "checks",
+      "deepmind",
+      "developers",
+      "google",
+      "keep",
+      "requests",
+      "rubber",
+      "stamping"
+    ],
+    [
+      "agents",
+      "computer",
+      "fixed",
+      "goals",
+      "lets",
+      "math",
+      "openai",
+      "reportedly",
+      "research",
+      "science",
+      "without"
+    ],
+    [
+      "access",
+      "advanced",
+      "china",
+      "chip",
+      "effect",
+      "limits",
+      "take",
+      "technology"
+    ],
+    [
+      "could",
+      "letting",
+      "narrow",
+      "research",
+      "science",
+      "scope",
+      "suggest",
+      "topics"
+    ],
+    [
+      "claims",
+      "grok",
+      "irrevocable",
+      "redistribute",
+      "reproduce",
+      "right",
+      "work",
+      "your"
+    ],
+    [
+      "2026",
+      "llms",
+      "loop",
+      "tools",
+      "year"
+    ],
+    [
+      "companies",
+      "decide",
+      "decisions",
+      "hand",
+      "which"
+    ],
+    [
+      "aprova",
+      "center",
+      "data",
+      "orbital",
+      "satelites",
+      "starcloud"
+    ],
+    [
+      "coloca"
+    ],
+    [
+      "agente",
+      "motivos",
+      "muse",
+      "usar"
+    ],
+    [
+      "cancer",
+      "combate",
+      "definicao",
+      "minutos",
+      "reduz",
+      "tratamento"
+    ],
+    [
+      "acesso",
+      "china",
+      "chips",
+      "envolvendo",
+      "escandalo",
+      "nvidia",
+      "restringem"
     ]
   ]
 }
